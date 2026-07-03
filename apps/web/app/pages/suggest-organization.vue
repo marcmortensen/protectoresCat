@@ -19,9 +19,26 @@ const router = useRouter();
 const optionalUrlField = z
   .string()
   .trim()
-  .refine((value) => value === "" || z.url().safeParse(value).success, {
-    message: "URL no vàlida",
-  });
+  .refine(
+    (value) => {
+      if (!value) return true;
+
+      const normalized = /^https?:\/\//i.test(value)
+        ? value
+        : `https://${value}`;
+
+      try {
+        const url = new URL(normalized);
+
+        return url.hostname.includes(".");
+      } catch {
+        return false;
+      }
+    },
+    {
+      message: "URL no vàlida",
+    }
+  );
 
 const organizationSuggestFormSchema = z
   .object({
@@ -120,16 +137,22 @@ watch(
   }
 );
 
-onMounted(() => {
-  const { name, province } = parseSuggestOrganizationQuery(route.query);
-  if (province) {
-    state.province = province;
-  }
-  if (name) {
-    state.name = name;
-    checkDuplicateName();
-  }
-});
+watch(
+  () => route.query,
+  (query) => {
+    const { name, province } = parseSuggestOrganizationQuery(query);
+
+    if (province) {
+      state.province = province;
+    }
+
+    if (name) {
+      state.name = name;
+      checkDuplicateName();
+    }
+  },
+  { immediate: true }
+);
 
 function closeSuccessModal() {
   successModalOpen.value = false;
@@ -210,15 +233,15 @@ async function onSubmit(_event: FormSubmitEvent<OrganizationSuggestForm>) {
 }
 
 useAppSeo({
-  title: "Afegeix una entitat",
+  title: "Afegeix una entitat al recull d'adopcions de Catalunya",
   description:
-    "Proposa una entitat d'adopció d'animals que no apareix al llistat d'Adoptar.cat.",
+    "Proposa una entitat d'adopció d'animals que no apareix al recull d'adopcions de Catalunya després d'haver comprovat que no existeix i que és vàlida serà afegida al recull.",
   canonical: "/suggest-organization",
 });
 
 defineRouteRules({
   sitemap: {
-    lastmod: "2026-06-16T00:00:00.000Z",
+    lastmod: "2026-06-22T00:00:00.000Z",
     changefreq: "yearly",
     priority: 0.4,
   },
@@ -334,7 +357,7 @@ defineRouteRules({
         <UFormField label="Lloc web" name="website">
           <UInput
             v-model="state.website"
-            type="url"
+            type="text"
             placeholder="https://..."
             class="w-full"
           />
@@ -344,7 +367,7 @@ defineRouteRules({
           <UFormField label="Facebook" name="facebook">
             <UInput
               v-model="state.facebook"
-              type="url"
+              type="text"
               placeholder="https://www.facebook.com/..."
               class="w-full"
             />
@@ -353,7 +376,7 @@ defineRouteRules({
           <UFormField label="Instagram" name="instagram">
             <UInput
               v-model="state.instagram"
-              type="url"
+              type="text"
               placeholder="https://www.instagram.com/..."
               class="w-full"
             />
@@ -362,7 +385,7 @@ defineRouteRules({
           <UFormField label="TikTok" name="tiktok">
             <UInput
               v-model="state.tiktok"
-              type="url"
+              type="text"
               placeholder="https://www.tiktok.com/..."
               class="w-full"
             />
@@ -371,7 +394,7 @@ defineRouteRules({
           <UFormField label="Twitter / X" name="twitter">
             <UInput
               v-model="state.twitter"
-              type="url"
+              type="text"
               placeholder="https://x.com/..."
               class="w-full"
             />
