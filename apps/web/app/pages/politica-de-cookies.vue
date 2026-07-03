@@ -14,11 +14,15 @@ defineRouteRules({
     priority: 0.3,
   },
 });
+
+const onCookieControlClick = () => {
+  isModalActive.value = true;
+};
 </script>
 
 <template>
   <div
-    class="bg-white dark:bg-gray-800 p-6 max-w-4xl mx-auto rounded shadow flex flex-col gap-4"
+    class="bg-white dark:bg-gray-800 p-6 max-w-4xl mx-auto rounded shadow flex flex-col gap-4 pb-12"
   >
     <h1 class="text-3xl">Política de cookies</h1>
     <section class="flex flex-col gap-2">
@@ -67,7 +71,7 @@ defineRouteRules({
         Pots accedir al panell de configuració de cookies en qualsevol moment
         clicant al botó
         <UButton
-          @click="isModalActive = true"
+          @click="onCookieControlClick"
           icon="i-lucide-cookie"
           icon-only
           class="cursor-pointer"

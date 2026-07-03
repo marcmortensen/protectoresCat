@@ -1,38 +1,14 @@
 <script setup lang="ts">
-import type { FooterColumn } from "@nuxt/ui";
-const mobileMenuOpen = ref(false);
+import type { FooterColumn, NavigationMenuItem } from "@nuxt/ui";
+import type { ProvincesCollectionItem } from "@nuxt/content";
+import { PROVINCE_SLUGS } from "~/utils/organizationConstants";
 
 const { isModalActive } = useCookieControl();
+const { data: provinces } = useProvinces();
 
-const navigation = [
-  { label: "Inici", to: { name: "index" } },
-  { label: "Entitats", to: { name: "organizations" } },
-  { label: "Preguntes freqüents", to: { name: "faq" } },
-];
-
-const hasScrolled = ref(false);
-
-// Track scroll position of the window
-const { y } = useScroll(window);
-
-// Watch the scroll position to detect if the user has scrolled
-watchEffect(() => {
-  hasScrolled.value = y.value > 0; // Set to true if scrolled down
-});
-
-const colorMode = useColorMode();
-const isDark = computed({
-  get() {
-    return colorMode.value === "dark";
-  },
-  set(_isDark) {
-    colorMode.preference = _isDark ? "dark" : "light";
-  },
-});
-
-const columns: FooterColumn[] = [
+const footerColumns: FooterColumn[] = [
   {
-    label: "Informació",
+    label: "Dades i informació",
     children: [
       {
         label: "Dades obertes",
@@ -96,126 +72,129 @@ const columns: FooterColumn[] = [
     ],
   },
 ];
+
+const route = useRoute();
+
+function parseRouteRegions(): string[] {
+  const regions = route.query.regions;
+  if (!regions) {
+    return [];
+  }
+  if (Array.isArray(regions)) {
+    return regions.flatMap((value) => (value ? value.split(",") : []));
+  }
+  return regions.split(",");
+}
+
+function isProvinceNavActive(
+  provinceRegions: ProvincesCollectionItem["regions"]
+): boolean {
+  if (!route.path.startsWith("/organizations")) {
+    return false;
+  }
+  const activeRegions = parseRouteRegions().sort();
+  const expectedRegions = [...provinceRegions].sort();
+  return (
+    activeRegions.length === expectedRegions.length &&
+    activeRegions.every((region, index) => region === expectedRegions[index])
+  );
+}
+
+const provinceNavItems = computed<NavigationMenuItem[]>(() => {
+  if (!provinces.value) {
+    return [];
+  }
+
+  return [...provinces.value]
+    .sort(
+      (a, b) => PROVINCE_SLUGS.indexOf(a.slug) - PROVINCE_SLUGS.indexOf(b.slug)
+    )
+    .map((province) => ({
+      label: `a ${province.name}`,
+      to: {
+        name: "organizations",
+        query: { regions: province.regions.join(",") },
+      },
+      icon: "i-lucide-map-pin",
+      active: isProvinceNavActive(province.regions),
+    }));
+});
+
+const items = computed<NavigationMenuItem[]>(() => [
+  {
+    label: "Inici",
+    icon: "i-lucide-home",
+    to: { name: "index" },
+  },
+  {
+    label: "On adoptar",
+    icon: "i-lucide-paw-print",
+    to: { name: "organizations" },
+    defaultOpen: true,
+    active: route.path.startsWith("/organizations"),
+    children: [
+      {
+        label: "Gossos",
+        to: { name: "organizations", query: { focus: "dogs" } },
+        icon: "i-lucide-dog",
+        active:
+          route.path.startsWith("/organizations") &&
+          route.query.focus === "dogs",
+      },
+      {
+        label: "Gats",
+        to: { name: "organizations", query: { focus: "cats" } },
+        icon: "i-lucide-cat",
+        active:
+          route.path.startsWith("/organizations") &&
+          route.query.focus === "cats",
+      },
+      ...provinceNavItems.value,
+    ],
+  },
+  {
+    label: "Preguntes freqüents",
+    icon: "i-lucide-circle-question-mark",
+    to: { name: "faq" },
+  },
+]);
 </script>
 <template>
   <div class="relative">
-    <header
-      :class="hasScrolled ? 'shadow-sm' : 'border-b dark:border-white'"
-      class="inset-x-0 top-0 z-50 sticky bg-white dark:bg-gray-900 transition-shadow duration-300"
-    >
-      <nav
-        class="flex items-center justify-between py-1 h-header gap-7"
-        aria-label="Navegació principal"
-        id="main-navigation"
-      >
-        <div
-          class="xl:absolute xl:top-0 xl:left-2 block ml-3 xl:ml-0 bg-white dark:bg-gray-900 transition-normal duration-200"
-          :class="hasScrolled ? '' : 'xl:p-4 xl:rounded-full xl:border'"
-        >
-          <NuxtLink :to="{ name: 'index' }">
-            <span class="sr-only">Adoptar.cat</span>
-            <SvgoLogo
-              filled
-              :font-controlled="false"
-              class="w-auto h-14 hover:text-red-400 text-[#D3B99E] transition-all duration-300 active:text-red-400"
-              :class="hasScrolled ? 'xl:h-14' : 'xl:h-20'"
-              alt="logo"
-            />
-          </NuxtLink>
-        </div>
-        <div class="flex lg:hidden pr-3 xl:p-0">
-          <UButton
-            variant="outline"
-            icon="i-lucide-menu"
-            size="lg"
-            @click="mobileMenuOpen = true"
-            aria-label="Obrir menú"
-            :aria-expanded="mobileMenuOpen"
-            aria-controls="mobile-navigation"
-          >
-          </UButton>
-        </div>
-        <div class="hidden">
-          <NuxtLink
-            v-for="item in navigation"
-            :key="item.label"
-            :to="item.to"
-            class="text-sm/6 font-semibold text-gray-900 hover:text-primary"
-            active-class="text-primary"
-            >{{ item.label }}</NuxtLink
-          >
-        </div>
-        <div
-          class="hidden lg:ml-30 lg:flex lg:flex-1 lg:justify-center lg:gap-5 text-black dark:text-white"
-        >
-          <NuxtLink
-            v-for="item in navigation"
-            :key="item.label"
-            :to="item.to"
-            active-class="text-primary"
-            class="text-sm/6 font-semibold hover:text-primary"
-            >{{ item.label }}</NuxtLink
-          >
-        </div>
+    <UHeader>
+      <template #title>
+        <SvgoLogo
+          filled
+          :font-controlled="false"
+          class="w-auto h-14 hover:text-red-400 text-[#D3B99E] transition-all duration-300 active:text-red-400"
+          alt="logo"
+        />
+      </template>
 
-        <div
-          class="hidden pr-3 xl:p-0 max-w-header dark:text-white text-black w-header items-center lg:flex justify-center"
-        >
-          <ClientOnly>
-            <UButton
-              class="dark:text-white text-black hover:text-primary cursor-pointer"
-              :icon="isDark ? 'i-lucide-moon' : 'i-lucide-sun'"
-              size="xl"
-              variant="link"
-              color="primary"
-              @click="isDark = !isDark"
-            />
-          </ClientOnly>
-        </div>
-      </nav>
-      <USlideover
-        v-if="mobileMenuOpen"
-        v-model:open="mobileMenuOpen"
-        class="lg:hidden"
-        title="Menú"
-        aria-label="Menú de navegació mòbil"
-        id="mobile-navigation"
-      >
-        <template #body>
-          <div class="flex flex-col text-gray-900 dark:text-white">
-            <NuxtLink
-              v-for="item in navigation"
-              :key="item.label"
-              :to="item.to"
-              class="hover:text-primary border-b border-(--ui-border) last:border-b-0 font-medium text-sm py-3.5"
-              active-class="text-primary"
-              @click="mobileMenuOpen = false"
-              >{{ item.label }}</NuxtLink
-            >
-          </div>
-        </template>
-        <template #footer>
-          <div class="w-full flex items-center justify-center">
-            <USwitch
-              :default-value="!isDark"
-              unchecked-icon="i-lucide-moon"
-              checked-icon="i-lucide-sun"
-              size="xl"
-              @click="isDark = !isDark"
-            />
-          </div>
-        </template>
-      </USlideover>
-    </header>
-    <main class="min-h-screen-height-header bg-gray-50 dark:bg-gray-800 pb-12">
+      <UNavigationMenu variant="link" :items="items" class="w-full" />
+
+      <template #right>
+        <UColorModeButton class="cursor-pointer" />
+      </template>
+
+      <template #body>
+        <UNavigationMenu
+          :items="items"
+          orientation="vertical"
+          variant="link"
+          class="-mx-2.5"
+        />
+      </template>
+    </UHeader>
+    <UMain class="min-h-screen-height-header bg-gray-50 dark:bg-gray-800">
       <slot />
-    </main>
+    </UMain>
 
     <UFooter
       class="bg-white dark:bg-gray-900 border-t border-gray-200 dark:border-gray-700"
     >
       <UContainer>
-        <UFooterColumns :columns="columns" class="lg:py-4">
+        <UFooterColumns :columns="footerColumns" class="lg:py-4">
           <template #left>
             <div class="flex flex-col gap-2">
               <p
@@ -229,7 +208,11 @@ const columns: FooterColumn[] = [
                   icon="i-lucide-cookie"
                   color="neutral"
                   variant="ghost"
-                  @click="isModalActive = true"
+                  @click="
+                    () => {
+                      isModalActive = true;
+                    }
+                  "
                   class="cursor-pointer"
                   aria-label="Política de cookies"
                 />

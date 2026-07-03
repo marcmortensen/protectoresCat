@@ -110,9 +110,7 @@ useSchemaOrg([
     ),
     name: computed(() => org.value?.shortName),
     legalName: computed(() => org.value?.name),
-    url: computed(
-      () => `${site.url}/organizations/${org.value?.slug || ""}`
-    ),
+    url: computed(() => `${site.url}/organizations/${org.value?.slug || ""}`),
     logo: computed(() =>
       org.value?.enabledLogoUsage && org.value?.slug
         ? getOrganizationLogoPath(org.value.slug)
@@ -137,7 +135,7 @@ useSchemaOrg([
 <template>
   <div
     v-if="orgPending"
-    class="bg-white dark:bg-gray-800 p-6 max-w-4xl mx-auto rounded shadow flex flex-col gap-4"
+    class="bg-white dark:bg-gray-800 p-6 max-w-4xl mx-auto rounded shadow flex flex-col gap-4 pb-12"
   >
     <div class="h-7 w-10">
       <USkeleton class="h-9 w-9 rounded-lg" />

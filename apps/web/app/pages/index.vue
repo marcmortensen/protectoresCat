@@ -92,7 +92,9 @@ useSchemaOrg([
 </script>
 
 <template>
-  <div class="bg-white dark:bg-gray-900 w-full h-full overflow-hidden relative">
+  <div
+    class="bg-white dark:bg-gray-900 w-full h-full overflow-hidden relative pb-12"
+  >
     <div
       class="flex flex-col xl:flex-row w-full min-h-screen-height-header border-b"
     >

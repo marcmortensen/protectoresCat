@@ -81,7 +81,7 @@ defineRouteRules({
 
 <template>
   <div
-    class="bg-white dark:bg-gray-800 p-6 max-w-4xl mx-auto rounded shadow flex flex-col gap-4"
+    class="bg-white dark:bg-gray-800 p-6 max-w-4xl mx-auto rounded shadow flex flex-col gap-4 pb-12"
   >
     <header class="flex flex-col gap-3">
       <h1 class="text-3xl">Preguntes freqüents</h1>

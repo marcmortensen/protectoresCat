@@ -30,7 +30,7 @@ defineRouteRules({
 
 <template>
   <div
-    class="bg-white dark:bg-gray-800 p-6 max-w-4xl mx-auto rounded shadow flex flex-col gap-6"
+    class="bg-white dark:bg-gray-800 p-6 max-w-4xl mx-auto rounded shadow flex flex-col gap-6 pb-12"
   >
     <h1 class="text-3xl">Dades obertes</h1>
 

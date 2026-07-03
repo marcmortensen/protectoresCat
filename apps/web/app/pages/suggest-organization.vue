@@ -250,10 +250,10 @@ defineRouteRules({
 
 <template>
   <div
-    class="bg-white dark:bg-gray-800 p-6 max-w-4xl mx-auto rounded shadow flex flex-col gap-6"
+    class="bg-white dark:bg-gray-800 p-6 max-w-4xl mx-auto rounded shadow flex flex-col gap-6 pb-12"
   >
     <div class="flex flex-col gap-2">
-      <h1 class="text-2xl font-title">Proposar una entitat</h1>
+      <h1 class="text-2xl">Proposar una entitat</h1>
       <p class="text-gray-600 dark:text-gray-300">
         Si coneixes una entitat que permet adopcions i que no és al nostre
         llistat, omple aquest formulari. Revisarem la proposta i, si procedeix,
@@ -288,7 +288,6 @@ defineRouteRules({
         />
       </template>
     </UModal>
-
     <UForm
       :schema="organizationSuggestFormSchema"
       :state="state"

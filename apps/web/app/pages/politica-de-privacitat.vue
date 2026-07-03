@@ -16,7 +16,7 @@ defineRouteRules({
 </script>
 <template>
   <div
-    class="bg-white dark:bg-gray-800 p-6 max-w-4xl mx-auto rounded shadow flex flex-col gap-4"
+    class="bg-white dark:bg-gray-800 p-6 max-w-4xl mx-auto rounded shadow flex flex-col gap-4 pb-12"
   >
     <h1 class="text-3xl">Política de privacitat</h1>
     <section class="flex flex-col gap-2">
@@ -37,9 +37,9 @@ defineRouteRules({
           :to="{ name: 'suggest-organization' }"
           >proposta d'entitats</NuxtLink
         >
-        recull el nom de l'entitat, la província, el tipus d'animals que
-        acull i enllaços web o de xarxes socials que l'usuari introdueix
-        voluntàriament. Aquestes dades s'envien per correu electrònic a
+        recull el nom de l'entitat, la província, el tipus d'animals que acull i
+        enllaços web o de xarxes socials que l'usuari introdueix voluntàriament.
+        Aquestes dades s'envien per correu electrònic a
         <a href="mailto:info@adoptar.cat">info@adoptar.cat</a> mitjançant el
         servei <strong>Web3Forms</strong>. El formulari inclou
         <strong>hCaptcha</strong> per prevenir l'enviament automatitzat (bots).
@@ -100,8 +100,8 @@ defineRouteRules({
         i a <strong>hCaptcha</strong> (Intuition Machines, Inc.), que processa
         la verificació antibot. Google Analytics rep dades d'ús del lloc amb
         consentiment de l'usuari; Google LLC té seu als Estats Units i està
-        acollit al marc legal de transferència internacional de dades conforme al
-        RGPD.
+        acollit al marc legal de transferència internacional de dades conforme
+        al RGPD.
       </p>
     </section>
     <section class="flex flex-col gap-2">

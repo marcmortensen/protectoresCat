@@ -378,7 +378,7 @@ useSchemaOrg([
 <template>
   <div
     v-if="allOrgs || pending"
-    class="lg:px-32 py-4 3xl:w-3/4 flex flex-col w-full px-1 justify-center items-center mx-auto gap-4 last:pb-4"
+    class="lg:px-32 py-4 3xl:w-3/4 flex flex-col w-full px-1 justify-center items-center mx-auto gap-4 pb-12"
   >
     <div class="w-full flex flex-col xl:flex-row gap-4 px-4">
       <!-- Filters Sidebar (Comarques & Animals) -->
