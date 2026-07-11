@@ -34,7 +34,7 @@ defineRouteRules({
         El formulari de
         <NuxtLink
           class="font-semibold hover:text-primary"
-          :to="{ name: 'suggest-organization' }"
+          :to="{ name: 'proposa-entitat' }"
           >proposta d'entitats</NuxtLink
         >
         recull el nom de l'entitat, la província, el tipus d'animals que acull i

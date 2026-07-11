@@ -1,6 +1,16 @@
 <script setup lang="ts">
 const items = [
   {
+    label: "Vull adoptar un animal, què haig de fer?",
+    description:
+      "<p>No, no som una protectora o un refugi. Som una eina per ajudar totes les persones que volen adoptar a Catalunya. No gestionem animals, ni tramitem adoptions. Troba l'entitat més propera a tu i contacta-la per a més informació.</p>",
+  },
+  {
+    label: "Me trobo un animal abandonat, què puc fer?",
+    description:
+      "<p>Si et trobes un animal domèstic abandonat cal que truquis al 010 o a la Guardia Urbana per tal de que el rescatin i el portin a un centre de salut animal, nosaltres no rescatem animals.</p>",
+  },
+  {
     label: "Per què fer aquesta plana?",
     description:
       "<p>Aquest recull pretén establir-se com a eina estàndard per ajudar totes les persones que participen en adopcions a Catalunya, apropant associacions a adoptants i voluntaris, i viceversa. Actualment ja existeixen reculls similars, però en consultar-los sovint els trobem desactualitzats o inactius. Per tal de no acabar així, aquest recull serà sempre obert, accessible, gratuït i públic.</p>",
@@ -11,7 +21,7 @@ const items = [
   },
   {
     label: "Com puc contribuir?",
-    description: `<p>Si vols contribuir <a class="font-semibold hover:text-primary" href='https://github.com/marcmortensen/protectoresCat' rel='noopener' target='_blank'> al recull</a>, pots fer-ho de diverses maneres: <a class="font-semibold hover:text-primary" href="/suggest-organization">afegint entrades noves</a>, notificant de dades errònies, fent difusió de la plana.</p>`,
+    description: `<p>Si vols contribuir <a class="font-semibold hover:text-primary" href='https://github.com/marcmortensen/protectoresCat' rel='noopener' target='_blank'> al recull</a>, pots fer-ho de diverses maneres: <a class="font-semibold hover:text-primary" href="/proposa-entitat">afegint entrades noves</a>, notificant de dades errònies, fent difusió de la plana.</p>`,
   },
   {
     label: "Com a entitat que surt al recull, què s'espera de mi?",
@@ -25,11 +35,11 @@ const items = [
   {
     label: "Per què no hi ha més entrades?",
     description:
-      "<p>L'objectiu d'aquesta plana és proporcionar a la ciutadania una eina útil per trobar informació sobre entitats que permetin adopcions a prop del seu domicili. Per tal de garantir la qualitat de la informació, cal que siguin equipaments municipals o que estiguin degudament registrats a Catalunya i continuïn operant.</p>",
+      "<p>Per tal de garantir la qualitat de la informació, cal que siguin equipaments municipals o que estiguin degudament registrats a Catalunya i continuïn operant.</p>",
   },
   {
     label: "Com afegir una nova entrada al llistat?",
-    description: `<p>Si coneixes una entitat que permet adopcions i que no és al nostre llistat, pots contactar amb nosaltres a <a class="hover:text-primary" href='mailto:info@adoptar.cat'>info@adoptar.cat</a> o bé <a class="font-semibold hover:text-primary" href="/suggest-organization">proposar-la des d\'aquest formulari</a>.</p>`,
+    description: `<p>Si coneixes una entitat que permet adopcions i que no és al nostre llistat, pots <a class="font-semibold hover:text-primary" href="/proposa-entitat">proposar-la des d\'aquest formulari</a> o bé contactar amb nosaltres a <a class="hover:text-primary" href='mailto:info@adoptar.cat'>info@adoptar.cat</a>.</p>`,
   },
   {
     label: "M'he trobat un error, com ho puc notificar?",

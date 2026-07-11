@@ -376,7 +376,7 @@ const expandRegionsTo = computed(() => {
 });
 
 const suggestOrganizationTo = computed(() => ({
-  path: "/suggest-organization",
+  path: "/proposa-entitat",
   query: buildSuggestOrganizationQuery({
     search: search.value,
     regions: regions.value,
@@ -399,6 +399,11 @@ const pageLastUpdate = computed(() => {
 
 const site = useSiteConfig();
 
+const getRegionName = (regionSlug: RegionsCollectionItem["slug"]) => {
+  const region = regionCatalog.value?.find((r) => r.slug === regionSlug);
+  return region?.name || "";
+};
+
 const itemListSchema = defineItemList({
   itemListElement: computed(() =>
     (data.value?.orgs || []).map((org, idx) => ({
@@ -408,7 +413,7 @@ const itemListSchema = defineItemList({
       name: org.shortName,
       alternateName: org.name,
       sameAs: (org.socials || []).map((social) => social.url),
-      description: org.description,
+      description: `${org.shortName} és una entitat situada a ${org.municipality} (${getRegionName(org.region)}) dedicada a l'acollida i l'adopció de ${org.animalFocus === "cats&dogs" ? "gossos i gats" : org.animalFocus === "cats" ? "gats" : "gossos"}. En aquesta fitxa trobaràs la seva informació de contacte, ubicació i els animals disponibles per adoptar.`,
       image: org.enabledLogoUsage
         ? getOrganizationLogoPath(org.slug)
         : undefined,

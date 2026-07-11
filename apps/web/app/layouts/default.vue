@@ -54,12 +54,12 @@ const footerColumns: FooterColumn[] = [
       {
         label: "Preguntes freqüents",
         icon: "i-lucide-circle-question-mark",
-        to: { name: "faq" },
+        to: { name: "preguntes-frequents" },
       },
       {
         label: "Proposar una entitat",
         icon: "i-lucide-plus",
-        to: { name: "suggest-organization" },
+        to: { name: "proposa-entitat" },
       },
       {
         label: "Contacta amb nosaltres",
@@ -120,7 +120,7 @@ const items = computed<NavigationMenuItem[]>(() => [
   {
     label: "Preguntes freqüents",
     icon: "i-lucide-circle-question-mark",
-    to: { name: "faq" },
+    to: { name: "preguntes-frequents" },
   },
 ]);
 </script>

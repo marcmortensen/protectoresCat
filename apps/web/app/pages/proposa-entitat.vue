@@ -236,7 +236,7 @@ useAppSeo({
   title: "Afegeix una entitat al recull d'adopcions de Catalunya",
   description:
     "Proposa una entitat d'adopció d'animals que no apareix al recull d'adopcions de Catalunya després d'haver comprovat que no existeix i que és vàlida serà afegida al recull.",
-  canonical: "/suggest-organization",
+  canonical: "/proposa-entitat",
 });
 
 defineRouteRules({
