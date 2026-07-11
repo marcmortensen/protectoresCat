@@ -22,7 +22,7 @@ function goBack() {
     router.back();
     return;
   }
-  router.push({ name: "organizations" });
+  router.push({ name: "entitats" });
 }
 
 const { data: org, pending: orgPending } = useOrganization(slug);
@@ -127,11 +127,11 @@ useAppSeo({
 useSchemaOrg([
   defineOrganization({
     "@id": computed(
-      () => `${site.url}/organizations/${org.value?.slug || ""}#org`
+      () => `${site.url}/entitats/${org.value?.slug || ""}#org`
     ),
     name: computed(() => org.value?.shortName),
     legalName: computed(() => org.value?.name),
-    url: computed(() => `${site.url}/organizations/${org.value?.slug || ""}`),
+    url: computed(() => `${site.url}/entitats/${org.value?.slug || ""}`),
     logo: computed(() =>
       org.value?.enabledLogoUsage && org.value?.slug
         ? getOrganizationLogoPath(org.value.slug)

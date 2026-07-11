@@ -22,7 +22,7 @@ useSchemaOrg([
       target: [
         {
           "@type": "EntryPoint",
-          urlTemplate: `${site.url}/organizations?search={search_term_string}`,
+          urlTemplate: `${site.url}/entitats?search={search_term_string}`,
         },
       ],
       "query-input": "required name=search_term_string",

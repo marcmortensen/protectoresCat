@@ -12,7 +12,7 @@ export function getOrganizationPrerenderRoutes(rootDir: string): string[] {
     const org = JSON.parse(raw) as { slug?: string; isActive?: boolean };
 
     if (org.isActive !== false && org.slug) {
-      routes.push(`/organizations/${org.slug}`);
+      routes.push(`/entitats/${org.slug}`);
     }
   }
 

@@ -18,7 +18,7 @@ defineProps<{
 
 <template>
   <NuxtLink
-    :to="{ name: 'organizations-slug', params: { slug: org.slug } }"
+    :to="{ name: 'entitats-slug', params: { slug: org.slug } }"
     class="group relative"
   >
     <div

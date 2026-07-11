@@ -13,3 +13,15 @@ for = "/*"
   X-Content-Type-Options = "nosniff"
   Referrer-Policy = "strict-origin-when-cross-origin"
   Permissions-Policy = "geolocation=(self)"
+
+[[redirects]]
+  from = "/organizations"
+  to = "/entitats"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/organizations/*"
+  to = "/entitats/:splat"
+  status = 301
+  force = true

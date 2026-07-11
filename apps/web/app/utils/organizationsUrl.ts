@@ -19,7 +19,7 @@ export const FOCUS_PATH_SEGMENTS: Record<AnimalFocusFilter, string> = {
   cats: "gats",
 };
 
-export const ORGANIZATIONS_HUB_PATH = "/organizations";
+export const ORGANIZATIONS_HUB_PATH = "/entitats";
 
 export function isOrganizationsLandingRoute(path: string): boolean {
   return (

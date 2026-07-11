@@ -3,10 +3,10 @@ const items = [
   {
     label: "Vull adoptar un animal, què haig de fer?",
     description:
-      "<p>No, no som una protectora o un refugi. Som una eina per ajudar totes les persones que volen adoptar a Catalunya. No gestionem animals, ni tramitem adoptions. Troba l'entitat més propera a tu i contacta-la per a més informació.</p>",
+      "<p>Troba l'entitat més propera a tu i contacta-la per a més informació i passos a seguir. Nosaltres només visibilitzem centres d'adopció a Catalunya, no gestionem animals, ni tramitem adopcions. </p>",
   },
   {
-    label: "Me trobo un animal abandonat, què puc fer?",
+    label: "He trobat un animal abandonat, què puc fer?",
     description:
       "<p>Si et trobes un animal domèstic abandonat cal que truquis al 010 o a la Guardia Urbana per tal de que el rescatin i el portin a un centre de salut animal, nosaltres no rescatem animals.</p>",
   },

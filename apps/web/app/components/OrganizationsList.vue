@@ -409,7 +409,7 @@ const itemListSchema = defineItemList({
     (data.value?.orgs || []).map((org, idx) => ({
       "@type": "ListItem",
       position: (page.value - 1) * ITEMS_PER_PAGE + idx + 1,
-      url: `${site.url}/organizations/${org.slug}`,
+      url: `${site.url}/entitats/${org.slug}`,
       name: org.shortName,
       alternateName: org.name,
       sameAs: (org.socials || []).map((social) => social.url),

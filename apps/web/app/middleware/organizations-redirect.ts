@@ -1,7 +1,7 @@
 import { getRedirectTarget } from "~/utils/organizationsUrl";
 
 export default defineNuxtRouteMiddleware(async (to) => {
-  if (to.path !== "/organizations") {
+  if (to.path !== "/entitats") {
     return;
   }
 

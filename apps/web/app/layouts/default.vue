@@ -75,7 +75,7 @@ const route = useRoute();
 
 function isOrganizationsSectionActive(): boolean {
   return (
-    route.path.startsWith("/organizations") ||
+    route.path.startsWith("/entitats") ||
     isOrganizationsLandingRoute(route.path)
   );
 }
@@ -97,7 +97,7 @@ const items = computed<NavigationMenuItem[]>(() => [
   {
     label: "On adoptar",
     icon: "i-lucide-paw-print",
-    to: { name: "organizations" },
+    to: { name: "entitats" },
     defaultOpen: true,
     active: isOrganizationsSectionActive(),
     children: [
@@ -131,6 +131,7 @@ const items = computed<NavigationMenuItem[]>(() => [
         root: 'bg-white dark:bg-gray-900 border-b border-gray-200',
         container: 'bg-white dark:bg-gray-900',
       }"
+      title="Adoptar.cat"
     >
       <template #title>
         <UColorModeButton class="cursor-pointer flex sm:hidden" />

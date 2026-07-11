@@ -32,7 +32,7 @@ const dataError = computed<{
       heading: "404",
       lead: "Aquesta entitat no existeix.",
       body: "Potser ha estat eliminada, o l'enllaç és incorrecte.",
-      redirectTo: { name: "organizations" },
+      redirectTo: { name: "entitats" },
     };
   }
   if (isNotFound.value) {

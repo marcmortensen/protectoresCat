@@ -7,7 +7,7 @@ export default defineSitemapEventHandler(async (event) => {
     .all();
 
   return orgs.map((org) => ({
-    loc: `/organizations/${org.slug}`,
+    loc: `/entitats/${org.slug}`,
     lastmod: org.sitemap?.lastmod ?? org.lastUpdate,
     changefreq: org.sitemap?.changefreq ?? "monthly",
     priority: (org.sitemap?.priority ?? 0.7) as 0.7,

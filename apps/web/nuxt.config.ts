@@ -6,7 +6,7 @@ import { getOrganizationsLandingPaths } from "./app/utils/organizationsLandingPa
 
 function isOrganizationsFilterPrerenderPath(path: string): boolean {
   const [pathname] = path.split("?");
-  return pathname === "/organizations" && path.includes("?");
+  return pathname === "/entitats" && path.includes("?");
 }
 
 // https://nuxt.com/docs/api/configuration/nuxt-config
@@ -99,7 +99,7 @@ export default defineNuxtConfig({
   nitro: {
     prerender: {
       crawlLinks: true,
-      routes: ["/sitemap.xml", "/robots.txt", "/organizations"],
+      routes: ["/sitemap.xml", "/robots.txt", "/entitats"],
       ignore: [isOrganizationsFilterPrerenderPath],
     },
   },
