@@ -29,3 +29,7 @@
 *::-webkit-scrollbar {
   display: none; /* Chrome, Safari, and Opera */
 }
+
+:root {
+  --ui-header-height: 56px;
+}

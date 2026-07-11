@@ -1,4 +1,6 @@
 <script setup lang="ts">
+import { useOrganizationBreadcrumbs } from "~/composables/useOrganizationBreadcrumbs";
+
 const { trackEvent } = useGtag();
 
 const onClick = () => {
@@ -30,6 +32,26 @@ const { data: regions, pending: regionsPending } = useRegions();
 const currentRegion = computed(() =>
   regions.value?.find((r) => r.id === org.value?.region)
 );
+
+const detailBreadcrumbs = useOrganizationBreadcrumbs(computed(() => org.value));
+
+const site = useSiteConfig();
+
+useSchemaOrg([
+  computed(() =>
+    defineBreadcrumb({
+      itemListElement: [
+        ...detailBreadcrumbs.value.map(
+          (crumb: { label: string; to?: string }, index: number) => ({
+            name: crumb.label,
+            item: crumb.to ? `${site.url}${crumb.to}` : undefined,
+            position: index + 1,
+          })
+        ),
+      ],
+    })
+  ),
+]);
 
 type Org = NonNullable<typeof org.value>;
 type Social = NonNullable<NonNullable<Org>["socials"]>[number]["type"];
@@ -90,7 +112,6 @@ const phones = computed(() => {
 });
 
 const showidZoologicalNucleus = false;
-const site = useSiteConfig();
 
 useAppSeo({
   title: computed(() => org.value?.shortName),
@@ -135,7 +156,7 @@ useSchemaOrg([
 <template>
   <div
     v-if="orgPending"
-    class="bg-white dark:bg-gray-800 p-6 max-w-4xl mx-auto rounded shadow flex flex-col gap-4 pb-12"
+    class="bg-white dark:bg-gray-800 px-6 py-8 xl:py-6 max-w-4xl mx-auto rounded shadow flex flex-col gap-4 pb-12"
   >
     <div class="h-7 w-10">
       <USkeleton class="h-9 w-9 rounded-lg" />
@@ -175,7 +196,7 @@ useSchemaOrg([
   </div>
   <div
     v-else-if="org"
-    class="bg-white dark:bg-gray-800 p-6 max-w-4xl mx-auto rounded shadow flex flex-col gap-4"
+    class="bg-white dark:bg-gray-800 px-6 py-8 xl:py-6 max-w-4xl mx-auto rounded shadow flex flex-col gap-4"
   >
     <div class="h-7">
       <ClientOnly>
@@ -185,19 +206,17 @@ useSchemaOrg([
           color="primary"
           variant="soft"
           @click="goBack"
-        />
+          class="cursor-pointer"
+          >Tornar al llistat</UButton
+        >
       </ClientOnly>
     </div>
-
-    <UAlert
-      title="Recorda"
-      description="Segueix les pautes marcades per l'entitat (cita prèvia, formulari d'adopcions...), i fes ús responsable de les vies de comunicació començant per les menys molestes (emails, formularis, WhatsApp...)"
-      class="w-full"
-      orientation="horizontal"
-      color="neutral"
-      variant="outline"
-    />
-    <article v-if="org" class="flex flex-col gap-2">
+    <article v-if="org" class="flex flex-col gap-4">
+      <UBreadcrumb :items="detailBreadcrumbs" color="neutral">
+        <template #separator>
+          <span class="mx-1 text-muted">/</span>
+        </template></UBreadcrumb
+      >
       <header
         class="flex flex-col lg:flex-row justify-start lg:justify-between gap-6 w-full h-full items-start"
       >
@@ -318,7 +337,19 @@ useSchemaOrg([
           </dl>
         </div>
       </header>
-      <div class="flex flex-col gap-2">
+      <div class="flex flex-col gap-3">
+        <UAlert
+          :description="`Segueix les pautes marcades per ${org.shortName} (cita prèvia, formulari d'adopcions...), i fes ús responsable de les vies de comunicació començant per les menys disruptives (formularis, emails, WhatsApp...)`"
+          class="w-full"
+          orientation="horizontal"
+          color="neutral"
+          variant="outline"
+          icon="i-lucide-triangle-alert"
+          :ui="{
+            description: 'text-base text-gray-600 dark:text-gray-300',
+            icon: 'size-6',
+          }"
+        />
         <div v-if="socials && socials.length > 0">
           <dt class="font-semibold">Xarxes socials:</dt>
           <dd class="ml-2.5">

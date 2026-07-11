@@ -54,14 +54,9 @@ const currentAnimalType = computed(() => {
   return animalTypes.find((type) => type.value === hoveredAnimalType.value);
 });
 
-const regionRouteBuilder = (regionSlug: string): RouteLocationRaw => {
-  return {
-    name: "organizations",
-    query: {
-      regions: regionSlug,
-    },
-  };
-};
+const regionRouteBuilder = (regionSlug: string): RouteLocationRaw => ({
+  path: `/comarca/${regionSlug}`,
+});
 
 const site = useSiteConfig();
 
@@ -99,7 +94,7 @@ useSchemaOrg([
       class="flex flex-col xl:flex-row w-full min-h-screen-height-header border-b"
     >
       <div
-        class="xl:absolute w-full xl:pt-12 pb-4 grow flex items-center justify-center"
+        class="xl:absolute w-full xl:pt-12 pt-4 pb-4 grow flex items-center justify-center"
       >
         <h1
           class="text-center px-4 text-5xl sm:text-35 uppercasete z-10 text-black dark:text-white font-title"
@@ -136,10 +131,7 @@ useSchemaOrg([
                 >
                   <NuxtLink
                     class="mx-auto hover:text-primary text-gray flex flex-col items-center justify-center"
-                    :to="{
-                      name: 'organizations',
-                      query: { focus: animalType.value },
-                    }"
+                    :to="animalType.value === 'dogs' ? '/gossos' : '/gats'"
                   >
                     <SvgoAnimalsCat1
                       v-if="animalType.value === 'cats'"

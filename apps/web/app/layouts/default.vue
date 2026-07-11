@@ -1,10 +1,8 @@
 <script setup lang="ts">
 import type { FooterColumn, NavigationMenuItem } from "@nuxt/ui";
-import type { ProvincesCollectionItem } from "@nuxt/content";
-import { PROVINCE_SLUGS } from "~/utils/organizationConstants";
+import { isOrganizationsLandingRoute } from "~/utils/organizationsUrl";
 
 const { isModalActive } = useCookieControl();
-const { data: provinces } = useProvinces();
 
 const footerColumns: FooterColumn[] = [
   {
@@ -75,50 +73,20 @@ const footerColumns: FooterColumn[] = [
 
 const route = useRoute();
 
-function parseRouteRegions(): string[] {
-  const regions = route.query.regions;
-  if (!regions) {
-    return [];
-  }
-  if (Array.isArray(regions)) {
-    return regions.flatMap((value) => (value ? value.split(",") : []));
-  }
-  return regions.split(",");
-}
-
-function isProvinceNavActive(
-  provinceRegions: ProvincesCollectionItem["regions"]
-): boolean {
-  if (!route.path.startsWith("/organizations")) {
-    return false;
-  }
-  const activeRegions = parseRouteRegions().sort();
-  const expectedRegions = [...provinceRegions].sort();
+function isOrganizationsSectionActive(): boolean {
   return (
-    activeRegions.length === expectedRegions.length &&
-    activeRegions.every((region, index) => region === expectedRegions[index])
+    route.path.startsWith("/organizations") ||
+    isOrganizationsLandingRoute(route.path)
   );
 }
 
-const provinceNavItems = computed<NavigationMenuItem[]>(() => {
-  if (!provinces.value) {
-    return [];
-  }
+function isDogsSectionActive(): boolean {
+  return route.path === "/gossos" || route.path.startsWith("/gossos/");
+}
 
-  return [...provinces.value]
-    .sort(
-      (a, b) => PROVINCE_SLUGS.indexOf(a.slug) - PROVINCE_SLUGS.indexOf(b.slug)
-    )
-    .map((province) => ({
-      label: `a ${province.name}`,
-      to: {
-        name: "organizations",
-        query: { regions: province.regions.join(",") },
-      },
-      icon: "i-lucide-map-pin",
-      active: isProvinceNavActive(province.regions),
-    }));
-});
+function isCatsSectionActive(): boolean {
+  return route.path === "/gats" || route.path.startsWith("/gats/");
+}
 
 const items = computed<NavigationMenuItem[]>(() => [
   {
@@ -131,25 +99,22 @@ const items = computed<NavigationMenuItem[]>(() => [
     icon: "i-lucide-paw-print",
     to: { name: "organizations" },
     defaultOpen: true,
-    active: route.path.startsWith("/organizations"),
+    active: isOrganizationsSectionActive(),
     children: [
       {
         label: "Gossos",
-        to: { name: "organizations", query: { focus: "dogs" } },
+        to: "/gossos",
         icon: "i-lucide-dog",
-        active:
-          route.path.startsWith("/organizations") &&
-          route.query.focus === "dogs",
+        description: "Troba entitats que permeten l'adopció",
+        active: isDogsSectionActive(),
       },
       {
         label: "Gats",
-        to: { name: "organizations", query: { focus: "cats" } },
+        to: "/gats",
         icon: "i-lucide-cat",
-        active:
-          route.path.startsWith("/organizations") &&
-          route.query.focus === "cats",
+        description: "Troba entitats que permeten l'adopció",
+        active: isCatsSectionActive(),
       },
-      ...provinceNavItems.value,
     ],
   },
   {
@@ -161,21 +126,23 @@ const items = computed<NavigationMenuItem[]>(() => [
 </script>
 <template>
   <div class="relative">
-    <UHeader>
+    <UHeader
+      :ui="{
+        root: 'bg-white dark:bg-gray-900 border-b border-gray-200',
+        container: 'bg-white dark:bg-gray-900',
+      }"
+    >
       <template #title>
+        <UColorModeButton class="cursor-pointer flex sm:hidden" />
         <SvgoLogo
           filled
           :font-controlled="false"
-          class="w-auto h-14 hover:text-red-400 text-[#D3B99E] transition-all duration-300 active:text-red-400"
+          class="absolute inset-x-0 mx-auto lg:ml-4 lg:left-0 top-1 z-10 shadow-md h-16 w-56 sm:h-18 bg-white dark:bg-gray-900 flex items-center justify-center hover:text-red-400 text-[#D3B99E] transition-all duration-300 active:text-red-400"
           alt="logo"
         />
       </template>
 
       <UNavigationMenu variant="link" :items="items" class="w-full" />
-
-      <template #right>
-        <UColorModeButton class="cursor-pointer" />
-      </template>
 
       <template #body>
         <UNavigationMenu
@@ -204,6 +171,7 @@ const items = computed<NavigationMenuItem[]>(() => [
                 sense ànim de lucre.
               </p>
               <div class="flex gap-2 justify-center lg:justify-start">
+                <UColorModeButton class="cursor-pointer" />
                 <UButton
                   icon="i-lucide-cookie"
                   color="neutral"
@@ -230,7 +198,9 @@ const items = computed<NavigationMenuItem[]>(() => [
                   variant="ghost"
                   href="https://github.com/marcmortensen/protectoresCat"
                   aria-label="GitHub"
-                  no-rel
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  external
                 />
               </div>
             </div>

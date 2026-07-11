@@ -22,7 +22,7 @@ const onCookieControlClick = () => {
 
 <template>
   <div
-    class="bg-white dark:bg-gray-800 p-6 max-w-4xl mx-auto rounded shadow flex flex-col gap-4 pb-12"
+    class="bg-white dark:bg-gray-800 px-6 py-8 xl:py-6 max-w-4xl mx-auto rounded shadow flex flex-col gap-4 pb-12"
   >
     <h1 class="text-3xl">Política de cookies</h1>
     <section class="flex flex-col gap-2">

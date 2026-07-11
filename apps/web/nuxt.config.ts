@@ -1,25 +1,8 @@
-import { readdirSync, readFileSync } from "node:fs";
-import { join } from "node:path";
 import content from "@originjs/vite-plugin-content";
 import tailwindcss from "@tailwindcss/vite";
 
-function getOrganizationPrerenderRoutes(rootDir: string): string[] {
-  const contentDir = join(rootDir, "content/organizations");
-  const routes: string[] = [];
-
-  for (const file of readdirSync(contentDir)) {
-    if (!file.endsWith(".json")) continue;
-
-    const raw = readFileSync(join(contentDir, file), "utf-8");
-    const org = JSON.parse(raw) as { slug?: string; isActive?: boolean };
-
-    if (org.isActive !== false && org.slug) {
-      routes.push(`/organizations/${org.slug}`);
-    }
-  }
-
-  return routes;
-}
+import { getOrganizationPrerenderRoutes } from "./app/utils/organizationPrerenderRoutes";
+import { getOrganizationsLandingPaths } from "./app/utils/organizationsLandingPaths";
 
 function isOrganizationsFilterPrerenderPath(path: string): boolean {
   const [pathname] = path.split("?");
@@ -81,7 +64,10 @@ export default defineNuxtConfig({
     enabled: false,
   },
   sitemap: {
-    sources: ["/__sitemap__/organizations"],
+    sources: [
+      "/__sitemap__/organizations",
+      "/__sitemap__/organizations-landings",
+    ],
   },
   app: {
     head: {
@@ -121,6 +107,7 @@ export default defineNuxtConfig({
     "nitro:config"(nitroConfig) {
       const rootDir = nitroConfig.rootDir ?? process.cwd();
       const orgRoutes = getOrganizationPrerenderRoutes(rootDir);
+      const landingRoutes = getOrganizationsLandingPaths(rootDir);
 
       nitroConfig.prerender = nitroConfig.prerender ?? {};
       nitroConfig.prerender.routes = [
@@ -128,6 +115,7 @@ export default defineNuxtConfig({
           ? nitroConfig.prerender.routes
           : []),
         ...orgRoutes,
+        ...landingRoutes,
       ];
     },
   },
