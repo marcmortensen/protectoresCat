@@ -82,7 +82,7 @@ export default defineContentConfig({
       }),
     }),
     organizations: defineCollection({
-      type: "page",
+      type: "data",
       source: "organizations/*.json",
       schema: z.object({
         id: z.string(),

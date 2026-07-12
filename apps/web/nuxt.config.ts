@@ -64,6 +64,7 @@ export default defineNuxtConfig({
     enabled: false,
   },
   sitemap: {
+    excludeAppSources: ["@nuxt/content@v3:urls"],
     sources: [
       "/__sitemap__/organizations",
       "/__sitemap__/organizations-landings",
