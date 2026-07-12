@@ -281,24 +281,7 @@ useSchemaOrg([
                 icon="i-lucide-building"
                 >Municipal</UBadge
               >
-              <UBadge
-                v-if="
-                  org.animalFocus === 'cats&dogs' || org.animalFocus === 'dogs'
-                "
-                color="neutral"
-                variant="soft"
-                icon="i-lucide-dog"
-                >Gossos</UBadge
-              >
-              <UBadge
-                v-if="
-                  org.animalFocus === 'cats&dogs' || org.animalFocus === 'cats'
-                "
-                color="neutral"
-                variant="soft"
-                icon="i-lucide-cat"
-                >Gats</UBadge
-              >
+              <OrganizationAnimalFocusBadges :animal-focus="org.animalFocus" />
               <UButton
                 v-if="org.adoptAnimalsURL"
                 :href="org.adoptAnimalsURL"

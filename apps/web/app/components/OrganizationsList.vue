@@ -413,7 +413,7 @@ const itemListSchema = defineItemList({
       name: org.shortName,
       alternateName: org.name,
       sameAs: (org.socials || []).map((social) => social.url),
-      description: `${org.shortName} és una entitat situada a ${org.municipality} (${getRegionName(org.region)}) dedicada a l'acollida i l'adopció de ${org.animalFocus === "cats&dogs" ? "gossos i gats" : org.animalFocus === "cats" ? "gats" : "gossos"}. En aquesta fitxa trobaràs la seva informació de contacte, ubicació i els animals disponibles per adoptar.`,
+      description: `${org.shortName} està situada a ${org.municipality} (${getRegionName(org.region)}) dedicada a l'acollida i l'adopció de ${org.animalFocus === "cats&dogs" ? "gossos i gats" : org.animalFocus === "cats" ? "gats" : "gossos"}. En aquesta fitxa trobaràs la seva informació de contacte, ubicació i els animals disponibles per adoptar.`,
       image: org.enabledLogoUsage
         ? getOrganizationLogoPath(org.slug)
         : undefined,
@@ -580,7 +580,24 @@ defineExpose({ pageLastUpdate, data });
           <div
             class="grid grid-cols-1 sm:grid-cols-2 2xl:grid-cols-2 3xl:grid-cols-2 gap-4 w-full"
           >
-            <USkeleton v-for="n in 6" :key="n" class="h-56 w-full rounded-xl" />
+            <div
+              v-for="n in 6"
+              :key="n"
+              class="flex min-h-56 flex-col overflow-hidden rounded-xl bg-white shadow-md dark:bg-gray-700 sm:flex-row sm:items-stretch"
+            >
+              <USkeleton
+                class="h-48 w-full shrink-0 rounded-none sm:h-auto sm:w-44 md:w-48"
+              />
+              <div class="flex min-w-0 flex-1 flex-col justify-center gap-2 p-4">
+                <USkeleton class="h-5 w-3/4" />
+                <USkeleton class="h-4 w-1/2" />
+                <USkeleton class="h-4 w-2/3" />
+                <div class="flex gap-2">
+                  <USkeleton class="h-6 w-16 rounded-full" />
+                  <USkeleton class="h-6 w-16 rounded-full" />
+                </div>
+              </div>
+            </div>
           </div>
         </template>
 

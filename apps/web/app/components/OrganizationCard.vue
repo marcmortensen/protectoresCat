@@ -1,7 +1,7 @@
 <script setup lang="ts">
 import type { OrganizationsCollectionItem } from "@nuxt/content";
 
-defineProps<{
+const props = defineProps<{
   org: Pick<
     OrganizationsCollectionItem,
     | "id"
@@ -9,66 +9,74 @@ defineProps<{
     | "name"
     | "shortName"
     | "municipality"
-    | "description"
     | "animalFocus"
     | "enabledLogoUsage"
+    | "region"
   >;
 }>();
+
+const { data: regionCatalog } = useRegions();
+
+const regionName = computed(() => {
+  const region = regionCatalog.value?.find((r) => r.slug === props.org.region);
+  return region?.name ?? "";
+});
+
+const showFullName = computed(() => props.org.name !== props.org.shortName);
 </script>
 
 <template>
   <NuxtLink
     :to="{ name: 'entitats-slug', params: { slug: org.slug } }"
-    class="group relative"
+    class="group relative block h-full"
   >
     <div
-      class="overflow-hidden rounded-xl bg-white dark:bg-gray-700 shadow-md w-full transform transition-transform duration-500 group-hover:rotate-y-12 group-hover:scale-105"
+      class="flex h-full min-h-56 flex-col overflow-hidden rounded-xl bg-white shadow-md ring-1 ring-transparent transition-shadow duration-200 group-hover:shadow-lg group-hover:ring-primary/30 sm:flex-row sm:items-stretch dark:bg-gray-700"
     >
-      <div class="md:flex w-full h-full items-center justify-center">
+      <div
+        class="flex h-48 w-full shrink-0 items-center justify-center bg-gray-50 p-2 dark:bg-gray-600/50 sm:h-auto sm:w-44 md:w-48"
+      >
+        <NuxtPicture
+          v-if="org.enabledLogoUsage"
+          class="block h-full w-full"
+          format="avif,webp"
+          sizes="192px"
+          :src="getOrganizationLogoPath(org.slug)"
+          :alt="`Logotip de ${org.name}`"
+          width="192"
+          height="192"
+          :img-attrs="{
+            class:
+              'h-48 w-full max-h-48 object-contain sm:h-full sm:w-full sm:max-h-none',
+          }"
+        />
+        <UIcon
+          v-else
+          name="i-lucide-building-2"
+          class="size-16 text-gray-300 dark:text-gray-400"
+        />
+      </div>
+      <div
+        class="flex min-w-0 flex-1 flex-col justify-center gap-1.5 p-4 text-black dark:text-white"
+      >
         <div
-          class="md:shrink-0 h-48 w-full md:w-48 sm:h-full flex items-center justify-center"
+          class="line-clamp-2 text-base font-semibold leading-tight group-hover:text-primary"
         >
-          <NuxtPicture
-            v-if="org.enabledLogoUsage"
-            format="avif,webp"
-            :src="getOrganizationLogoPath(org.slug)"
-            :alt="`Logotip de ${org.name}`"
-            :img-attrs="{
-              class: 'h-48 sm:w-full md:h-full md:w-48 max-h-48',
-            }"
-          />
-          <template v-else>
-            <SvgoAnimalsCat1
-              v-if="
-                org.animalFocus === 'cats&dogs' || org.animalFocus === 'cats'
-              "
-              :font-controlled="false"
-              class="h-48"
-            />
-            <SvgoAnimalsDog5
-              v-if="
-                org.animalFocus === 'cats&dogs' || org.animalFocus === 'dogs'
-              "
-              :font-controlled="false"
-              class="h-48"
-            />
-          </template>
+          {{ org.shortName }}
         </div>
-        <div class="pt-2 p-8 md:pt-8 text-black dark:text-white">
-          <div
-            class="text-lg leading-tight line-clamp-1 font-medium group-hover:text-primary"
-          >
-            {{ org.shortName }}
-          </div>
-          <div class="mt-1 text-sm font-semibold tracking-wide line-clamp-1">
-            {{ org.municipality }}
-          </div>
-          <p
-            class="mt-2 text-gray-500 dark:text-gray-100 line-clamp-4 min-h-24 text-pretty"
-          >
-            {{ org.description }}
-          </p>
+        <p v-if="showFullName" class="line-clamp-1 text-sm italic text-muted">
+          {{ org.name }}
+        </p>
+        <div class="flex items-center gap-1.5 text-sm text-muted">
+          <UIcon name="i-lucide-map-pin" class="size-4 shrink-0" />
+          <span class="line-clamp-1">
+            {{ org.municipality }}, {{ regionName }}
+          </span>
         </div>
+        <OrganizationAnimalFocusBadges
+          :animal-focus="org.animalFocus"
+          size="md"
+        />
       </div>
     </div>
   </NuxtLink>
