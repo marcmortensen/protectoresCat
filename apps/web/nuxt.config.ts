@@ -124,6 +124,9 @@ export default defineNuxtConfig({
   routeRules: {
     "/**": { prerender: true },
     "/api/**": { prerender: false },
+    // Legacy redirects — remove after 2026-11-01
+    "/organizations": { redirect: { to: "/entitats", statusCode: 301 } },
+    "/organizations/**": { redirect: { to: "/entitats/**", statusCode: 301 } },
   },
   security: {
     headers: {
