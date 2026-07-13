@@ -5,6 +5,7 @@ command = "pnpm rebuild better-sqlite3 && pnpm --filter @protectorescat/web buil
 
 [build.environment]
   NODE_VERSION = "22"
+  NODE_OPTIONS = "--max-old-space-size=4096"
 
 [[headers]]
 for = "/*"

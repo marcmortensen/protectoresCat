@@ -100,6 +100,7 @@ export default defineNuxtConfig({
   nitro: {
     prerender: {
       crawlLinks: true,
+      concurrency: 2,
       routes: ["/sitemap.xml", "/robots.txt", "/entitats"],
       ignore: [isOrganizationsFilterPrerenderPath],
     },
