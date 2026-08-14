@@ -1,4 +1,6 @@
 <script setup lang="ts">
+const { openContactIntentWizard } = useContactIntentWizard();
+
 const items = [
   {
     label: "Vull adoptar un animal, què haig de fer?",
@@ -98,9 +100,14 @@ defineRouteRules({
       <p>
         Aquí trobaràs les preguntes més freqüents que rebem habitualment. Si no
         hi trobes la resposta que busques, no dubtis a contactar amb nosaltres a
-        <a class="text-primary" href="mailto:info@adoptar.cat"
-          >info@adoptar.cat</a
-        >.
+        <button
+          type="button"
+          class="text-primary cursor-pointer underline-offset-2 hover:underline"
+          @click="openContactIntentWizard"
+        >
+          info@adoptar.cat
+        </button>
+        .
       </p>
     </header>
     <section class="space-y-6 mt-2">

@@ -3,8 +3,9 @@ import type { FooterColumn, NavigationMenuItem } from "@nuxt/ui";
 import { isOrganizationsLandingRoute } from "~/utils/organizationsUrl";
 
 const { isModalActive } = useCookieControl();
+const { openContactIntentWizard } = useContactIntentWizard();
 
-const footerColumns: FooterColumn[] = [
+const footerColumns = computed<FooterColumn[]>(() => [
   {
     label: "Dades i informació",
     children: [
@@ -52,6 +53,14 @@ const footerColumns: FooterColumn[] = [
     label: "Ajuda",
     children: [
       {
+        label: "Contacta amb nosaltres",
+        icon: "i-lucide-mail",
+        onClick: (e: MouseEvent) => {
+          e.preventDefault();
+          openContactIntentWizard();
+        },
+      },
+      {
         label: "Preguntes freqüents",
         icon: "i-lucide-circle-question-mark",
         to: { name: "preguntes-frequents" },
@@ -61,15 +70,9 @@ const footerColumns: FooterColumn[] = [
         icon: "i-lucide-plus",
         to: { name: "proposa-entitat" },
       },
-      {
-        label: "Contacta amb nosaltres",
-        icon: "i-lucide-mail",
-        href: "mailto:info@adoptar.cat",
-        external: true,
-      },
     ],
   },
-];
+]);
 
 const route = useRoute();
 
@@ -189,9 +192,9 @@ const items = computed<NavigationMenuItem[]>(() => [
                   icon="i-lucide-mail"
                   color="neutral"
                   variant="ghost"
-                  href="mailto:info@adoptar.cat"
                   aria-label="Email"
-                  no-rel
+                  class="cursor-pointer"
+                  @click="openContactIntentWizard"
                 />
                 <UButton
                   icon="i-simple-icons-github"
@@ -209,5 +212,6 @@ const items = computed<NavigationMenuItem[]>(() => [
         </UFooterColumns>
       </UContainer>
     </UFooter>
+    <ContactIntentWizard />
   </div>
 </template>
