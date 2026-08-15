@@ -9476,7 +9476,6 @@ export const organizations: Organization[] = [
     municipalityInscription: `Masquefa`,
     municipality: `Masquefa`,
     contactEmail: 'animalistesmasquefa@gmail.com',
-    whatsAppPhone: '653955058',
     shelter: undefined,
     website: 'https://animalistesmasquefa.org',
     description: `Animalistes Masquefa som una associació sense ànim de lucre formada per un grup de voluntàries i voluntaris. Aquesta organització es va crear com un projecte social que tenia com a objectiu vetllar i controlar les colònies de gats del nostre poble, lluitant contra l'abandó i el maltractament animal. Els nostres esforços van orientats a aconseguir i mantenir una convivència equilibrada entre humans i felins, intentant controlar les colònies de gats mitjançant una alimentació controlada i un procés d'esterilització (aplicant el mètode CER: Captura, Esterilització i Retorn).`,
