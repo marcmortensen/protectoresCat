@@ -509,6 +509,7 @@ defineExpose({ pageLastUpdate, data });
               placeholder="Cerca per nom o municipi"
               class="w-full"
               icon="i-lucide-search"
+              :ui="{ base: 'text-sm' }"
             />
           </div>
           <div class="w-full sm:w-52 flex flex-col gap-y-2">

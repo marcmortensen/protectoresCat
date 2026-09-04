@@ -372,15 +372,7 @@ export const organizations: Organization[] = [
     province: 'girona',
     description: `El Consell Comarcal de l’Alt Empordà ofereix un servei a través de l’empresa Serveis Zoològics La Devesa S.L.per a procedir a la recollida de gats i gossos perduts o abandonats al carrer. La majoria dels municipis de la comarca estan adherits mitjançant un conveni amb un cost anual proporcional a la seva població i un cost variable en funció dels serveis efectuats.`,
     adoptAnimalsURL: 'https://cuidam.mediambient-altemporda.org/Animals.aspx',
-    shelter: [
-      {
-        adress:
-          'Carretera N-260 de Figueres a Llançà al km 29,5, 17493 Marzà, Girona',
-        googleMapsLink: 'https://maps.app.goo.gl/knjrZyacTyJimAhi8',
-        phone: '649951599',
-        openingHoursURL: undefined,
-      },
-    ],
+    //https://maps.app.goo.gl/knjrZyacTyJimAhi8 -> google maps link
     animalFocus: 'cats&dogs',
     municipalityInscription: 'Figueres',
     municipality: 'Figueres',

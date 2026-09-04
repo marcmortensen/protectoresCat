@@ -126,9 +126,7 @@ useAppSeo({
 
 useSchemaOrg([
   defineOrganization({
-    "@id": computed(
-      () => `${site.url}/entitats/${org.value?.slug || ""}#org`
-    ),
+    "@id": computed(() => `${site.url}/entitats/${org.value?.slug || ""}#org`),
     name: computed(() => org.value?.shortName),
     legalName: computed(() => org.value?.name),
     url: computed(() => `${site.url}/entitats/${org.value?.slug || ""}`),
@@ -161,7 +159,6 @@ useSchemaOrg([
     <div class="h-7 w-10">
       <USkeleton class="h-9 w-9 rounded-lg" />
     </div>
-    <USkeleton class="h-20 w-full rounded-lg" />
     <header
       class="flex flex-col lg:flex-row justify-between gap-6 w-full items-start"
     >
@@ -180,6 +177,7 @@ useSchemaOrg([
       </div>
       <USkeleton class="h-48 w-full sm:w-48 lg:shrink-0 rounded-lg" />
     </header>
+    <USkeleton class="h-20 w-full rounded-lg" />
     <div class="flex flex-col gap-3">
       <USkeleton class="h-6 w-18 rounded-md" />
       <USkeleton class="h-6 w-24 rounded-md" />
@@ -233,22 +231,11 @@ useSchemaOrg([
                 class: 'h-48 sm:w-full lg:h-full lg:w-48 max-h-48',
               }"
             />
-            <template v-else>
-              <SvgoAnimalsCat1
-                v-if="
-                  org.animalFocus === 'cats&dogs' || org.animalFocus === 'cats'
-                "
-                :font-controlled="false"
-                class="h-24 md:h-48"
-              />
-              <SvgoAnimalsDog5
-                v-if="
-                  org.animalFocus === 'cats&dogs' || org.animalFocus === 'dogs'
-                "
-                :font-controlled="false"
-                class="h-24 md:h-48"
-              />
-            </template>
+            <UIcon
+              v-else
+              name="i-lucide-building-2"
+              class="size-16 text-gray-300 dark:text-gray-400"
+            />
           </div>
           <div class="flex flex-col justify-center gap-1">
             <h1 class="text-2xl font-bold mb-1">
@@ -422,7 +409,7 @@ useSchemaOrg([
           <dt class="font-semibold">Pàgina web:</dt>
           <dd>
             <UButton
-              class="text-gray-700 dark:text-gray-200 w-full"
+              class="text-gray-700 dark:text-gray-200 w-full pl-0"
               :href="org.website"
               color="primary"
               variant="link"
