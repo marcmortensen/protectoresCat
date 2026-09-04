@@ -1,0 +1,35 @@
+{
+  "id": "5b0608c5",
+  "slug": "gats-la-selva",
+  "name": "Associació Gats de la Selva",
+  "shortName": "Gats de la Selva",
+  "contactEmail": "gatsdelaselva@gmail.com",
+  "region": "selva",
+  "province": "girona",
+  "description": "Som un grup de persones voluntàries que gestionem colònies felines a la zona de Maçanet de la Selva i Vidreres. Hem creat aquesta organització amb l’objectiu de poder ajudar els animals sense llar. NO tenim REFUGI.",
+  "adoptAnimalsURL": "https://www.instagram.com/gatsdelaselva/",
+  "animalFocus": "cats",
+  "associativeInscriptionNumber": "66404",
+  "dateOfInscription": "2019-10-18T00:00:00.000Z",
+  "municipality": "Vidreres",
+  "municipalityInscription": "Vidreres",
+  "isMunicipal": false,
+  "isActive": true,
+  "lastUpdate": "2026-09-04T00:00:00.000Z",
+  "enabledLogoUsage": true,
+  "socials": [
+    {
+      "type": "instagram",
+      "url": "https://www.instagram.com/gatsdelaselva/"
+    },
+    {
+      "type": "facebook",
+      "url": "https://www.facebook.com/gatsdelaselva"
+    }
+  ],
+  "sitemap": {
+    "lastmod": "2026-09-04T00:00:00.000Z",
+    "changefreq": "monthly",
+    "priority": 0.5
+  }
+}
