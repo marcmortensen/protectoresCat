@@ -136,14 +136,16 @@ const items = computed<NavigationMenuItem[]>(() => [
       }"
       title="Adoptar.cat"
     >
-      <template #title>
-        <UColorModeButton class="cursor-pointer flex sm:hidden" />
-        <SvgoLogo
-          filled
-          :font-controlled="false"
-          class="absolute inset-x-0 mx-auto lg:ml-4 lg:left-0 top-1 z-10 shadow-md h-16 w-56 sm:h-18 bg-white dark:bg-gray-900 flex items-center justify-center hover:text-red-400 text-[#D3B99E] transition-all duration-300 active:text-red-400"
-          alt="logo"
-        />
+      <template #left>
+        <UColorModeButton class="cursor-pointer flex lg:hidden" />
+        <NuxtLink to="/" aria-label="Adoptar.cat">
+          <SvgoLogo
+            filled
+            :font-controlled="false"
+            class="absolute inset-x-0 mx-auto lg:ml-4 lg:left-0 top-1 z-10 shadow-md h-16 w-56 sm:h-18 bg-white dark:bg-gray-900 flex items-center justify-center hover:text-red-400 text-[#D3B99E] transition-all duration-300 active:text-red-400"
+            alt="logo"
+          />
+        </NuxtLink>
       </template>
 
       <UNavigationMenu variant="link" :items="items" class="w-full" />
