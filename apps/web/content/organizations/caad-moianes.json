@@ -6,18 +6,16 @@
   "logo": "http://caadmoianes.moia.cat/wp-content/uploads/2017/01/caadm_logo-1.jpg",
   "contactEmail": "caadmoianes@moia.cat",
   "contactPhone": "662615731",
-  "website": "http://caadmoianes.moia.cat",
   "region": "moianes",
   "province": "barcelona",
   "description": "Centre d’acollida d'animals domèstics per a la seva recuperació i adopció. Es compta amb l'ajuda de voluntaris per al benestar dels animals.",
-  "adoptAnimalsURL": "http://caadmoianes.moia.cat/animals/",
+  "adoptAnimalsURL": "https://www.instagram.com/caadmoianes/",
   "animalFocus": "cats&dogs",
   "shelter": [
     {
       "adress": "a la N-141C al km 29 (carretera de VIc), al final del polígon Pla Romaní (zona industrial) Moià.",
       "googleMapsLink": "https://maps.app.goo.gl/SARPrRwM7heL1GUD6",
-      "phone": "662615731",
-      "openingHoursURL": "http://caadmoianes.moia.cat/contactar/"
+      "phone": "662615731"
     }
   ],
   "idZoologicalNucleus": "B25/00710",
@@ -25,7 +23,7 @@
   "municipalityInscription": "Moià",
   "isMunicipal": false,
   "isActive": true,
-  "lastUpdate": "2025-10-31T00:00:00.000Z",
+  "lastUpdate": "2026-09-09T00:00:00.000Z",
   "socials": [
     {
       "type": "facebook",
@@ -37,7 +35,7 @@
     }
   ],
   "sitemap": {
-    "lastmod": "2025-10-31T00:00:00.000Z",
+    "lastmod": "2026-09-09T00:00:00.000Z",
     "changefreq": "monthly",
     "priority": 0.5
   }

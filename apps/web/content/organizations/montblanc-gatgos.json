@@ -6,7 +6,6 @@
   "logo": "https://gatigosmontblanc.es/wp-content/uploads/2023/05/gatigos.png",
   "contactEmail": "montblanc.gatigos@gmail.com",
   "contactPhone": "628356097",
-  "website": "https://gatigosmontblanc.es",
   "region": "conca-de-barbera",
   "province": "tarragona",
   "description": "Som una associació de Montblanc que tenim l'objectiu de millorar les condicions dels animals que viuen al carrer, els que són abandonats i els que estan perduts. Ens dediquem a alimentar, esterilitzar i vetllar pel benestar dels gats i gossos de la nostra vila. També ens encarreguem de buscar-los una llar, vetllant perquè sigui una adopció responsable i definitiva. La nostra tasca és possible gràcies a la col·laboració de voluntaris i a les aportacions econòmiques de la gent que ens ajuda a tirar endavant el projecte.",
@@ -18,7 +17,7 @@
   "municipalityInscription": "Montblanc",
   "isMunicipal": false,
   "isActive": true,
-  "lastUpdate": "2026-04-03T00:00:00.000Z",
+  "lastUpdate": "2026-09-09T00:00:00.000Z",
   "socials": [
     {
       "type": "instagram",
@@ -30,7 +29,7 @@
     }
   ],
   "sitemap": {
-    "lastmod": "2026-04-03T00:00:00.000Z",
+    "lastmod": "2026-09-09T00:00:00.000Z",
     "changefreq": "monthly",
     "priority": 0.5
   }

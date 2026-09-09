@@ -1340,7 +1340,7 @@
       "name": "Associació Canigat Vallbona d'Anoia",
       "shortName": "Canigat",
       "contactEmail": "miau@canigat.org",
-      "website": "https://canigat.org",
+      "website": "https://www.totesvida.org",
       "region": "anoia",
       "province": "barcelona",
       "description": "Canigat Vallbona d’Anoia és una associació sense ànim de lucre formada només per persones voluntàries que vetllem pel benestar animal. La nosta activitat principal és la creació i gestió de colònies de gats comunitaris en els municipis on actuem, busquem localitzacions i mirem com generar un espai d’alimentació i refugi de manera segura per ells i que no sigui molt visible. Esterilitzem els gats mitjançant el mètode CER (Captura, Esterilització i Retorn), els alimentem i fem seguiment de salut. Rescatem cadells, animals abandonats i/o ferits per donar-los una nova oportunitat a través d’adopcions responsables i oferir-los una nova vida ben lluny del carrer. Treballem amb voluntaris dels mateixos municipis i juntament amb els consistoris assessorem i ajudem a pacificar situacions que a vegades es generen entre veïns en relació amb els animals.",
@@ -1351,7 +1351,7 @@
       "municipality": "Vallbona d'Anoia",
       "municipalityInscription": "Vallbona d'Anoia",
       "isMunicipal": false,
-      "lastUpdate": "2025-11-03T00:00:00.000Z",
+      "lastUpdate": "2026-09-09T00:00:00.000Z",
       "socials": [
         {
           "type": "facebook",
@@ -1436,25 +1436,23 @@
       "shortName": "CAADM",
       "contactEmail": "caadmoianes@moia.cat",
       "contactPhone": "662615731",
-      "website": "http://caadmoianes.moia.cat",
       "region": "moianes",
       "province": "barcelona",
       "description": "Centre d’acollida d'animals domèstics per a la seva recuperació i adopció. Es compta amb l'ajuda de voluntaris per al benestar dels animals.",
-      "adoptAnimalsURL": "http://caadmoianes.moia.cat/animals/",
+      "adoptAnimalsURL": "https://www.instagram.com/caadmoianes/",
       "animalFocus": "cats&dogs",
       "shelter": [
         {
           "adress": "a la N-141C al km 29 (carretera de VIc), al final del polígon Pla Romaní (zona industrial) Moià.",
           "googleMapsLink": "https://maps.app.goo.gl/SARPrRwM7heL1GUD6",
-          "phone": "662615731",
-          "openingHoursURL": "http://caadmoianes.moia.cat/contactar/"
+          "phone": "662615731"
         }
       ],
       "idZoologicalNucleus": "B25/00710",
       "municipality": "Moià",
       "municipalityInscription": "Moià",
       "isMunicipal": false,
-      "lastUpdate": "2025-10-31T00:00:00.000Z",
+      "lastUpdate": "2026-09-09T00:00:00.000Z",
       "socials": [
         {
           "type": "facebook",
@@ -1538,10 +1536,10 @@
     {
       "id": "dcd87b37",
       "slug": "protectora-animals-osona",
-      "name": " Protectora d'Animals d'Osona",
+      "name": "Protectora d'Animals d'Osona",
       "shortName": "Protectora d'Animals d'Osona",
       "contactEmail": "infoproteosona@gmail.com",
-      "website": "http://www.protectoraosona.org",
+      "website": "https://protectoraosona.org",
       "region": "osona",
       "province": "barcelona",
       "description": "La Protectora d'Animals d'Osona som una associació sense ànim de lucre que treballem des de fa més de 30 anys per acollir, cuidar i promoure l'adopció de gossos i gats abandonats. Estem inscrits al registre d'entitats de protecció i defensa dels animals de la Generalitat de Catalunya. Els nostres objectius són ajudar els gossos i gats abandonats perquè tinguin l'oportunitat d'una vida digne amb famílies responsables que els cuidin i estimin per a la resta de la seva vida, fomentar la tinença responsable d'animals de companyia i evitar l'abandonament i el maltractament, ajudar els propietaris de gossos i gats perduts a retrobar-los, i sensibilitzar la societat d'adoptar en comptes de comprar.",
@@ -1558,7 +1556,7 @@
       "municipality": "Gurb",
       "municipalityInscription": "Gurb",
       "isMunicipal": false,
-      "lastUpdate": "2025-10-31T00:00:00.000Z",
+      "lastUpdate": "2026-09-09T00:00:00.000Z",
       "socials": [
         {
           "type": "facebook",
@@ -1620,38 +1618,17 @@
       ]
     },
     {
-      "id": "ec549749",
-      "slug": "arda",
-      "name": "Associació de Rescat i Defensa Animal ARDA",
-      "shortName": "ARDA",
-      "contactEmail": "arda.associacio@gmail.com",
-      "whatsAppPhone": "661663083",
-      "contactPhone": "675652289",
-      "website": "https://arda.es",
-      "region": "baix-penedes",
-      "province": "tarragona",
-      "description": "ARDA va ser fundada per rescatar gossos abandonats. Al principi només treballava amb cases d'acollida i amb algun voluntari, però quan va començar a veure que els gossos grans, més vells i adults o malalts no tenien gairebé oportunitats, crec el projecte de LA CASITA D'ARDA. Aquest projecte va ser difícil començar-lo, però amb uns anys treballant dur, es va crear LA CASETA D'ARDA, un espai per a ells, destinat a donar-los una llar temporal, lliure de gàbies, on viure tranquils, vivint en rajada amb totes les comoditats possibles i cures necessaris, i vivint en un entorn amb prou espai on poder jugar, córrer i viure en llibertat, envoltats d'afecte, on visquessin els nostres rescatats de la manera més còmoda i la més semblant a una llar, amb lajuda de voluntaris. Amb el temps, aquesta gran família ha crescut molt i actualment LA CASETA D'ARDA cuida i protegeix 59 gossos de diferents edats i mides, els quals en aquest ambient viuen feliços, mentre esperen la seva oportunitat de trobar una família.",
-      "adoptAnimalsURL": "https://arda.es/listado",
-      "animalFocus": "dogs",
-      "associativeInscriptionNumber": "53866",
-      "dateOfInscription": "2014-08-14T00:00:00.000Z",
-      "municipality": "el Vendrell",
-      "municipalityInscription": "el Vendrell",
-      "isMunicipal": false,
-      "lastUpdate": "2025-10-31T00:00:00.000Z"
-    },
-    {
       "id": "0cc09299",
       "slug": "animals-tarragona",
       "name": "La Societat Protectora d'Animals i Plantes de Tarragona",
       "shortName": "Protectora d'Animals de Tarragona",
       "contactEmail": "laprotectora@gmail.com",
       "contactPhone": "653073713",
-      "website": "https://protectoratgn.protecms.com",
+      "website": "https://protectoratgn.sukycms.com",
       "region": "tarragones",
       "province": "tarragona",
       "description": "La Societat Protectora d'Animals i Plantes de Tarragona es va fundar als anys 60 per un grup d'amants dels animals. Després d'anys acollint animals en cases particulars, va aconseguir el seu primer refugi i, el 2003, gràcies a l'Ajuntament de Tarragona, es va inaugurar el refugi actual al Polígon Riuclar. Amb més de 60 persones entre voluntaris i treballadors, l'organització es dedica a acollir animals abandonats i buscar-los una nova llar, mentre els cuiden a les seves instal·lacions.",
-      "adoptAnimalsURL": "https://protectoratgn.protecms.com/animales?name=&kind=&status=adoption&sex=&birth_date=",
+      "adoptAnimalsURL": "https://protectoratgn.sukycms.com/animals",
       "animalFocus": "cats&dogs",
       "shelter": [
         {
@@ -1666,7 +1643,7 @@
       "municipality": "Tarragona",
       "municipalityInscription": "Tarragona",
       "isMunicipal": false,
-      "lastUpdate": "2025-08-14T00:00:00.000Z",
+      "lastUpdate": "2026-09-09T00:00:00.000Z",
       "socials": [
         {
           "type": "facebook",
@@ -1888,18 +1865,18 @@
       "shortName": "Engrescats",
       "whatsAppPhone": "620847048",
       "contactPhone": "620847048",
-      "website": "https://engrescades.protecms.com",
+      "website": "https://engrescades.sukycms.com",
       "region": "montsia",
       "province": "tarragona",
       "description": "L'Associació Engrescats de les Terres de l'Ebre és una entitat sense ànim de lucre que treballa per al rescat i la protecció d'animals abandonats o maltractats, principalment gossos i gats. Es dediquen a buscar-los llars definitives mitjançant processos d'adopció responsables, a més d'oferir-los atenció veterinària, alimentació i cura mentre esperen ser adoptats. L'associació promou el respecte cap als animals, fomenta la sensibilització ciutadana contra l'abandonament i defensa una tinença responsable. Tot el seu treball es basa en l'ajuda de voluntaris i donacions.",
-      "adoptAnimalsURL": "https://engrescades.protecms.com/animales?estado=en-adopcion",
+      "adoptAnimalsURL": "https://engrescades.sukycms.com/animals",
       "animalFocus": "cats&dogs",
       "shelter": [
         {
           "adress": "Polígon tosses 29, parcel·la 108 – 43870 Amposta (Tarragona)",
           "googleMapsLink": "https://maps.app.goo.gl/6KM5mtdefRrPz8BV7",
           "phone": "620847048",
-          "openingHoursURL": "https://engrescades.protecms.com/pagina/1553-on-som-i-quan-venir"
+          "openingHoursURL": "https://engrescades.sukycms.com/p/on-som-i-quan-venir"
         }
       ],
       "associativeInscriptionNumber": "50771",
@@ -2095,11 +2072,11 @@
       "shortName": "Refugi la Segarra",
       "contactEmail": "refugilasegarra@hotmail.com",
       "contactPhone": "680164015",
-      "website": "https://www.refugisegarra.org",
+      "website": "https://refugisegarra.org",
       "region": "segarra",
       "province": "lleida",
       "description": "Som la llar provisional de tots aquells gossos que són abandonats al municipi de Cervera. Els cuidem, els alimentem i els hi donem tot l'afecte que podem, mentre intentem trobar per a ells una llar definitiva amb uns bons adoptants que els considerin un membre més de la família. Els costos són alts i necessitem la vostra col·laboració per a poder cobrir les despeses veterinàries, els medicaments, el manteniment de les instal·lacions, etc. Tot ajuda!.",
-      "adoptAnimalsURL": "https://www.refugisegarra.org/animales?especie=perros&estado=en-adopcion",
+      "adoptAnimalsURL": "https://refugisegarra.org/animals?species=dog&status%5B0%5D=507&status%5B1%5D=509",
       "animalFocus": "dogs",
       "shelter": [
         {
@@ -2747,7 +2724,7 @@
       "shortName": "Reus Gats",
       "contactEmail": "reusgats@gmail.com",
       "whatsAppPhone": "615454647",
-      "website": "https://www.reusgats.org",
+      "website": "https://www.reusgats.es",
       "region": "baix-camp",
       "province": "tarragona",
       "description": "REUS GATS és una associació que va néixer d'un grup de persones que comparteixen les mateixes inquietuds pels gats. Constituïda des del 2011 a Reus, el nostre objectiu és proporcionar una vida millor a tots aquells gats que viuen als nostres carrers. Fomentem l'adopció via Facebook als qui han estat víctimes de l'abandonament, auxiliem els malalts o ferits, i els proporcionem l'atenció veterinària que necessitin.",
@@ -3574,18 +3551,18 @@
       "contactEmail": "sitgesangels@gmail.com",
       "whatsAppPhone": "605874355",
       "contactPhone": "605874355",
-      "website": "https://sitgesangels.protecms.com",
+      "website": "https://sitgesangels.sukycms.com",
       "region": "barcelones",
       "province": "barcelona",
       "description": "Som una ONG que dóna protecció, menjar i atenció veterinària a animals abandonats. Estem 100% anti sacrifici. Durant 20 anys de feina hem rescatat més que 6000 gossos, gats i altres animals de la fam, la malaltia, l'abandó i la mort imminent, i els hem trobat cases a tot Europa. En aquest moment donem aixopluc a uns 40 gossos, gats i altres animals que necessiten la teva ajuda.",
-      "adoptAnimalsURL": "https://sitgesangels.protecms.com/animales?name=&kind=dog&status=adoption&sex=&birth_date=",
+      "adoptAnimalsURL": "https://sitgesangels.sukycms.com/animals",
       "animalFocus": "cats&dogs",
       "associativeInscriptionNumber": "58048",
       "dateOfInscription": "2016-03-03T00:00:00.000Z",
       "municipality": "Badalona",
       "municipalityInscription": "Badalona",
       "isMunicipal": false,
-      "lastUpdate": "2026-02-03T00:00:00.000Z",
+      "lastUpdate": "2026-09-09T00:00:00.000Z",
       "socials": [
         {
           "type": "instagram",
@@ -4167,18 +4144,18 @@
       "name": "Associació Amics dels Animals de Cunit",
       "shortName": "AMANCU",
       "contactEmail": "amancu.amancu@gmail.com",
-      "website": "https://amancu.protecms.com",
+      "website": "https://amancu.sukycms.com",
       "region": "baix-penedes",
       "province": "tarragona",
       "description": "AMANCU va ser creada el 2016 per voluntaris amb l'objectiu de millorar el benestar dels gossos i els gats de la gossera municipal de Cunit. Al març de 2024, després de 8 anys gestionant la gossera municipal de Cunit, vam començar el nostre camí com a associació sense cap mena d'ajuda pública. No hem abandonat cap dels peludxs que teníem, tots estan amb nosaltres al refugi o en cases d'acollida. A la nostra nova llar no hi havia més que una casa, així que ens vam posar a construir totes les gàbies, una a una, pensant en cadascun d'ells.",
-      "adoptAnimalsURL": "https://amancu.protecms.com/animales",
+      "adoptAnimalsURL": "https://amancu.sukycms.com/animals",
       "animalFocus": "cats&dogs",
       "associativeInscriptionNumber": "59596",
       "dateOfInscription": "2016-10-26T00:00:00.000Z",
       "municipality": "Cunit",
       "municipalityInscription": "Cunit",
       "isMunicipal": false,
-      "lastUpdate": "2026-02-03T00:00:00.000Z",
+      "lastUpdate": "2026-09-09T00:00:00.000Z",
       "socials": [
         {
           "type": "instagram",
@@ -4539,7 +4516,7 @@
       "name": "Associació Amics dels Animals Santa Eulàlia de Ronçana",
       "shortName": "ADA Santa Eulàlia",
       "contactEmail": "ada.ser3343@gmail.com",
-      "website": "https://amicsdelsanimalsser.my.canva.site",
+      "website": "https://hemiaaron9.wixsite.com/amics-dels-animals",
       "region": "valles-oriental",
       "province": "barcelona",
       "description": "Som l'associació Amics Dels Animals Santa Eulàlia (ADA Santa Eulàlia de Ronçana), un grup de voluntaris comprometits amb el benestar dels gats de carrer de la nostra comunitat. El nostre objectiu principal és gestionar colònies de gats de carrer i ajudar a mantenir aquests animals sans i feliços. Apliquem al mètode CER i trobem els animals perduts o abandonats de manera altruista.",
@@ -5533,18 +5510,18 @@
       "name": "Associació Gats i Gossos Sant Feliu",
       "shortName": "GGSF",
       "contactEmail": "gatsigossosfeliu@gmail.com",
-      "website": "https://gatsigossos.protecms.com",
+      "website": "https://gatsigossos.sukycms.com",
       "region": "baix-llobregat",
       "province": "barcelona",
       "description": "Gats i Gossos Sant Feliu és una associació sense ànim de lucre de Sant Feliu de Llobregat dedicada a la lluita per la protecció i la defensa dels animals del municipi inscrita com a tal al registre d'entitats de la Generalitat de Catalunya. Es treballa amb cases d´acollida, ja que fins ara no disposa de refugi. GGSF s'ocupa de la gestió de colònies i es vol establir protocols davant dels avisos de casos de gats i/o gossos perduts, maltractaments i cessions al municipi.",
-      "adoptAnimalsURL": "https://gatsigossos.protecms.com/animales?status-in=adoption%2Creserved",
+      "adoptAnimalsURL": "https://gatsigossos.sukycms.com/animals",
       "animalFocus": "cats",
       "associativeInscriptionNumber": "57431",
       "dateOfInscription": "2015-11-20T00:00:00.000Z",
       "municipality": "Sant Feliu de Llobregat",
       "municipalityInscription": "Sant Feliu de Llobregat",
       "isMunicipal": false,
-      "lastUpdate": "2026-04-03T00:00:00.000Z",
+      "lastUpdate": "2026-09-09T00:00:00.000Z",
       "socials": [
         {
           "type": "instagram",
@@ -5854,11 +5831,10 @@
       "slug": "apao",
       "name": "Associació Protectora d'Animals de l'Ordal",
       "shortName": "APAO",
-      "website": "https://apaocat.com",
       "region": "baix-llobregat",
       "province": "barcelona",
       "description": "L'associació APAO es crea el 15 de gener del 2010 arran del rescat urgent de 100 gats i 3 gossos que havien de ser desnonats d'un refugi que no reunia permisos ni condicions. En 48 hores trobem una masia de lloguer, adeqüem diversos espais i els traslladem.El nostre principal objectiu és consolidar el refugi que hem creat que està dedicat especialment per a gats, però també al nostre projecte hi ha dedicada una part per a gossos que per la seva edat o minusvalidesa no poden viure en altres refugis on se'ls dóna una atenció especial.",
-      "adoptAnimalsURL": "https://www.facebook.com/ProtectoraSar",
+      "adoptAnimalsURL": "https://www.instagram.com/apaocatsanctuary/",
       "animalFocus": "cats",
       "associativeInscriptionNumber": "41691",
       "dateOfInscription": "2010-03-08T00:00:00.000Z",
@@ -6780,7 +6756,6 @@
       "shortName": "Montblanc GatGos",
       "contactEmail": "montblanc.gatigos@gmail.com",
       "contactPhone": "628356097",
-      "website": "https://gatigosmontblanc.es",
       "region": "conca-de-barbera",
       "province": "tarragona",
       "description": "Som una associació de Montblanc que tenim l'objectiu de millorar les condicions dels animals que viuen al carrer, els que són abandonats i els que estan perduts. Ens dediquem a alimentar, esterilitzar i vetllar pel benestar dels gats i gossos de la nostra vila. També ens encarreguem de buscar-los una llar, vetllant perquè sigui una adopció responsable i definitiva. La nostra tasca és possible gràcies a la col·laboració de voluntaris i a les aportacions econòmiques de la gent que ens ajuda a tirar endavant el projecte.",
@@ -6791,7 +6766,7 @@
       "municipality": "Montblanc",
       "municipalityInscription": "Montblanc",
       "isMunicipal": false,
-      "lastUpdate": "2026-04-03T00:00:00.000Z",
+      "lastUpdate": "2026-09-09T00:00:00.000Z",
       "socials": [
         {
           "type": "instagram",
@@ -7707,7 +7682,7 @@
       "name": "Associació El Solar dels Gats",
       "shortName": "El Solar dels Gats",
       "contactEmail": "elsolardelsgats@gmail.com",
-      "website": "https://elsolardelsgats.com",
+      "website": "https://elsolardelsgats.es",
       "region": "valles-occidental",
       "province": "barcelona",
       "description": "Som una associació sense ànim de lucre que gestiona íntegrament un espai amb més de 200 gats i gates.",
@@ -7718,7 +7693,7 @@
       "municipality": "Sabadell",
       "municipalityInscription": "Sabadell",
       "isMunicipal": false,
-      "lastUpdate": "2025-10-03T00:00:00.000Z",
+      "lastUpdate": "2026-09-09T00:00:00.000Z",
       "socials": [
         {
           "type": "facebook",
@@ -9226,39 +9201,6 @@
       ]
     },
     {
-      "id": "93c0cfd2",
-      "slug": "moguda-gatuna",
-      "name": "Moguda Gatuna Associació",
-      "shortName": "Moguda Gatuna",
-      "contactEmail": "info@mogudagatuna.org",
-      "website": "https://mogudagatuna.org",
-      "region": "valles-occidental",
-      "province": "barcelona",
-      "description": "Som una associació que des de 2015 treballa i lluita per millorar les condicions de vida de la comunitat de gats de la nostra localitat, Sta. Perpètua de Mogoda, que actualment no està recolzada prou. Intentem socórrer gats abandonats, ferits, a sensibilitzar la població per a una tinença responsable.",
-      "adoptAnimalsURL": "https://www.instagram.com/moguda_gatuna/",
-      "animalFocus": "cats",
-      "associativeInscriptionNumber": "56793",
-      "dateOfInscription": "2015-07-23T00:00:00.000Z",
-      "municipality": "Santa Perpètua de Mogoda",
-      "municipalityInscription": "Santa Perpètua de Mogoda",
-      "isMunicipal": false,
-      "lastUpdate": "2025-10-12T00:00:00.000Z",
-      "socials": [
-        {
-          "type": "instagram",
-          "url": "https://www.instagram.com/moguda_gatuna/"
-        },
-        {
-          "type": "facebook",
-          "url": "https://www.facebook.com/mogudagatuna/"
-        },
-        {
-          "type": "tiktok",
-          "url": "https://www.tiktok.com/@mogudagatuna"
-        }
-      ]
-    },
-    {
       "id": "bc096da3",
       "slug": "felina-sartilu",
       "name": "Associació Felina Sartilu",
@@ -9496,7 +9438,7 @@
       "contactEmail": "info.gavagats@gmail.com",
       "whatsAppPhone": "624627224",
       "contactPhone": "624627224",
-      "website": "https://gavagats.com",
+      "website": "https://gavagats.com/?page_id=54",
       "region": "baix-llobregat",
       "province": "barcelona",
       "description": "Gavà Gats (GVG), és una associació sense ànim de lucre en què ens encarreguem de dignificar la vida dels gats comunitaris mitjançant la creació de colònies felines. Per això utilitzem el mètode CER (Captura/Esterilització/Retorn) reconegut internacionalment com el més humanitari i eficaç per al control de colònies de gat i impulsat per l'Ajuntament de Gavà.",
@@ -9507,7 +9449,7 @@
       "municipality": "Gavà",
       "municipalityInscription": "Gavà",
       "isMunicipal": false,
-      "lastUpdate": "2025-10-12T00:00:00.000Z",
+      "lastUpdate": "2026-09-09T00:00:00.000Z",
       "socials": [
         {
           "type": "instagram",
@@ -9963,6 +9905,6 @@
       ]
     }
   ],
-  "total": 332,
-  "generatedAt": "2026-09-04T15:06:15.695Z"
+  "total": 330,
+  "generatedAt": "2026-09-09T16:53:12.824Z"
 }

@@ -6,7 +6,7 @@
   "contactEmail": "info.gavagats@gmail.com",
   "whatsAppPhone": "624627224",
   "contactPhone": "624627224",
-  "website": "https://gavagats.com",
+  "website": "https://gavagats.com/?page_id=54",
   "region": "baix-llobregat",
   "province": "barcelona",
   "description": "Gavà Gats (GVG), és una associació sense ànim de lucre en què ens encarreguem de dignificar la vida dels gats comunitaris mitjançant la creació de colònies felines. Per això utilitzem el mètode CER (Captura/Esterilització/Retorn) reconegut internacionalment com el més humanitari i eficaç per al control de colònies de gat i impulsat per l'Ajuntament de Gavà.",
@@ -18,7 +18,7 @@
   "municipalityInscription": "Gavà",
   "isMunicipal": false,
   "isActive": true,
-  "lastUpdate": "2025-10-12T00:00:00.000Z",
+  "lastUpdate": "2026-09-09T00:00:00.000Z",
   "socials": [
     {
       "type": "instagram",
@@ -34,7 +34,7 @@
     }
   ],
   "sitemap": {
-    "lastmod": "2025-10-12T00:00:00.000Z",
+    "lastmod": "2026-09-09T00:00:00.000Z",
     "changefreq": "monthly",
     "priority": 0.5
   }

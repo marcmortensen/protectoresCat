@@ -6,11 +6,11 @@
   "logo": "https://cdn.sukycms.com/shelters/288/images/logo.png",
   "contactEmail": "laprotectora@gmail.com",
   "contactPhone": "653073713",
-  "website": "https://protectoratgn.protecms.com",
+  "website": "https://protectoratgn.sukycms.com",
   "region": "tarragones",
   "province": "tarragona",
   "description": "La Societat Protectora d'Animals i Plantes de Tarragona es va fundar als anys 60 per un grup d'amants dels animals. Després d'anys acollint animals en cases particulars, va aconseguir el seu primer refugi i, el 2003, gràcies a l'Ajuntament de Tarragona, es va inaugurar el refugi actual al Polígon Riuclar. Amb més de 60 persones entre voluntaris i treballadors, l'organització es dedica a acollir animals abandonats i buscar-los una nova llar, mentre els cuiden a les seves instal·lacions.",
-  "adoptAnimalsURL": "https://protectoratgn.protecms.com/animales?name=&kind=&status=adoption&sex=&birth_date=",
+  "adoptAnimalsURL": "https://protectoratgn.sukycms.com/animals",
   "animalFocus": "cats&dogs",
   "shelter": [
     {
@@ -26,7 +26,7 @@
   "municipalityInscription": "Tarragona",
   "isMunicipal": false,
   "isActive": true,
-  "lastUpdate": "2025-08-14T00:00:00.000Z",
+  "lastUpdate": "2026-09-09T00:00:00.000Z",
   "enabledLogoUsage": true,
   "socials": [
     {
@@ -43,7 +43,7 @@
     }
   ],
   "sitemap": {
-    "lastmod": "2025-08-14T00:00:00.000Z",
+    "lastmod": "2026-09-09T00:00:00.000Z",
     "changefreq": "monthly",
     "priority": 0.5
   }

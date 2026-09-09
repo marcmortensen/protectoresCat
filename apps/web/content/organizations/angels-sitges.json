@@ -7,11 +7,11 @@
   "contactEmail": "sitgesangels@gmail.com",
   "whatsAppPhone": "605874355",
   "contactPhone": "605874355",
-  "website": "https://sitgesangels.protecms.com",
+  "website": "https://sitgesangels.sukycms.com",
   "region": "barcelones",
   "province": "barcelona",
   "description": "Som una ONG que dóna protecció, menjar i atenció veterinària a animals abandonats. Estem 100% anti sacrifici. Durant 20 anys de feina hem rescatat més que 6000 gossos, gats i altres animals de la fam, la malaltia, l'abandó i la mort imminent, i els hem trobat cases a tot Europa. En aquest moment donem aixopluc a uns 40 gossos, gats i altres animals que necessiten la teva ajuda.",
-  "adoptAnimalsURL": "https://sitgesangels.protecms.com/animales?name=&kind=dog&status=adoption&sex=&birth_date=",
+  "adoptAnimalsURL": "https://sitgesangels.sukycms.com/animals",
   "animalFocus": "cats&dogs",
   "associativeInscriptionNumber": "58048",
   "dateOfInscription": "2016-03-03T00:00:00.000Z",
@@ -19,7 +19,7 @@
   "municipalityInscription": "Badalona",
   "isMunicipal": false,
   "isActive": true,
-  "lastUpdate": "2026-02-03T00:00:00.000Z",
+  "lastUpdate": "2026-09-09T00:00:00.000Z",
   "socials": [
     {
       "type": "instagram",
@@ -31,7 +31,7 @@
     }
   ],
   "sitemap": {
-    "lastmod": "2026-02-03T00:00:00.000Z",
+    "lastmod": "2026-09-09T00:00:00.000Z",
     "changefreq": "monthly",
     "priority": 0.5
   }
