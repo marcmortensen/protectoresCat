@@ -1,0 +1,35 @@
+{
+  "id": "ee5fcfae",
+  "slug": "elsbonsgats",
+  "name": "Associació Els Bons Gats",
+  "shortName": "Els Bons Gats",
+  "contactEmail": "elsbonsgats@gmail.com",
+  "website": "https://elsbonsgats.wordpress.com",
+  "region": "baix-emporda",
+  "province": "girona",
+  "description": "Els Bons Gats, una associació que des de fa més d’una dècada treballa per millorar la vida dels gats d’Albons i dels municipis del seu entorn. El que va començar com una iniciativa personal de la Dolors Costa s’ha convertit, amb els anys, en una xarxa de persones, entitats i institucions compromeses amb el benestar animal. Una tasca que combina el rescat, la cura, l’esterilització i l’adopció responsable, amb l’objectiu de donar una segona oportunitat als gats que més ho necessiten i, alhora, construir una convivència més respectuosa entre els animals i la comunitat.",
+  "adoptAnimalsURL": "https://www.instagram.com/elsbonsgats/",
+  "animalFocus": "cats",
+  "associativeInscriptionNumber": "56272",
+  "dateOfInscription": "2015-06-01T00:00:00.000Z",
+  "municipality": "Albons",
+  "municipalityInscription": "Albons",
+  "isMunicipal": false,
+  "isActive": true,
+  "lastUpdate": "2026-09-13T00:00:00.000Z",
+  "socials": [
+    {
+      "type": "instagram",
+      "url": "https://www.instagram.com/elsbonsgats/"
+    },
+    {
+      "type": "facebook",
+      "url": "https://www.facebook.com/elsbonsgats"
+    }
+  ],
+  "sitemap": {
+    "lastmod": "2026-09-13T00:00:00.000Z",
+    "changefreq": "monthly",
+    "priority": 0.5
+  }
+}

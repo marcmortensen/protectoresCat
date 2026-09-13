@@ -9438,7 +9438,7 @@
       "contactEmail": "info.gavagats@gmail.com",
       "whatsAppPhone": "624627224",
       "contactPhone": "624627224",
-      "website": "https://gavagats.com/?page_id=54",
+      "website": "https://gavagats.com",
       "region": "baix-llobregat",
       "province": "barcelona",
       "description": "Gavà Gats (GVG), és una associació sense ànim de lucre en què ens encarreguem de dignificar la vida dels gats comunitaris mitjançant la creació de colònies felines. Per això utilitzem el mètode CER (Captura/Esterilització/Retorn) reconegut internacionalment com el més humanitari i eficaç per al control de colònies de gat i impulsat per l'Ajuntament de Gavà.",
@@ -9903,8 +9903,96 @@
           "url": "https://www.facebook.com/gatsdelaselva"
         }
       ]
+    },
+    {
+      "id": "ee5fcfae",
+      "slug": "elsbonsgats",
+      "name": "Associació Els Bons Gats",
+      "shortName": "Els Bons Gats",
+      "contactEmail": "elsbonsgats@gmail.com",
+      "website": "https://elsbonsgats.wordpress.com",
+      "region": "baix-emporda",
+      "province": "girona",
+      "description": "Els Bons Gats, una associació que des de fa més d’una dècada treballa per millorar la vida dels gats d’Albons i dels municipis del seu entorn. El que va començar com una iniciativa personal de la Dolors Costa s’ha convertit, amb els anys, en una xarxa de persones, entitats i institucions compromeses amb el benestar animal. Una tasca que combina el rescat, la cura, l’esterilització i l’adopció responsable, amb l’objectiu de donar una segona oportunitat als gats que més ho necessiten i, alhora, construir una convivència més respectuosa entre els animals i la comunitat.",
+      "adoptAnimalsURL": "https://www.instagram.com/elsbonsgats/",
+      "animalFocus": "cats",
+      "associativeInscriptionNumber": "56272",
+      "dateOfInscription": "2015-06-01T00:00:00.000Z",
+      "municipality": "Albons",
+      "municipalityInscription": "Albons",
+      "isMunicipal": false,
+      "lastUpdate": "2026-09-13T00:00:00.000Z",
+      "socials": [
+        {
+          "type": "instagram",
+          "url": "https://www.instagram.com/elsbonsgats/"
+        },
+        {
+          "type": "facebook",
+          "url": "https://www.facebook.com/elsbonsgats"
+        }
+      ]
+    },
+    {
+      "id": "800dedee",
+      "slug": "adopta-pla-de-lestany",
+      "name": "Adopta Pla de l'Estany",
+      "shortName": "Adopta Pla de l'Estany",
+      "contactEmail": "recollidaanimals@gmail.com",
+      "whatsAppPhone": "639382585",
+      "contactPhone": "639382585",
+      "website": "https://adoptaplaestany.cat/",
+      "region": "pla-de-lestany",
+      "province": "girona",
+      "description": "Adopta Pla de l’Estany és un refugi i centre d’acollida d’animals situat a Banyoles que treballa per donar protecció i una nova oportunitat a gossos i gats que han estat abandonats, perduts o que necessiten una llar. El seu principal objectiu és facilitar-ne l’adopció i el benestar, alhora que ofereix suport en la gestió d’animals perduts o trobats i en les colònies de gats. També promou la participació ciutadana mitjançant el voluntariat, les acollides i les donacions.",
+      "adoptAnimalsURL": "https://adoptaplaestany.cat/guia-adopcio/",
+      "animalFocus": "cats&dogs",
+      "shelter": [
+        {
+          "adress": "Carrer de Puigpalter, 17820 Banyoles, Girona",
+          "googleMapsLink": "https://maps.app.goo.gl/72WLnTpEW4uncAT28",
+          "phone": "639382585"
+        }
+      ],
+      "municipality": "Banyoles",
+      "isMunicipal": true,
+      "lastUpdate": "2026-09-13T00:00:00.000Z",
+      "socials": [
+        {
+          "type": "instagram",
+          "url": "https://www.instagram.com/adopta.plaestany/"
+        },
+        {
+          "type": "facebook",
+          "url": "https://www.facebook.com/adopta.plaestany"
+        }
+      ]
+    },
+    {
+      "id": "68a400bb",
+      "slug": "la-devesa",
+      "name": "Residència canina La Devesa",
+      "shortName": "Residència canina La Devesa",
+      "contactEmail": "serveiszoologicsladevesa@gmaill.com",
+      "website": "https://www.residenciacaninaladevesa.com/",
+      "region": "girones",
+      "province": "girona",
+      "description": "La Residència Canina La Devesa, ubicada a Girona, disposa d’un centre d’adopcions dedicat a oferir una nova oportunitat a gossos que busquen una llar definitiva. A través del seu espai d’adopcions, facilita el contacte entre els animals i famílies interessades, promovent una adopció responsable i vetllant pel benestar dels gossos durant tot el procés.",
+      "adoptAnimalsURL": "https://www.residenciacaninaladevesa.com/gossos",
+      "animalFocus": "dogs",
+      "shelter": [
+        {
+          "adress": "Disseminat domeny zona 3-5 17007 Girona",
+          "googleMapsLink": "https://maps.app.goo.gl/ya2z7ZocYHtf9tRdA",
+          "phone": "655935560",
+          "openingHoursURL": "https://www.residenciacaninaladevesa.com/contacte#SITE_FOOTER"
+        }
+      ],
+      "municipality": "Girona",
+      "isMunicipal": false,
+      "lastUpdate": "2026-09-13T00:00:00.000Z"
     }
   ],
-  "total": 330,
-  "generatedAt": "2026-09-09T16:53:12.824Z"
+  "total": 333,
+  "generatedAt": "2026-09-13T16:10:17.217Z"
 }

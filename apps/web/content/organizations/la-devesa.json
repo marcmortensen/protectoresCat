@@ -1,0 +1,30 @@
+{
+  "id": "68a400bb",
+  "slug": "la-devesa",
+  "name": "Residència canina La Devesa",
+  "shortName": "Residència canina La Devesa",
+  "contactEmail": "serveiszoologicsladevesa@gmaill.com",
+  "website": "https://www.residenciacaninaladevesa.com/",
+  "region": "girones",
+  "province": "girona",
+  "description": "La Residència Canina La Devesa, ubicada a Girona, disposa d’un centre d’adopcions dedicat a oferir una nova oportunitat a gossos que busquen una llar definitiva. A través del seu espai d’adopcions, facilita el contacte entre els animals i famílies interessades, promovent una adopció responsable i vetllant pel benestar dels gossos durant tot el procés.",
+  "adoptAnimalsURL": "https://www.residenciacaninaladevesa.com/gossos",
+  "animalFocus": "dogs",
+  "shelter": [
+    {
+      "adress": "Disseminat domeny zona 3-5 17007 Girona",
+      "googleMapsLink": "https://maps.app.goo.gl/ya2z7ZocYHtf9tRdA",
+      "phone": "655935560",
+      "openingHoursURL": "https://www.residenciacaninaladevesa.com/contacte#SITE_FOOTER"
+    }
+  ],
+  "municipality": "Girona",
+  "isMunicipal": false,
+  "isActive": true,
+  "lastUpdate": "2026-09-13T00:00:00.000Z",
+  "sitemap": {
+    "lastmod": "2026-09-13T00:00:00.000Z",
+    "changefreq": "monthly",
+    "priority": 0.5
+  }
+}
