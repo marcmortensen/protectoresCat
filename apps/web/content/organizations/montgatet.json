@@ -4,7 +4,8 @@
   "name": "Associació Montgatet, Colònies Felines Montmeló",
   "shortName": "Montgatet",
   "contactEmail": "info@montgatet.org",
-  "contactPhone": "671012021",
+  "whatsAppPhone": "673346194",
+  "contactPhone": "673346194",
   "region": "valles-oriental",
   "province": "barcelona",
   "description": "Som una associació sense ànim de lucre dedicada al control i la gestió voluntària de colònies de gats a Montmeló. Alimentem, esterilitzem amb el mètode CER, ajudem els gats que necessiten tractament veterinari i vetllem pel seu benestar.",
@@ -16,7 +17,7 @@
   "municipalityInscription": "Montmeló",
   "isMunicipal": false,
   "isActive": true,
-  "lastUpdate": "2025-10-13T00:00:00.000Z",
+  "lastUpdate": "2026-09-16T00:00:00.000Z",
   "enabledLogoUsage": true,
   "socials": [
     {
@@ -33,7 +34,7 @@
     }
   ],
   "sitemap": {
-    "lastmod": "2025-10-13T00:00:00.000Z",
+    "lastmod": "2026-09-16T00:00:00.000Z",
     "changefreq": "monthly",
     "priority": 0.5
   }
