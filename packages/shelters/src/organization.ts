@@ -8699,15 +8699,15 @@ export const organizations: Organization[] = [
   },
   {
     id: '55d56c27',
-    slug: 'mollegats',
-    name: `Mollegats`,
-    shortName: `Mollegats`,
+    slug: 'somgats',
+    name: `Som Gats`,
+    shortName: `Som Gats`,
     animalFocus: 'cats',
-    contactEmail: 'mollegats@gmail.com',
+    contactEmail: 'info.somgats@gmail.com',
     region: 'pla-durgell',
     province: 'lleida',
-    municipalityInscription: `Mollerussa`,
-    municipality: `Mollerussa`,
+    municipalityInscription: `el Palau d'Anglesola`,
+    municipality: `el Palau d'Anglesola`,
     shelter: undefined,
     description: `Associació sense ànims de lucre Molle Gats neix amb la idea d'ajudar als gats que sobreviuen com poden als carrers de Mollerussa. • Busquem voluntaris, cases d'acollida, teamers… tota ajuda serà benvinguda. Poc a poc us anirem presentant als gats.`,
     isActive: true,
@@ -8715,11 +8715,11 @@ export const organizations: Organization[] = [
     lastUpdate: '2025-10-03T00:00:00.000Z',
     associativeInscriptionNumber: '77921',
     dateOfInscription: '2025-07-07T00:00:00.000Z',
-    adoptAnimalsURL: 'https://www.instagram.com/mollegats/',
+    adoptAnimalsURL: 'https://www.instagram.com/som.gats/',
     socials: [
       {
         type: 'instagram',
-        url: 'https://www.instagram.com/mollegats/',
+        url: 'https://www.instagram.com/som.gats/',
       },
     ],
     enabledLogoUsage: true,
@@ -9055,7 +9055,7 @@ export const organizations: Organization[] = [
     socials: [
       {
         type: 'facebook',
-        url: 'https://www.facebook.com/profile.php?id=61572529444614',
+        url: 'https://www.facebook.com/montgatet/',
       },
       {
         type: 'instagram',
