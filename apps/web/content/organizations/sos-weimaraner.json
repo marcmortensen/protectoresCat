@@ -17,7 +17,7 @@
   "municipalityInscription": "Barcelona",
   "isMunicipal": false,
   "isActive": true,
-  "lastUpdate": "2025-07-04T00:00:00.000Z",
+  "lastUpdate": "2026-12-01T00:00:00.000Z",
   "socials": [
     {
       "type": "facebook",
@@ -26,10 +26,14 @@
     {
       "type": "instagram",
       "url": "https://www.instagram.com/sosweimaraner_org/"
+    },
+    {
+      "type": "tiktok",
+      "url": "https://www.tiktok.com/@sosweimaraner_org"
     }
   ],
   "sitemap": {
-    "lastmod": "2025-07-04T00:00:00.000Z",
+    "lastmod": "2026-12-01T00:00:00.000Z",
     "changefreq": "monthly",
     "priority": 0.5
   }

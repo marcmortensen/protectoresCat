@@ -18,20 +18,16 @@
   "municipalityInscription": "Vacarisses",
   "isMunicipal": false,
   "isActive": true,
-  "lastUpdate": "2026-04-03T00:00:00.000Z",
+  "lastUpdate": "2026-12-01T00:00:00.000Z",
   "enabledLogoUsage": true,
   "socials": [
     {
       "type": "instagram",
       "url": "https://www.instagram.com/d._a._v._a/"
-    },
-    {
-      "type": "facebook",
-      "url": "https://www.facebook.com/rescatanimal/"
     }
   ],
   "sitemap": {
-    "lastmod": "2026-04-03T00:00:00.000Z",
+    "lastmod": "2026-12-01T00:00:00.000Z",
     "changefreq": "monthly",
     "priority": 0.5
   }

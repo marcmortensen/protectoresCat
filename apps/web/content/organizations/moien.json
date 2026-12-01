@@ -3,9 +3,9 @@
   "slug": "moien",
   "name": "Associació de Gats Moien",
   "shortName": "MOIEN",
-  "logo": "https://d1kvlp4er3agpe.cloudfront.net/resources/images/groups/8/9/5/7/3/7a4kmifkdg.png",
   "contactEmail": "moienpobla@gmail.com",
   "whatsAppPhone": "644295961",
+  "website": "https://moien.lovable.app",
   "region": "pallars-jussa",
   "province": "lleida",
   "description": "Gats Moien és una associació sense ànim de lucre dedicada a la protecció i benestar dels gats de la Pobla de Segur. El nostre dia a dia se centra en alimentar i cuidar més de 300 gats de carrer repartits en 12 colònies controlades, recollir gats abandonats o en situació de risc per donar-los una segona oportunitat, fomentar l'adopció responsable, trobant famílies que els donin una llar definitiva. Tot això és possible gràcies a l'esforç dels voluntaris i al suport dels socis i col·laboradors. El nostre objectiu és clar: garantir una vida digna i segura a tots els gats que depenen de nosaltres.",
@@ -17,7 +17,7 @@
   "municipalityInscription": "la Pobla de Segur",
   "isMunicipal": false,
   "isActive": true,
-  "lastUpdate": "2025-10-02T00:00:00.000Z",
+  "lastUpdate": "2026-12-01T00:00:00.000Z",
   "enabledLogoUsage": true,
   "socials": [
     {
@@ -26,7 +26,7 @@
     }
   ],
   "sitemap": {
-    "lastmod": "2025-10-02T00:00:00.000Z",
+    "lastmod": "2026-12-01T00:00:00.000Z",
     "changefreq": "monthly",
     "priority": 0.5
   }

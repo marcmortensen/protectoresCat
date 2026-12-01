@@ -19,7 +19,7 @@
   "municipalityInscription": "Maçanet de la Selva",
   "isMunicipal": false,
   "isActive": true,
-  "lastUpdate": "2025-10-30T00:00:00.000Z",
+  "lastUpdate": "2026-11-30T00:00:00.000Z",
   "socials": [
     {
       "type": "facebook",
@@ -31,7 +31,7 @@
     }
   ],
   "sitemap": {
-    "lastmod": "2025-10-30T00:00:00.000Z",
+    "lastmod": "2026-11-30T00:00:00.000Z",
     "changefreq": "monthly",
     "priority": 0.5
   }

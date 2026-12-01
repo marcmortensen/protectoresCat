@@ -3,7 +3,6 @@
   "slug": "protectora-bcn",
   "name": "Lliga per a la Protecció d'Animals i Plantes de Barcelona",
   "shortName": "Protectora BCN",
-  "logo": "https://protectorabcn.es/wp-content/themes/protectorabcn/assets/icons/logo.svg",
   "contactEmail": "info@protectorabcn.es",
   "contactPhone": "934170124",
   "website": "https://protectorabcn.es",
@@ -26,7 +25,7 @@
   "municipalityInscription": "Barcelona",
   "isMunicipal": false,
   "isActive": true,
-  "lastUpdate": "2025-10-31T00:00:00.000Z",
+  "lastUpdate": "2026-12-01T00:00:00.000Z",
   "enabledLogoUsage": true,
   "socials": [
     {
@@ -39,7 +38,7 @@
     }
   ],
   "sitemap": {
-    "lastmod": "2025-10-31T00:00:00.000Z",
+    "lastmod": "2026-12-01T00:00:00.000Z",
     "changefreq": "monthly",
     "priority": 0.5
   }

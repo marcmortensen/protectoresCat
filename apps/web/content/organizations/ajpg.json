@@ -8,7 +8,7 @@
   "region": "alt-emporda",
   "province": "girona",
   "description": "L'Associació Jonquerenca Protectora de Gats (AJPG) és una entitat sense ànim de lucre. El que volem aconseguir és parar la població de gats als carrers de la jonquera i donar-los en adopció a famílies de confiança que el facin portar la seva vida el millor possible.",
-  "adoptAnimalsURL": "https://www.instagram.com/tramungats/",
+  "adoptAnimalsURL": "https://www.instagram.com/asogatslajonquera/",
   "animalFocus": "cats",
   "associativeInscriptionNumber": "57502",
   "dateOfInscription": "2015-12-03T00:00:00.000Z",
@@ -16,11 +16,11 @@
   "municipalityInscription": "la Jonquera",
   "isMunicipal": false,
   "isActive": true,
-  "lastUpdate": "2026-02-03T00:00:00.000Z",
+  "lastUpdate": "2026-12-01T00:00:00.000Z",
   "socials": [
     {
       "type": "instagram",
-      "url": "https://www.instagram.com/tramungats/"
+      "url": "https://www.instagram.com/asogatslajonquera/"
     },
     {
       "type": "facebook",
@@ -28,7 +28,7 @@
     }
   ],
   "sitemap": {
-    "lastmod": "2026-02-03T00:00:00.000Z",
+    "lastmod": "2026-12-01T00:00:00.000Z",
     "changefreq": "monthly",
     "priority": 0.5
   }

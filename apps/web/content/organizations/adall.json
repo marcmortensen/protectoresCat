@@ -5,7 +5,7 @@
   "shortName": "ADALL",
   "contactEmail": "associacioadall@gmail.com",
   "whatsAppPhone": "616546154",
-  "website": "https://entitatsllavaneres.cat/adall",
+  "website": "https://www.associacioadall.es/llavaneres",
   "region": "maresme",
   "province": "barcelona",
   "description": "ADALL és una associació sense ànim de lucre fundat per un grup de persones que estimem i respectem els animals. El nostre principal objectiu és vetllar pel benestar i fomentar el respecte envers els animals, per tal d’evitar el maltractament i els abandonaments al nostre municipi. A més d'alimentar-los, controlem les colònies de gats i promovem les adopcions d’animals sense sostre.",
@@ -17,7 +17,7 @@
   "municipalityInscription": "Sant Andreu de Llavaneres",
   "isMunicipal": false,
   "isActive": true,
-  "lastUpdate": "2025-10-03T00:00:00.000Z",
+  "lastUpdate": "2026-12-01T00:00:00.000Z",
   "socials": [
     {
       "type": "instagram",
@@ -33,7 +33,7 @@
     }
   ],
   "sitemap": {
-    "lastmod": "2025-10-03T00:00:00.000Z",
+    "lastmod": "2026-12-01T00:00:00.000Z",
     "changefreq": "monthly",
     "priority": 0.5
   }

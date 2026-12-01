@@ -16,7 +16,7 @@
   "municipalityInscription": "Sabadell",
   "isMunicipal": false,
   "isActive": true,
-  "lastUpdate": "2025-08-20T00:00:00.000Z",
+  "lastUpdate": "2026-12-01T00:00:00.000Z",
   "socials": [
     {
       "type": "facebook",
@@ -32,7 +32,7 @@
     }
   ],
   "sitemap": {
-    "lastmod": "2025-08-20T00:00:00.000Z",
+    "lastmod": "2026-12-01T00:00:00.000Z",
     "changefreq": "monthly",
     "priority": 0.5
   }

@@ -9,7 +9,7 @@
   "region": "alt-penedes",
   "province": "barcelona",
   "description": "L´Associació d´Amics per la Defensa d´Animals del Penedès és una petita associació sense ànim de lucre creada recentment per un grup d´amics amb iniciativa. Fa temps que actuem de manera particular intentant ajudar els animals d'un territori on creiem que estan molt desprotegits. El nostre principal objectiu és defensar i promoure l'adopció d'animals de companyia , busquem una nova oportunitat a tots aquells animals que estan abandonats i desemparats.",
-  "adoptAnimalsURL": "https://adap-penedes.org/listado.php",
+  "adoptAnimalsURL": "https://adap-penedes.org/la-25-perros-en-adopcion",
   "animalFocus": "cats&dogs",
   "associativeInscriptionNumber": "48234",
   "dateOfInscription": "2012-07-10T00:00:00.000Z",
@@ -17,7 +17,7 @@
   "municipalityInscription": "Vilafranca del Penedès",
   "isMunicipal": false,
   "isActive": true,
-  "lastUpdate": "2025-10-30T00:00:00.000Z",
+  "lastUpdate": "2026-12-01T00:00:00.000Z",
   "enabledLogoUsage": true,
   "socials": [
     {
@@ -30,7 +30,7 @@
     }
   ],
   "sitemap": {
-    "lastmod": "2025-10-30T00:00:00.000Z",
+    "lastmod": "2026-12-01T00:00:00.000Z",
     "changefreq": "monthly",
     "priority": 0.5
   }

@@ -5,6 +5,7 @@
   "shortName": "CAAD",
   "logo": "https://www.mancomunitat.cat/media/repository/serveis/CAAD/2023_logo_caad-Horitzontal.png",
   "contactEmail": "caad@mancomunitat.cat",
+  "whatsAppPhone": "675643755",
   "contactPhone": "938100698",
   "website": "https://www.mancomunitat.cat/temes/animals-de-companyia",
   "region": "alt-penedes",
@@ -24,7 +25,7 @@
   "municipalityInscription": "Vilafranca del Penedès",
   "isMunicipal": true,
   "isActive": true,
-  "lastUpdate": "2025-10-30T00:00:00.000Z",
+  "lastUpdate": "2026-12-01T00:00:00.000Z",
   "socials": [
     {
       "type": "instagram",
@@ -36,7 +37,7 @@
     }
   ],
   "sitemap": {
-    "lastmod": "2025-10-30T00:00:00.000Z",
+    "lastmod": "2026-12-01T00:00:00.000Z",
     "changefreq": "monthly",
     "priority": 0.5
   }

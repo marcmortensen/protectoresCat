@@ -3,9 +3,7 @@
   "slug": "sos-bigotis",
   "name": "Associació SOS Bigotis",
   "shortName": "SOS Bigotis",
-  "logo": "https://d1kvlp4er3agpe.cloudfront.net/resources/images/groups/8/5/9/2/3/09suofomcf.jpg",
   "contactEmail": "sosbigotisbalaguer@gmail.com",
-  "whatsAppPhone": "611262013",
   "region": "noguera",
   "province": "lleida",
   "description": "Som un grup de voluntaris que ens hem unit per a vetllar pel benestar dels gats de carrer del nostre municipi. Ens hem constituït com associació sense ànim de lucre per a la realització del mètode C.E.R. (Captura, Esterilització i Retorn) i per a garantir la gestió ètica de les colònies felines. No disposem de refugi. Els diners recaptats es destinen a alimentació i despeses veterinàries.",
@@ -17,7 +15,7 @@
   "municipalityInscription": "Balaguer",
   "isMunicipal": false,
   "isActive": true,
-  "lastUpdate": "2025-09-06T00:00:00.000Z",
+  "lastUpdate": "2026-12-01T00:00:00.000Z",
   "enabledLogoUsage": true,
   "socials": [
     {
@@ -34,7 +32,7 @@
     }
   ],
   "sitemap": {
-    "lastmod": "2025-09-06T00:00:00.000Z",
+    "lastmod": "2026-12-01T00:00:00.000Z",
     "changefreq": "monthly",
     "priority": 0.5
   }

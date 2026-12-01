@@ -5,7 +5,6 @@
   "shortName": "Mas Animals",
   "logo": "https://d1kvlp4er3agpe.cloudfront.net/resources/images/groups/8/4/1/4/2/u4gcdmjz7z.jpg",
   "contactEmail": "masanimals@gmail.com",
-  "whatsAppPhone": "621001276",
   "region": "alt-camp",
   "province": "tarragona",
   "description": "Som una associació sense ànim de lucre formada per voluntaris, que intenta millorar la qualitat de vida dels animals, més específicament, dels felins. Gestionem colònies mitjançant el mètode C.E.R, cuidem del seu entorn així com de les cures veterinàries quan és necessari. També pretenem difondre informació sobre les necessitats i el caràcter real dels gats.",
@@ -17,7 +16,7 @@
   "municipalityInscription": "Cabra del Camp",
   "isMunicipal": false,
   "isActive": true,
-  "lastUpdate": "2026-04-03T00:00:00.000Z",
+  "lastUpdate": "2026-12-01T00:00:00.000Z",
   "socials": [
     {
       "type": "instagram",
@@ -29,7 +28,7 @@
     }
   ],
   "sitemap": {
-    "lastmod": "2026-04-03T00:00:00.000Z",
+    "lastmod": "2026-12-01T00:00:00.000Z",
     "changefreq": "monthly",
     "priority": 0.5
   }

@@ -5,18 +5,17 @@
   "shortName": "Altarriba",
   "logo": "https://i0.wp.com/www.altarriba.org/wp-content/uploads/2018/11/cropped-logo-azul-sin-letras.png",
   "contactEmail": "altarriba@altarriba.org",
-  "contactPhone": "603047621",
   "website": "https://www.altarriba.org",
   "region": "baix-emporda",
   "province": "girona",
   "description": "La Fundació Altarriba Olivar de Baix-Castell d'Empordà és una protectora d'animals compromesa amb el benestar dels animals. Oferim una àmplia varietat de serveis per ajudar els animals en necessitat, des d'adopcions fins a tractaments mèdics. El nostre equip de professionals es dedica a proporcionar un entorn segur i saludable per als animals, així com a promoure la consciència sobre la cura dels animals. Estem compromesos a ajudar els animals a trobar una llar amorosa i segura.",
-  "adoptAnimalsURL": "https://www.altarriba.org/category/en-adopcion/",
+  "adoptAnimalsURL": "https://www.altarriba.org/refugio-bubu-parck/",
   "animalFocus": "dogs",
   "shelter": [
     {
       "adress": "17115 La Bisbal d'Empordà, Girona",
       "googleMapsLink": "https://maps.app.goo.gl/Ky93fw9gGFK1SkJP7",
-      "phone": "696652749",
+      "phone": "603047621",
       "openingHoursURL": "https://www.instagram.com/bubuppark"
     }
   ],
@@ -27,15 +26,19 @@
   "municipalityInscription": "la Bisbal d'Empordà",
   "isMunicipal": false,
   "isActive": true,
-  "lastUpdate": "2025-10-30T00:00:00.000Z",
+  "lastUpdate": "2026-11-30T00:00:00.000Z",
   "socials": [
     {
       "type": "instagram",
       "url": "https://www.instagram.com/bubuppark"
+    },
+    {
+      "type": "facebook",
+      "url": "https://www.facebook.com/BuBupParc"
     }
   ],
   "sitemap": {
-    "lastmod": "2025-10-30T00:00:00.000Z",
+    "lastmod": "2026-11-30T00:00:00.000Z",
     "changefreq": "monthly",
     "priority": 0.5
   }

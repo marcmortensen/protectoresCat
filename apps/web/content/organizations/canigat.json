@@ -2,14 +2,14 @@
   "id": "7edb10f7",
   "slug": "canigat",
   "name": "Associació Canigat Vallbona d'Anoia",
-  "shortName": "Canigat",
+  "shortName": "Fundació Mimalista",
   "logo": "https://totesvida.org/_mibambu/_canigat/imas/logo-canigat.png",
-  "contactEmail": "miau@canigat.org",
-  "website": "https://www.totesvida.org",
+  "contactEmail": "info@mimalista.org",
+  "website": "https://www.fundaciomimalista.org",
   "region": "anoia",
   "province": "barcelona",
   "description": "Canigat Vallbona d’Anoia és una associació sense ànim de lucre formada només per persones voluntàries que vetllem pel benestar animal. La nosta activitat principal és la creació i gestió de colònies de gats comunitaris en els municipis on actuem, busquem localitzacions i mirem com generar un espai d’alimentació i refugi de manera segura per ells i que no sigui molt visible. Esterilitzem els gats mitjançant el mètode CER (Captura, Esterilització i Retorn), els alimentem i fem seguiment de salut. Rescatem cadells, animals abandonats i/o ferits per donar-los una nova oportunitat a través d’adopcions responsables i oferir-los una nova vida ben lluny del carrer. Treballem amb voluntaris dels mateixos municipis i juntament amb els consistoris assessorem i ajudem a pacificar situacions que a vegades es generen entre veïns en relació amb els animals.",
-  "adoptAnimalsURL": "https://totesvida.org/listado",
+  "adoptAnimalsURL": "https://www.fundaciomimalista.org/ca/gats-list",
   "animalFocus": "cats",
   "associativeInscriptionNumber": "60162",
   "dateOfInscription": "2017-01-10T00:00:00.000Z",
@@ -17,20 +17,20 @@
   "municipalityInscription": "Vallbona d'Anoia",
   "isMunicipal": false,
   "isActive": true,
-  "lastUpdate": "2026-09-09T00:00:00.000Z",
+  "lastUpdate": "2026-12-01T00:00:00.000Z",
   "enabledLogoUsage": true,
   "socials": [
     {
       "type": "facebook",
-      "url": "https://www.facebook.com/CanigatVallbona/"
+      "url": "https://www.facebook.com/santuariomimalista"
     },
     {
       "type": "instagram",
-      "url": "https://www.instagram.com/canigat_vallbona/"
+      "url": "https://www.instagram.com/santuarimimalista"
     }
   ],
   "sitemap": {
-    "lastmod": "2026-09-09T00:00:00.000Z",
+    "lastmod": "2026-12-01T00:00:00.000Z",
     "changefreq": "monthly",
     "priority": 0.5
   }

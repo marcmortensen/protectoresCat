@@ -6,7 +6,6 @@
   "logo": "https://adoptam.terrassa.cat/wp-content/uploads/2016/01/adoptam_logo_llarg_color_web.jpg",
   "contactEmail": "caadc@terrassa.cat",
   "contactPhone": "937275059",
-  "contactPhone2": "937276841",
   "website": "https://adoptam.terrassa.cat",
   "region": "valles-occidental",
   "province": "barcelona",
@@ -25,7 +24,7 @@
   "municipalityInscription": "Terrassa",
   "isMunicipal": true,
   "isActive": true,
-  "lastUpdate": "2025-10-31T00:00:00.000Z",
+  "lastUpdate": "2026-11-30T00:00:00.000Z",
   "socials": [
     {
       "type": "instagram",
@@ -33,7 +32,7 @@
     }
   ],
   "sitemap": {
-    "lastmod": "2025-10-31T00:00:00.000Z",
+    "lastmod": "2026-11-30T00:00:00.000Z",
     "changefreq": "monthly",
     "priority": 0.5
   }

@@ -3,7 +3,7 @@
   "slug": "progat-barbera",
   "name": "Progat Barberà, Associació per la Protecció i Esterilització del Gat Urbà de Carrer",
   "shortName": "Progat Barberà",
-  "contactEmail": "progatbarbera.donaciones@gmail.com",
+  "contactEmail": "progatbarbera@hotmail.es",
   "whatsAppPhone": "615236659",
   "contactPhone": "615236659",
   "website": "https://progatbarbera.org",
@@ -18,7 +18,7 @@
   "municipalityInscription": "Barberà del Vallès",
   "isMunicipal": false,
   "isActive": true,
-  "lastUpdate": "2025-10-12T00:00:00.000Z",
+  "lastUpdate": "2026-12-01T00:00:00.000Z",
   "socials": [
     {
       "type": "instagram",
@@ -30,7 +30,7 @@
     }
   ],
   "sitemap": {
-    "lastmod": "2025-10-12T00:00:00.000Z",
+    "lastmod": "2026-12-01T00:00:00.000Z",
     "changefreq": "monthly",
     "priority": 0.5
   }

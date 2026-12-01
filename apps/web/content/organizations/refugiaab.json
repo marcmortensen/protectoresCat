@@ -3,7 +3,6 @@
   "slug": "refugiaab",
   "name": "El Refugi Animals en adopció del Berguedà",
   "shortName": "El refugi",
-  "logo": "https://d1kvlp4er3agpe.cloudfront.net/resources/images/groups/2/7/5/4/0/ntu82hxjgl.jpg",
   "contactEmail": "elrefugiaab@gmail.com",
   "contactPhone": "677890556",
   "website": "https://elrefugiaab.wordpress.com",
@@ -26,7 +25,7 @@
   "municipalityInscription": "Gironella",
   "isMunicipal": false,
   "isActive": true,
-  "lastUpdate": "2025-10-31T00:00:00.000Z",
+  "lastUpdate": "2026-12-01T00:00:00.000Z",
   "enabledLogoUsage": true,
   "socials": [
     {
@@ -43,7 +42,7 @@
     }
   ],
   "sitemap": {
-    "lastmod": "2025-10-31T00:00:00.000Z",
+    "lastmod": "2026-12-01T00:00:00.000Z",
     "changefreq": "monthly",
     "priority": 0.5
   }

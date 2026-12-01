@@ -5,7 +5,6 @@
   "shortName": "Bisbalgat",
   "contactEmail": "bisbalgat@yahoo.es",
   "whatsAppPhone": "618293661",
-  "contactPhone": "618293661",
   "region": "baix-emporda",
   "province": "girona",
   "description": "Som una associació sense ànim de lucre, integrada per voluntaris que operem a La Bisbal. Apliquem mètode CER (capturar-esterilitzar-retornar) per millorar la vida dels gats de colònia. S'evita la sobrepoblació felina, els conflictes veïnals... Els gats s'alimenten amb pinso i es manté l'entorn net. Sovint \"apareixen\" gats abandonats o neixen petits al carrer i promovem la seva acollida i adopció.",
@@ -17,7 +16,7 @@
   "municipalityInscription": "la Bisbal d'Empordà",
   "isMunicipal": false,
   "isActive": true,
-  "lastUpdate": "2025-10-08T00:00:00.000Z",
+  "lastUpdate": "2026-12-01T00:00:00.000Z",
   "enabledLogoUsage": true,
   "socials": [
     {
@@ -30,7 +29,7 @@
     }
   ],
   "sitemap": {
-    "lastmod": "2025-10-08T00:00:00.000Z",
+    "lastmod": "2026-12-01T00:00:00.000Z",
     "changefreq": "monthly",
     "priority": 0.5
   }

@@ -3,7 +3,6 @@
   "slug": "animals-de-seros",
   "name": "Associació Protectora d'Animals de Seròs",
   "shortName": "Amigos Peludos Bajo Cinca",
-  "logo": "https://d1kvlp4er3agpe.cloudfront.net/resources/images/users/8/3/2/3/4/s5oso0quwx.jpg",
   "contactEmail": "adoptapeludosbc@gmail.com",
   "region": "segria",
   "province": "lleida",
@@ -24,7 +23,7 @@
   "municipalityInscription": "Seròs",
   "isMunicipal": false,
   "isActive": true,
-  "lastUpdate": "2025-10-31T00:00:00.000Z",
+  "lastUpdate": "2026-12-01T00:00:00.000Z",
   "enabledLogoUsage": true,
   "socials": [
     {
@@ -45,7 +44,7 @@
     }
   ],
   "sitemap": {
-    "lastmod": "2025-10-31T00:00:00.000Z",
+    "lastmod": "2026-12-01T00:00:00.000Z",
     "changefreq": "monthly",
     "priority": 0.5
   }

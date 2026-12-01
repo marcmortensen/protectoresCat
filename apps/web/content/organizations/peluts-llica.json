@@ -4,7 +4,7 @@
   "name": "Associació Protectora d'Animals Peluts Lliçà",
   "shortName": "Peluts Lliçà",
   "logo": "https://peluts.cat/wp-content/uploads/2020/07/cropped-logo-peluts-rodo-e1595254190726-1.png",
-  "contactEmail": "adopciones@peluts.cat",
+  "contactEmail": "info@peluts.cat",
   "website": "https://peluts.cat",
   "region": "valles-oriental",
   "province": "barcelona",
@@ -17,7 +17,7 @@
   "municipalityInscription": "Lliçà d'Amunt",
   "isMunicipal": false,
   "isActive": true,
-  "lastUpdate": "2025-09-05T00:00:00.000Z",
+  "lastUpdate": "2026-12-01T00:00:00.000Z",
   "enabledLogoUsage": true,
   "socials": [
     {
@@ -30,7 +30,7 @@
     }
   ],
   "sitemap": {
-    "lastmod": "2025-09-05T00:00:00.000Z",
+    "lastmod": "2026-12-01T00:00:00.000Z",
     "changefreq": "monthly",
     "priority": 0.5
   }

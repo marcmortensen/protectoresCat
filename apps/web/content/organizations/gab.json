@@ -5,10 +5,11 @@
   "shortName": "GAB",
   "logo": "https://img.miwuki.com/ch6Fl8s1/200",
   "contactEmail": "info@grupoayudabodegueros.org",
+  "website": "https://grupoayudabodegueros.org",
   "region": "valles-oriental",
   "province": "barcelona",
   "description": "Ens dediquem a rescatar gossos de carrer, abandonats, de gossera i ens assegurem que tindran una família per sempre. Lluitem contra el maltractament i l'abandó, especialment del Bodeguero Andaluz, una de les races espanyoles pitjor tractades al nostre país. Associació sense ànim de lucre.",
-  "adoptAnimalsURL": "https://petshelter.miwuki.com/p/q7GQvrbq",
+  "adoptAnimalsURL": "https://grupoayudabodegueros.org/en-adopcion/",
   "animalFocus": "dogs",
   "associativeInscriptionNumber": "58754",
   "dateOfInscription": "2016-05-24T00:00:00.000Z",
@@ -16,7 +17,7 @@
   "municipalityInscription": "la Roca del Vallès",
   "isMunicipal": false,
   "isActive": true,
-  "lastUpdate": "2026-02-03T00:00:00.000Z",
+  "lastUpdate": "2026-12-01T00:00:00.000Z",
   "socials": [
     {
       "type": "instagram",
@@ -32,7 +33,7 @@
     }
   ],
   "sitemap": {
-    "lastmod": "2026-02-03T00:00:00.000Z",
+    "lastmod": "2026-12-01T00:00:00.000Z",
     "changefreq": "monthly",
     "priority": 0.5
   }

@@ -3,7 +3,6 @@
   "slug": "encaixant-mons",
   "name": "Associació Encaixant Mons",
   "shortName": "Encaixant Mons",
-  "logo": "https://www.encaixantmons.org/wp-content/uploads/2024/01/cropped-EncaixantMons_COLOR-7-scaled-164x155.png",
   "contactEmail": "info@encaixantmons.org",
   "website": "https://www.encaixantmons.org",
   "region": "baix-llobregat",
@@ -17,7 +16,7 @@
   "municipalityInscription": "Sant Boi de Llobregat",
   "isMunicipal": false,
   "isActive": true,
-  "lastUpdate": "2025-10-31T00:00:00.000Z",
+  "lastUpdate": "2026-12-01T00:00:00.000Z",
   "enabledLogoUsage": true,
   "socials": [
     {
@@ -30,7 +29,7 @@
     }
   ],
   "sitemap": {
-    "lastmod": "2025-10-31T00:00:00.000Z",
+    "lastmod": "2026-12-01T00:00:00.000Z",
     "changefreq": "monthly",
     "priority": 0.5
   }

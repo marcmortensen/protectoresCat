@@ -4,7 +4,6 @@
   "name": "Associació Refugi la Segarra",
   "shortName": "Refugi la Segarra",
   "logo": "https://cdn.sukycms.com/shelters/424/images/T3UGAv6uXsk5EzX18rW5L15UeNOxLao0ofGLQYtd.jpg",
-  "contactEmail": "refugilasegarra@hotmail.com",
   "contactPhone": "680164015",
   "website": "https://refugisegarra.org",
   "region": "segarra",
@@ -25,7 +24,7 @@
   "municipalityInscription": "Cervera",
   "isMunicipal": false,
   "isActive": true,
-  "lastUpdate": "2025-10-31T00:00:00.000Z",
+  "lastUpdate": "2026-12-01T00:00:00.000Z",
   "socials": [
     {
       "type": "facebook",
@@ -37,7 +36,7 @@
     }
   ],
   "sitemap": {
-    "lastmod": "2025-10-31T00:00:00.000Z",
+    "lastmod": "2026-12-01T00:00:00.000Z",
     "changefreq": "monthly",
     "priority": 0.5
   }

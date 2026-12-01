@@ -4,6 +4,7 @@
   "name": "Associació Animalista d'Alòs de Balaguer",
   "shortName": "Animalista d'Alòs de Balaguer",
   "contactEmail": "aaab.gats@gmail.com",
+  "whatsAppPhone": "629666524",
   "website": "https://aaab.sukycms.com",
   "region": "noguera",
   "province": "lleida",
@@ -16,7 +17,7 @@
   "municipalityInscription": "Alòs de Balaguer",
   "isMunicipal": false,
   "isActive": true,
-  "lastUpdate": "2025-10-12T00:00:00.000Z",
+  "lastUpdate": "2026-12-01T00:00:00.000Z",
   "socials": [
     {
       "type": "instagram",
@@ -32,7 +33,7 @@
     }
   ],
   "sitemap": {
-    "lastmod": "2025-10-12T00:00:00.000Z",
+    "lastmod": "2026-12-01T00:00:00.000Z",
     "changefreq": "monthly",
     "priority": 0.5
   }

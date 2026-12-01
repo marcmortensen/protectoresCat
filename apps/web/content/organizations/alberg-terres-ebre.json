@@ -5,6 +5,7 @@
   "shortName": "Alberg Terres de l'Ebre",
   "logo": "https://www.albergdanimals.com/assets/LOGO%20ALBERGUE@2x.png",
   "contactEmail": "albergdanimas@gmail.com",
+  "whatsAppPhone": "657181437",
   "contactPhone": "657181437",
   "website": "https://albergdanimals.com",
   "region": "baix-ebre",
@@ -25,7 +26,7 @@
   "municipalityInscription": "Camarles",
   "isMunicipal": false,
   "isActive": true,
-  "lastUpdate": "2025-09-09T00:00:00.000Z",
+  "lastUpdate": "2026-12-01T00:00:00.000Z",
   "enabledLogoUsage": true,
   "socials": [
     {
@@ -38,7 +39,7 @@
     }
   ],
   "sitemap": {
-    "lastmod": "2025-09-09T00:00:00.000Z",
+    "lastmod": "2026-12-01T00:00:00.000Z",
     "changefreq": "monthly",
     "priority": 0.5
   }

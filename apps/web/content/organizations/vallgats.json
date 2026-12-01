@@ -1,0 +1,33 @@
+{
+  "id": "82172335",
+  "slug": "vallgats",
+  "name": "Associació Vallgats",
+  "shortName": "Vallgats",
+  "logo": "https://d1kvlp4er3agpe.cloudfront.net/resources/images/groups/0/3/5/5/2/2sna9s18wb.jpeg",
+  "contactEmail": "vallgats21@gmail.com",
+  "whatsAppPhone": "615621907",
+  "contactPhone": "615621907",
+  "region": "valles-oriental",
+  "province": "barcelona",
+  "description": "VALLGATS neix amb la necessitat ajudar els gats dels carrers del municipi de Lliçà de Vall. Per millorar-ne la qualitat de vida, proporcionar-los aliment, recer i assistència veterinària. Som un grup de voluntaris que no disposem de cap ajut econòmic, actuem gràcies a vosaltres, els nostres seguidors. Amb un sol euro pots ajudar-nos a seguir amb la nostra feina. Millorar la vida dels gats abandonats, maltractats o els que han nascut al carrer.",
+  "adoptAnimalsURL": "https://www.instagram.com/vallgats/",
+  "animalFocus": "cats",
+  "associativeInscriptionNumber": "70755",
+  "dateOfInscription": "2022-03-04T00:00:00.000Z",
+  "municipality": "Lliçà de Vall",
+  "municipalityInscription": "Lliçà de Vall",
+  "isMunicipal": false,
+  "isActive": true,
+  "lastUpdate": "2026-12-01T00:00:00.000Z",
+  "socials": [
+    {
+      "type": "instagram",
+      "url": "https://www.instagram.com/vallgats/"
+    }
+  ],
+  "sitemap": {
+    "lastmod": "2026-12-01T00:00:00.000Z",
+    "changefreq": "monthly",
+    "priority": 0.5
+  }
+}

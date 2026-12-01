@@ -4,7 +4,6 @@
   "name": "Associació els Bigotis del Camí",
   "shortName": "Bigotis del Camí",
   "contactEmail": "bigotisdelcami@gmail.com",
-  "contactPhone": "695639878",
   "region": "anoia",
   "province": "barcelona",
   "description": "Bigotis del Camí som una associació de Vilanova del Camí que cuida i protegeix els gatets de carrer. Ens encarreguem d’alimentar-los, esterilitzar-los i buscar-los una vida millor amb famílies que els estimin. Creiem en el respecte als animals i en fer del món un lloc més just per a ells.",
@@ -16,7 +15,7 @@
   "municipalityInscription": "Vilanova del Camí",
   "isMunicipal": false,
   "isActive": true,
-  "lastUpdate": "2025-10-01T00:00:00.000Z",
+  "lastUpdate": "2026-12-01T00:00:00.000Z",
   "enabledLogoUsage": true,
   "socials": [
     {
@@ -29,7 +28,7 @@
     }
   ],
   "sitemap": {
-    "lastmod": "2025-10-01T00:00:00.000Z",
+    "lastmod": "2026-12-01T00:00:00.000Z",
     "changefreq": "monthly",
     "priority": 0.5
   }

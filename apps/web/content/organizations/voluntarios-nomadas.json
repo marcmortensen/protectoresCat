@@ -5,7 +5,6 @@
   "shortName": "Voluntarios Nómadas",
   "logo": "https://img.miwuki.com/Og7Il6n1",
   "contactEmail": "info@voluntariosnomadas.com",
-  "whatsAppPhone": "747442547",
   "region": "barcelones",
   "province": "barcelona",
   "description": "Som un grup dedicat al rescat i recuperació de mascotes, principalment gossets. Som a Barcelona. Tenim totes les ganes i molta il·lusió, però no comptem amb cap mena de subvenció. Sortim endavant gràcies a les aportacions dels adoptants i als nostres treballs. Però no n'hi ha prou per poder seguir tirant endavant i donant una oportunitat a totes les bestioles que ens necessiten.",
@@ -17,7 +16,7 @@
   "municipalityInscription": "Barcelona",
   "isMunicipal": false,
   "isActive": true,
-  "lastUpdate": "2026-04-03T00:00:00.000Z",
+  "lastUpdate": "2026-12-01T00:00:00.000Z",
   "socials": [
     {
       "type": "instagram",
@@ -29,7 +28,7 @@
     }
   ],
   "sitemap": {
-    "lastmod": "2026-04-03T00:00:00.000Z",
+    "lastmod": "2026-12-01T00:00:00.000Z",
     "changefreq": "monthly",
     "priority": 0.5
   }

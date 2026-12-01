@@ -5,13 +5,11 @@
   "shortName": "Gats del Carrer",
   "logo": "https://d1kvlp4er3agpe.cloudfront.net/resources/images/groups/2/1/5/1/0/kpjqxgpqha.jpg",
   "contactEmail": "gatsdelcarrer@yahoo.es",
-  "whatsAppPhone": "651626346",
-  "contactPhone": "651626346",
   "website": "https://gatsdelcarrer.org",
   "region": "baix-llobregat",
   "province": "barcelona",
   "description": "L'Associació Gats del Carrer som un grup de persones compromeses amb els animals que, en col·laboració amb diferents veterinaris, treballem per aconseguir una millor qualitat de vida dels animals que viuen al carrer.",
-  "adoptAnimalsURL": "https://www.instagram.com/gatsdelcarrer/",
+  "adoptAnimalsURL": "https://www.instagram.com/gatsdelcarrerdelbaixllobregat",
   "animalFocus": "cats&dogs",
   "associativeInscriptionNumber": "49119",
   "dateOfInscription": "2012-11-19T00:00:00.000Z",
@@ -23,7 +21,7 @@
   "socials": [
     {
       "type": "instagram",
-      "url": "https://www.instagram.com/gatsdelcarrer/"
+      "url": "https://www.instagram.com/gatsdelcarrerdelbaixllobregat"
     },
     {
       "type": "facebook",

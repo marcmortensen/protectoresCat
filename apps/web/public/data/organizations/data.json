@@ -26,7 +26,7 @@
       "municipality": "Tossa de Mar",
       "municipalityInscription": "Tossa de Mar",
       "isMunicipal": true,
-      "lastUpdate": "2025-10-30T00:00:00.000Z"
+      "lastUpdate": "2026-11-30T00:00:00.000Z"
     },
     {
       "id": "e21ae529",
@@ -56,7 +56,7 @@
       "municipality": "Palafrugell",
       "municipalityInscription": "Palafrugell",
       "isMunicipal": false,
-      "lastUpdate": "2025-10-30T00:00:00.000Z",
+      "lastUpdate": "2026-11-30T00:00:00.000Z",
       "socials": [
         {
           "type": "instagram",
@@ -85,7 +85,7 @@
       "municipality": "Girona",
       "municipalityInscription": "Girona",
       "isMunicipal": false,
-      "lastUpdate": "2025-11-03T00:00:00.000Z",
+      "lastUpdate": "2026-11-30T00:00:00.000Z",
       "socials": [
         {
           "type": "instagram",
@@ -114,7 +114,7 @@
       "municipality": "Sant Feliu de Guíxols",
       "municipalityInscription": "Sant Feliu de Guíxols",
       "isMunicipal": false,
-      "lastUpdate": "2025-10-30T00:00:00.000Z",
+      "lastUpdate": "2026-11-30T00:00:00.000Z",
       "socials": [
         {
           "type": "instagram",
@@ -145,7 +145,7 @@
       "municipality": "Girona",
       "municipalityInscription": "Girona",
       "isMunicipal": false,
-      "lastUpdate": "2025-10-30T00:00:00.000Z",
+      "lastUpdate": "2026-11-30T00:00:00.000Z",
       "socials": [
         {
           "type": "facebook",
@@ -175,7 +175,7 @@
       "municipality": "Calonge i Sant Antoni",
       "municipalityInscription": "Calonge i Sant Antoni",
       "isMunicipal": false,
-      "lastUpdate": "2025-10-30T00:00:00.000Z",
+      "lastUpdate": "2026-11-30T00:00:00.000Z",
       "socials": [
         {
           "type": "instagram",
@@ -203,7 +203,7 @@
       "municipality": "Olot",
       "municipalityInscription": "Olot",
       "isMunicipal": false,
-      "lastUpdate": "2025-10-30T00:00:00.000Z",
+      "lastUpdate": "2026-11-30T00:00:00.000Z",
       "socials": [
         {
           "type": "facebook",
@@ -241,7 +241,7 @@
       "municipality": "Ripoll",
       "municipalityInscription": "Ripoll",
       "isMunicipal": true,
-      "lastUpdate": "2025-10-30T00:00:00.000Z",
+      "lastUpdate": "2026-11-30T00:00:00.000Z",
       "socials": [
         {
           "type": "instagram",
@@ -255,18 +255,17 @@
       "name": "Fundació Altarriba",
       "shortName": "Altarriba",
       "contactEmail": "altarriba@altarriba.org",
-      "contactPhone": "603047621",
       "website": "https://www.altarriba.org",
       "region": "baix-emporda",
       "province": "girona",
       "description": "La Fundació Altarriba Olivar de Baix-Castell d'Empordà és una protectora d'animals compromesa amb el benestar dels animals. Oferim una àmplia varietat de serveis per ajudar els animals en necessitat, des d'adopcions fins a tractaments mèdics. El nostre equip de professionals es dedica a proporcionar un entorn segur i saludable per als animals, així com a promoure la consciència sobre la cura dels animals. Estem compromesos a ajudar els animals a trobar una llar amorosa i segura.",
-      "adoptAnimalsURL": "https://www.altarriba.org/category/en-adopcion/",
+      "adoptAnimalsURL": "https://www.altarriba.org/refugio-bubu-parck/",
       "animalFocus": "dogs",
       "shelter": [
         {
           "adress": "17115 La Bisbal d'Empordà, Girona",
           "googleMapsLink": "https://maps.app.goo.gl/Ky93fw9gGFK1SkJP7",
-          "phone": "696652749",
+          "phone": "603047621",
           "openingHoursURL": "https://www.instagram.com/bubuppark"
         }
       ],
@@ -276,11 +275,15 @@
       "municipality": "la Bisbal d'Empordà",
       "municipalityInscription": "la Bisbal d'Empordà",
       "isMunicipal": false,
-      "lastUpdate": "2025-10-30T00:00:00.000Z",
+      "lastUpdate": "2026-11-30T00:00:00.000Z",
       "socials": [
         {
           "type": "instagram",
           "url": "https://www.instagram.com/bubuppark"
+        },
+        {
+          "type": "facebook",
+          "url": "https://www.facebook.com/BuBupParc"
         }
       ]
     },
@@ -300,7 +303,7 @@
       "municipality": "Figueres",
       "municipalityInscription": "Figueres",
       "isMunicipal": true,
-      "lastUpdate": "2025-10-30T00:00:00.000Z"
+      "lastUpdate": "2026-11-30T00:00:00.000Z"
     },
     {
       "id": "e56b8d4d",
@@ -318,7 +321,7 @@
       "municipality": "Torroella de Montgrí",
       "municipalityInscription": "Torroella de Montgrí",
       "isMunicipal": false,
-      "lastUpdate": "2025-10-30T00:00:00.000Z",
+      "lastUpdate": "2026-11-30T00:00:00.000Z",
       "socials": [
         {
           "type": "facebook",
@@ -348,7 +351,7 @@
       "municipality": "Begur",
       "municipalityInscription": "Begur",
       "isMunicipal": false,
-      "lastUpdate": "2025-10-30T00:00:00.000Z",
+      "lastUpdate": "2026-11-30T00:00:00.000Z",
       "socials": [
         {
           "type": "instagram",
@@ -361,23 +364,23 @@
       "slug": "anxova-peluda",
       "name": "Associació Protectora d'Animals l'Anxova Peluda",
       "shortName": "Anxova Peluda",
-      "contactEmail": "anxovapeluda@gmail.com",
+      "contactEmail": "hola@anxovapeluda.cat",
       "website": "https://www.anxovapeluda.com",
       "region": "alt-emporda",
       "province": "girona",
       "description": "Associació sense ànim de lucre per les necessitats dels gossos maltractats, abandonats i/o perduts. Creada el febrer de l'any 2014.",
-      "adoptAnimalsURL": "https://www.instagram.com/anxovapeluda/?hl=en",
+      "adoptAnimalsURL": "https://www.instagram.com/anxovapeluda",
       "animalFocus": "cats&dogs",
       "associativeInscriptionNumber": "55465",
       "dateOfInscription": "2015-02-09T00:00:00.000Z",
       "municipality": "l'Escala",
       "municipalityInscription": "l'Escala",
       "isMunicipal": false,
-      "lastUpdate": "2025-10-30T00:00:00.000Z",
+      "lastUpdate": "2026-11-30T00:00:00.000Z",
       "socials": [
         {
           "type": "instagram",
-          "url": "https://www.instagram.com/anxovapeluda/"
+          "url": "https://www.instagram.com/anxovapeluda"
         }
       ]
     },
@@ -387,7 +390,6 @@
       "name": "Associació dels gats del Port de la Selva",
       "shortName": "Gats del Port de la Selva",
       "contactEmail": "gatsportselva@gmail.com",
-      "contactPhone": "667783013",
       "region": "alt-emporda",
       "province": "girona",
       "description": "Associació amb la col·laboració de l’Ajuntament del nostre poble hem començat un projecte de control de les colònies de gats per donar resposta a la problemàtica existent a causa de la presència descontrolada d’aquests animals  i de  l’augment continuat de la seva població, cosa que crea conflictes amb alguns dels veïns o estiuejants, a part dels problemes de caire sanitari de la població felina mateixa.",
@@ -398,11 +400,15 @@
       "municipality": "el Port de la Selva",
       "municipalityInscription": "el Port de la Selva",
       "isMunicipal": false,
-      "lastUpdate": "2025-10-30T00:00:00.000Z",
+      "lastUpdate": "2026-11-30T00:00:00.000Z",
       "socials": [
         {
           "type": "facebook",
           "url": "https://www.facebook.com/gatsdeportdelaselva"
+        },
+        {
+          "type": "instagram",
+          "url": "https://www.instagram.com/associaciogatsportdelaselva"
         }
       ]
     },
@@ -423,7 +429,7 @@
       "municipality": "l'Escala",
       "municipalityInscription": "l'Escala",
       "isMunicipal": false,
-      "lastUpdate": "2025-10-30T00:00:00.000Z",
+      "lastUpdate": "2026-11-30T00:00:00.000Z",
       "socials": [
         {
           "type": "facebook",
@@ -449,7 +455,7 @@
       "municipality": "Castelló d'Empúries",
       "municipalityInscription": "Castelló d'Empúries",
       "isMunicipal": false,
-      "lastUpdate": "2025-10-30T00:00:00.000Z",
+      "lastUpdate": "2026-11-30T00:00:00.000Z",
       "socials": [
         {
           "type": "instagram",
@@ -477,7 +483,7 @@
       "municipality": "Llançà",
       "municipalityInscription": "Llançà",
       "isMunicipal": false,
-      "lastUpdate": "2025-10-30T00:00:00.000Z",
+      "lastUpdate": "2026-11-30T00:00:00.000Z",
       "socials": [
         {
           "type": "facebook",
@@ -495,9 +501,8 @@
       "name": "APAP Associació pels Animals del Pirineu",
       "shortName": "Animals del Pirineu",
       "contactEmail": "apapirineu@gmail.com",
-      "whatsAppPhone": "677297293",
+      "whatsAppPhone": "615621111",
       "contactPhone": "677297293",
-      "website": "https://apapirineu.com",
       "region": "alt-urgell",
       "province": "lleida",
       "description": "Som una petita organització de La Seu d'Urgell, sense ànim de lucre que ajuda als animals sense llar.",
@@ -508,7 +513,7 @@
       "municipality": "la Seu d'Urgell",
       "municipalityInscription": "la Seu d'Urgell",
       "isMunicipal": false,
-      "lastUpdate": "2025-10-30T00:00:00.000Z",
+      "lastUpdate": "2026-11-30T00:00:00.000Z",
       "socials": [
         {
           "type": "facebook",
@@ -537,7 +542,7 @@
       "municipality": "Girona",
       "municipalityInscription": "Girona",
       "isMunicipal": false,
-      "lastUpdate": "2025-10-30T00:00:00.000Z",
+      "lastUpdate": "2026-11-30T00:00:00.000Z",
       "socials": [
         {
           "type": "facebook",
@@ -573,7 +578,7 @@
       "municipality": "Girona",
       "municipalityInscription": "Girona",
       "isMunicipal": true,
-      "lastUpdate": "2025-10-30T00:00:00.000Z",
+      "lastUpdate": "2026-11-30T00:00:00.000Z",
       "socials": [
         {
           "type": "facebook",
@@ -587,7 +592,6 @@
       "name": "Xarxa Gatera de Girona",
       "shortName": "La gatera de Girona",
       "contactEmail": "lagateradegirona@gmail.com",
-      "contactPhone": "603022695",
       "region": "girones",
       "province": "girona",
       "description": "Les adopcions de gats es fan a través de la Xarxa Gatera de Girona. Cal demanar cita prèvia.El consistori ha firmat un conveni amb la Federació Xarxa Gatera de Girona i el Col·legi de Veterinaris de Girona pel control eficient dels felins de carrer. Els gats es porten a les brigades municipals de Mas Xirgu.",
@@ -598,7 +602,7 @@
       "municipality": "Girona",
       "municipalityInscription": "Girona",
       "isMunicipal": false,
-      "lastUpdate": "2025-10-30T00:00:00.000Z",
+      "lastUpdate": "2026-11-30T00:00:00.000Z",
       "socials": [
         {
           "type": "facebook",
@@ -626,7 +630,7 @@
       "municipality": "Ger",
       "municipalityInscription": "Ger",
       "isMunicipal": false,
-      "lastUpdate": "2025-10-30T00:00:00.000Z",
+      "lastUpdate": "2026-11-30T00:00:00.000Z",
       "socials": [
         {
           "type": "instagram",
@@ -644,19 +648,20 @@
       "name": "Associació Espargats",
       "shortName": "Espargats",
       "contactEmail": "espargats@gmail.com",
+      "whatsAppPhone": "625017077",
       "contactPhone": "625017077",
       "website": "https://www.espargats.com",
       "region": "baix-llobregat",
       "province": "barcelona",
       "description": "Som una associació sense ànim de lucre, formada per voluntaris i voluntàries, creada per gestionar i controlar les colònies de gats d'Esparreguera (Barcelona). També rescatem gats que han estat abandonats o que viuen al carrer i els busquem una llar mitjançant adopcions responsables.",
-      "adoptAnimalsURL": "https://www.espargats.com/adopta/nuestros-gatos/",
+      "adoptAnimalsURL": "https://www.espargats.com/adopta",
       "animalFocus": "cats",
       "associativeInscriptionNumber": "65367",
       "dateOfInscription": "2019-03-26T00:00:00.000Z",
       "municipality": "Esparreguera",
       "municipalityInscription": "Esparreguera",
       "isMunicipal": false,
-      "lastUpdate": "2025-10-30T00:00:00.000Z",
+      "lastUpdate": "2026-11-30T00:00:00.000Z",
       "socials": [
         {
           "type": "instagram",
@@ -686,7 +691,7 @@
       "municipality": "Vilassar de Dalt",
       "municipalityInscription": "Vilassar de Dalt",
       "isMunicipal": false,
-      "lastUpdate": "2025-10-30T00:00:00.000Z",
+      "lastUpdate": "2026-11-30T00:00:00.000Z",
       "socials": [
         {
           "type": "instagram",
@@ -703,19 +708,20 @@
       "slug": "cau-amic",
       "name": "Associació Protectora d'Animals El Cau Amic",
       "shortName": "El Cau Amic",
-      "contactEmail": "info@cauamic.cat",
+      "contactEmail": "adopcions@cauamic.cat",
+      "contactPhone": "637508428",
       "website": "https://www.cauamic.cat",
       "region": "valles-occidental",
       "province": "barcelona",
       "description": "El CAU AMIC és una associació, grup d’amics dels animals, que voluntàriament i de forma altruista dóna auxili i acollida temporal a animals que ho necessiten. Som l’Associació Protectora, que rescatem i cuidem gats, gossos i altres animals abandonats a Sant Cugat del Vallès, Mira-sol, La Floresta, Valldoreix i Les Planes. El Cau Amic és el seu refugi. Els estimem, els passegem, els cuidem i els reeduquem per a que puguin tenir una segona oportunitat en una bona família",
-      "adoptAnimalsURL": "https://www.cauamic.cat/adopcions/gossos/",
+      "adoptAnimalsURL": "https://cauamic.cat/adopcions/",
       "animalFocus": "cats&dogs",
       "associativeInscriptionNumber": "18367",
       "dateOfInscription": "1996-07-16T00:00:00.000Z",
       "municipality": "Sant Cugat del Vallès",
       "municipalityInscription": "Sant Cugat del Vallès",
       "isMunicipal": false,
-      "lastUpdate": "2025-10-30T00:00:00.000Z",
+      "lastUpdate": "2026-11-30T00:00:00.000Z",
       "socials": [
         {
           "type": "instagram",
@@ -724,6 +730,10 @@
         {
           "type": "facebook",
           "url": "https://www.facebook.com/cauamicsantcugat/"
+        },
+        {
+          "type": "tiktok",
+          "url": "https://www.tiktok.com/@elcauamic"
         }
       ]
     },
@@ -745,7 +755,7 @@
       "municipality": "Santpedor",
       "municipalityInscription": "Santpedor",
       "isMunicipal": false,
-      "lastUpdate": "2025-10-30T00:00:00.000Z",
+      "lastUpdate": "2026-11-30T00:00:00.000Z",
       "socials": [
         {
           "type": "instagram",
@@ -764,7 +774,6 @@
       "shortName": "Progat Alt Berguedà",
       "contactEmail": "progataltbergueda@gmail.com",
       "whatsAppPhone": "646826622",
-      "contactPhone": "646826622",
       "region": "bergueda",
       "province": "barcelona",
       "description": "Ens dediquem al control i protecció de gats de carrer i a l'esterilització de colònies urbanes. No tenim un refugi físic, treballem per millorar les condicions de vida dels gats del carrer.",
@@ -775,7 +784,7 @@
       "municipality": "Guardiola de Berguedà",
       "municipalityInscription": "Guardiola de Berguedà",
       "isMunicipal": false,
-      "lastUpdate": "2025-10-30T00:00:00.000Z",
+      "lastUpdate": "2026-11-30T00:00:00.000Z",
       "socials": [
         {
           "type": "facebook",
@@ -793,6 +802,7 @@
       "name": "Associació Els Peluts de Navarcles",
       "shortName": "Els Peluts de Navarcles",
       "contactEmail": "ass.pelutsnavarcles@gmail.com",
+      "whatsAppPhone": "665018987",
       "website": "https://pelutsnavarcles.sukycms.com",
       "region": "bages",
       "province": "barcelona",
@@ -804,7 +814,7 @@
       "municipality": "Navarcles",
       "municipalityInscription": "Navarcles",
       "isMunicipal": false,
-      "lastUpdate": "2025-11-13T00:00:00.000Z",
+      "lastUpdate": "2026-11-30T00:00:00.000Z",
       "socials": [
         {
           "type": "facebook",
@@ -835,7 +845,7 @@
       "municipality": "Solsona",
       "municipalityInscription": "Solsona",
       "isMunicipal": false,
-      "lastUpdate": "2025-10-30T00:00:00.000Z",
+      "lastUpdate": "2026-11-30T00:00:00.000Z",
       "socials": [
         {
           "type": "facebook",
@@ -872,7 +882,7 @@
       "municipality": "Lleida",
       "municipalityInscription": "Lleida",
       "isMunicipal": false,
-      "lastUpdate": "2025-10-30T00:00:00.000Z",
+      "lastUpdate": "2026-11-30T00:00:00.000Z",
       "socials": [
         {
           "type": "facebook",
@@ -907,7 +917,7 @@
       "municipality": "Lleida",
       "municipalityInscription": "Lleida",
       "isMunicipal": false,
-      "lastUpdate": "2025-11-15T00:00:00.000Z",
+      "lastUpdate": "2026-11-30T00:00:00.000Z",
       "socials": [
         {
           "type": "facebook",
@@ -936,7 +946,7 @@
       "municipality": "Blanes",
       "municipalityInscription": "Blanes",
       "isMunicipal": false,
-      "lastUpdate": "2025-10-30T00:00:00.000Z",
+      "lastUpdate": "2026-11-30T00:00:00.000Z",
       "socials": [
         {
           "type": "facebook",
@@ -967,7 +977,7 @@
       "municipality": "Maçanet de la Selva",
       "municipalityInscription": "Maçanet de la Selva",
       "isMunicipal": false,
-      "lastUpdate": "2025-10-30T00:00:00.000Z",
+      "lastUpdate": "2026-11-30T00:00:00.000Z",
       "socials": [
         {
           "type": "facebook",
@@ -1003,7 +1013,7 @@
       "municipality": "Ripoll",
       "municipalityInscription": "Ripoll",
       "isMunicipal": false,
-      "lastUpdate": "2025-10-30T00:00:00.000Z",
+      "lastUpdate": "2026-11-30T00:00:00.000Z",
       "socials": [
         {
           "type": "facebook",
@@ -1021,7 +1031,6 @@
       "name": "Associació Protectora d'Animals de Granollers (APAG)",
       "shortName": "APAG",
       "contactEmail": "info@protectoragranollers.org",
-      "whatsAppPhone": "675643755",
       "contactPhone": "938402777",
       "website": "https://protectoragranollers.org",
       "region": "valles-oriental",
@@ -1042,7 +1051,7 @@
       "municipality": "Granollers",
       "municipalityInscription": "Granollers",
       "isMunicipal": false,
-      "lastUpdate": "2025-10-30T00:00:00.000Z",
+      "lastUpdate": "2026-12-01T00:00:00.000Z",
       "socials": [
         {
           "type": "facebook",
@@ -1060,6 +1069,7 @@
       "name": "Centre d'Acollida d'Animals Domèstics (CAAD)",
       "shortName": "CAAD",
       "contactEmail": "caad@mancomunitat.cat",
+      "whatsAppPhone": "675643755",
       "contactPhone": "938100698",
       "website": "https://www.mancomunitat.cat/temes/animals-de-companyia",
       "region": "alt-penedes",
@@ -1078,7 +1088,7 @@
       "municipality": "Vilafranca del Penedès",
       "municipalityInscription": "Vilafranca del Penedès",
       "isMunicipal": true,
-      "lastUpdate": "2025-10-30T00:00:00.000Z",
+      "lastUpdate": "2026-12-01T00:00:00.000Z",
       "socials": [
         {
           "type": "instagram",
@@ -1100,14 +1110,14 @@
       "region": "alt-penedes",
       "province": "barcelona",
       "description": "L´Associació d´Amics per la Defensa d´Animals del Penedès és una petita associació sense ànim de lucre creada recentment per un grup d´amics amb iniciativa. Fa temps que actuem de manera particular intentant ajudar els animals d'un territori on creiem que estan molt desprotegits. El nostre principal objectiu és defensar i promoure l'adopció d'animals de companyia , busquem una nova oportunitat a tots aquells animals que estan abandonats i desemparats.",
-      "adoptAnimalsURL": "https://adap-penedes.org/listado.php",
+      "adoptAnimalsURL": "https://adap-penedes.org/la-25-perros-en-adopcion",
       "animalFocus": "cats&dogs",
       "associativeInscriptionNumber": "48234",
       "dateOfInscription": "2012-07-10T00:00:00.000Z",
       "municipality": "Vilafranca del Penedès",
       "municipalityInscription": "Vilafranca del Penedès",
       "isMunicipal": false,
-      "lastUpdate": "2025-10-30T00:00:00.000Z",
+      "lastUpdate": "2026-12-01T00:00:00.000Z",
       "socials": [
         {
           "type": "facebook",
@@ -1144,7 +1154,7 @@
       "municipality": "Teià",
       "municipalityInscription": "Teià",
       "isMunicipal": false,
-      "lastUpdate": "2025-10-30T00:00:00.000Z",
+      "lastUpdate": "2026-12-01T00:00:00.000Z",
       "socials": [
         {
           "type": "facebook",
@@ -1173,7 +1183,7 @@
       "municipality": "Santa Coloma de Farners",
       "municipalityInscription": "Santa Coloma de Farners",
       "isMunicipal": false,
-      "lastUpdate": "2025-10-30T00:00:00.000Z",
+      "lastUpdate": "2026-12-01T00:00:00.000Z",
       "socials": [
         {
           "type": "facebook",
@@ -1209,7 +1219,7 @@
       "municipality": "Palafolls",
       "municipalityInscription": "Palafolls",
       "isMunicipal": false,
-      "lastUpdate": "2025-10-30T00:00:00.000Z",
+      "lastUpdate": "2026-12-01T00:00:00.000Z",
       "socials": [
         {
           "type": "facebook",
@@ -1237,7 +1247,7 @@
       "municipality": "Llagostera",
       "municipalityInscription": "Llagostera",
       "isMunicipal": false,
-      "lastUpdate": "2025-10-30T00:00:00.000Z",
+      "lastUpdate": "2026-12-01T00:00:00.000Z",
       "socials": [
         {
           "type": "instagram",
@@ -1265,7 +1275,7 @@
       "municipality": "Palafrugell",
       "municipalityInscription": "Palafrugell",
       "isMunicipal": false,
-      "lastUpdate": "2025-10-30T00:00:00.000Z",
+      "lastUpdate": "2026-12-01T00:00:00.000Z",
       "socials": [
         {
           "type": "facebook",
@@ -1293,7 +1303,7 @@
       "municipality": "Sant Hilari Sacalm",
       "municipalityInscription": "Sant Hilari Sacalm",
       "isMunicipal": false,
-      "lastUpdate": "2025-10-30T00:00:00.000Z",
+      "lastUpdate": "2026-12-01T00:00:00.000Z",
       "socials": [
         {
           "type": "instagram",
@@ -1322,7 +1332,7 @@
       "municipality": "Castell d'Aro, Platja d'Aro i s'Agaró",
       "municipalityInscription": "Castell d'Aro, Platja d'Aro i s'Agaró",
       "isMunicipal": false,
-      "lastUpdate": "2025-10-31T00:00:00.000Z",
+      "lastUpdate": "2026-12-01T00:00:00.000Z",
       "socials": [
         {
           "type": "facebook",
@@ -1338,28 +1348,28 @@
       "id": "7edb10f7",
       "slug": "canigat",
       "name": "Associació Canigat Vallbona d'Anoia",
-      "shortName": "Canigat",
-      "contactEmail": "miau@canigat.org",
-      "website": "https://www.totesvida.org",
+      "shortName": "Fundació Mimalista",
+      "contactEmail": "info@mimalista.org",
+      "website": "https://www.fundaciomimalista.org",
       "region": "anoia",
       "province": "barcelona",
       "description": "Canigat Vallbona d’Anoia és una associació sense ànim de lucre formada només per persones voluntàries que vetllem pel benestar animal. La nosta activitat principal és la creació i gestió de colònies de gats comunitaris en els municipis on actuem, busquem localitzacions i mirem com generar un espai d’alimentació i refugi de manera segura per ells i que no sigui molt visible. Esterilitzem els gats mitjançant el mètode CER (Captura, Esterilització i Retorn), els alimentem i fem seguiment de salut. Rescatem cadells, animals abandonats i/o ferits per donar-los una nova oportunitat a través d’adopcions responsables i oferir-los una nova vida ben lluny del carrer. Treballem amb voluntaris dels mateixos municipis i juntament amb els consistoris assessorem i ajudem a pacificar situacions que a vegades es generen entre veïns en relació amb els animals.",
-      "adoptAnimalsURL": "https://totesvida.org/listado",
+      "adoptAnimalsURL": "https://www.fundaciomimalista.org/ca/gats-list",
       "animalFocus": "cats",
       "associativeInscriptionNumber": "60162",
       "dateOfInscription": "2017-01-10T00:00:00.000Z",
       "municipality": "Vallbona d'Anoia",
       "municipalityInscription": "Vallbona d'Anoia",
       "isMunicipal": false,
-      "lastUpdate": "2026-09-09T00:00:00.000Z",
+      "lastUpdate": "2026-12-01T00:00:00.000Z",
       "socials": [
         {
           "type": "facebook",
-          "url": "https://www.facebook.com/CanigatVallbona/"
+          "url": "https://www.facebook.com/santuariomimalista"
         },
         {
           "type": "instagram",
-          "url": "https://www.instagram.com/canigat_vallbona/"
+          "url": "https://www.instagram.com/santuarimimalista"
         }
       ]
     },
@@ -1390,44 +1400,13 @@
       "municipality": "Igualada",
       "municipalityInscription": "Igualada",
       "isMunicipal": false,
-      "lastUpdate": "2025-10-31T00:00:00.000Z",
+      "lastUpdate": "2026-12-01T00:00:00.000Z",
       "socials": [
         {
           "type": "instagram",
           "url": "https://www.instagram.com/refugiapan/"
-        },
-        {
-          "type": "tiktok",
-          "url": "https://www.tiktok.com/@protectoradanimalsapan"
         }
       ]
-    },
-    {
-      "id": "bcf4f3cd",
-      "slug": "caad-castellbisbal",
-      "name": "Centre d'Acollida d'Animals Domèstics de Castellbisbal",
-      "shortName": "CAAD Castellbisbal",
-      "contactEmail": "caad@castellbisbal.cat",
-      "contactPhone": "937722779",
-      "website": "https://www.castellbisbal.cat/guia-del-municipi/guia-dequipaments/centre-dacollida-danimals-domestics-caad.html",
-      "region": "valles-occidental",
-      "province": "barcelona",
-      "description": "El Centre d’Acollida d’Animals Domèstics (CAAD) de Castellbisbal és un equipament municipal que ofereix atenció integral als animals abandonats o perduts, comptant amb professionals com cuidadores i veterinària. Els seus serveis inclouen la recollida i recuperació d’animals identificats amb microxip, l’adopció responsable, el voluntariat, i el control de colònies felines en col·laboració amb l’Ajuntament",
-      "adoptAnimalsURL": "https://www.instagram.com/gatera_castellbisbal/",
-      "animalFocus": "cats&dogs",
-      "shelter": [
-        {
-          "adress": "Ctra. BV-1501 (al costat de la Deixalleria), 08755 Castellbisbal, Barcelona",
-          "googleMapsLink": "https://maps.app.goo.gl/BRHRmMQxoeGK6AUW7",
-          "phone": "937722779",
-          "openingHoursURL": "https://www.castellbisbal.cat/guia-del-municipi/guia-dequipaments/centre-dacollida-danimals-domestics-caad.html"
-        }
-      ],
-      "idZoologicalNucleus": "B25/00565",
-      "municipality": "Castellbisbal",
-      "municipalityInscription": "Castellbisbal",
-      "isMunicipal": true,
-      "lastUpdate": "2025-10-31T00:00:00.000Z"
     },
     {
       "id": "61d86980",
@@ -1435,6 +1414,7 @@
       "name": "Centre d'Acollida d'Animals Domèstics del Moianès",
       "shortName": "CAADM",
       "contactEmail": "caadmoianes@moia.cat",
+      "whatsAppPhone": "662615731",
       "contactPhone": "662615731",
       "region": "moianes",
       "province": "barcelona",
@@ -1452,7 +1432,7 @@
       "municipality": "Moià",
       "municipalityInscription": "Moià",
       "isMunicipal": false,
-      "lastUpdate": "2026-09-09T00:00:00.000Z",
+      "lastUpdate": "2026-12-01T00:00:00.000Z",
       "socials": [
         {
           "type": "facebook",
@@ -1488,7 +1468,7 @@
       "municipality": "Argentona",
       "municipalityInscription": "Argentona",
       "isMunicipal": true,
-      "lastUpdate": "2025-10-31T00:00:00.000Z",
+      "lastUpdate": "2026-12-01T00:00:00.000Z",
       "socials": [
         {
           "type": "facebook",
@@ -1507,7 +1487,6 @@
       "shortName": "CAAD Terrassa",
       "contactEmail": "caadc@terrassa.cat",
       "contactPhone": "937275059",
-      "contactPhone2": "937276841",
       "website": "https://adoptam.terrassa.cat",
       "region": "valles-occidental",
       "province": "barcelona",
@@ -1525,7 +1504,7 @@
       "municipality": "Terrassa",
       "municipalityInscription": "Terrassa",
       "isMunicipal": true,
-      "lastUpdate": "2025-10-31T00:00:00.000Z",
+      "lastUpdate": "2026-11-30T00:00:00.000Z",
       "socials": [
         {
           "type": "instagram",
@@ -1538,7 +1517,7 @@
       "slug": "protectora-animals-osona",
       "name": "Protectora d'Animals d'Osona",
       "shortName": "Protectora d'Animals d'Osona",
-      "contactEmail": "infoproteosona@gmail.com",
+      "contactEmail": "info@protectoraosona.org",
       "website": "https://protectoraosona.org",
       "region": "osona",
       "province": "barcelona",
@@ -1556,7 +1535,7 @@
       "municipality": "Gurb",
       "municipalityInscription": "Gurb",
       "isMunicipal": false,
-      "lastUpdate": "2026-09-09T00:00:00.000Z",
+      "lastUpdate": "2026-12-01T00:00:00.000Z",
       "socials": [
         {
           "type": "facebook",
@@ -1605,7 +1584,7 @@
       "municipality": "Torredembarra",
       "municipalityInscription": "Torredembarra",
       "isMunicipal": false,
-      "lastUpdate": "2025-10-31T00:00:00.000Z",
+      "lastUpdate": "2026-12-01T00:00:00.000Z",
       "socials": [
         {
           "type": "facebook",
@@ -1643,7 +1622,7 @@
       "municipality": "Tarragona",
       "municipalityInscription": "Tarragona",
       "isMunicipal": false,
-      "lastUpdate": "2026-09-09T00:00:00.000Z",
+      "lastUpdate": "2026-12-01T00:00:00.000Z",
       "socials": [
         {
           "type": "facebook",
@@ -1686,7 +1665,7 @@
       "municipality": "Reus",
       "municipalityInscription": "Reus",
       "isMunicipal": false,
-      "lastUpdate": "2025-10-31T00:00:00.000Z",
+      "lastUpdate": "2026-12-01T00:00:00.000Z",
       "socials": [
         {
           "type": "facebook",
@@ -1704,7 +1683,6 @@
       "name": "Associació VallsGat Protegim el Gat de Carrer",
       "shortName": "VallsGat",
       "contactEmail": "adopcionvg@gmail.com",
-      "contactPhone": "669666794",
       "website": "https://vallsgat.weebly.com",
       "region": "alt-camp",
       "province": "tarragona",
@@ -1716,7 +1694,7 @@
       "municipality": "Valls",
       "municipalityInscription": "Valls",
       "isMunicipal": false,
-      "lastUpdate": "2025-08-14T00:00:00.000Z",
+      "lastUpdate": "2026-12-01T00:00:00.000Z",
       "socials": [
         {
           "type": "facebook",
@@ -1753,7 +1731,7 @@
       "municipality": "Aldover",
       "municipalityInscription": "Aldover",
       "isMunicipal": false,
-      "lastUpdate": "2025-10-31T00:00:00.000Z",
+      "lastUpdate": "2026-12-01T00:00:00.000Z",
       "socials": [
         {
           "type": "facebook",
@@ -1771,17 +1749,18 @@
       "name": "Associació Petjades de l'Espluga de Francolí",
       "shortName": "Petjades Espluga",
       "contactEmail": "petjades.espluga@gmail.com",
+      "website": "https://refugipetjades.com",
       "region": "conca-de-barbera",
       "province": "tarragona",
       "description": "Associació sense ànim de lucre dedicada a la protecció i benestar dels animals, especialment gats i gossos, al municipi de l'Espluga de Francolí. Gestiona colònies de gats mitjançant el mètode CER (Captura, Esterilització i Retorn) i fomenta l'adopció responsable.",
-      "adoptAnimalsURL": "https://www.instagram.com/petjades_espluga/",
+      "adoptAnimalsURL": "https://www.instagram.com/refugi.petjades.espluga",
       "animalFocus": "cats&dogs",
       "associativeInscriptionNumber": "69455",
       "dateOfInscription": "2021-06-11T00:00:00.000Z",
       "municipality": "l'Espluga de Francolí",
       "municipalityInscription": "l'Espluga de Francolí",
       "isMunicipal": false,
-      "lastUpdate": "2025-10-31T00:00:00.000Z",
+      "lastUpdate": "2026-12-01T00:00:00.000Z",
       "socials": [
         {
           "type": "facebook",
@@ -1789,7 +1768,7 @@
         },
         {
           "type": "instagram",
-          "url": "https://www.instagram.com/petjades_espluga/"
+          "url": "https://www.instagram.com/refugi.petjades.espluga"
         }
       ]
     },
@@ -1810,7 +1789,7 @@
       "municipality": "la Floresta",
       "municipalityInscription": "la Floresta",
       "isMunicipal": false,
-      "lastUpdate": "2025-10-31T00:00:00.000Z",
+      "lastUpdate": "2026-12-01T00:00:00.000Z",
       "socials": [
         {
           "type": "facebook",
@@ -1846,7 +1825,7 @@
       "municipality": "Foradada",
       "municipalityInscription": "Foradada",
       "isMunicipal": false,
-      "lastUpdate": "2025-10-31T00:00:00.000Z",
+      "lastUpdate": "2026-12-01T00:00:00.000Z",
       "socials": [
         {
           "type": "facebook",
@@ -1854,7 +1833,7 @@
         },
         {
           "type": "instagram",
-          "url": "https://www.instagram.com/amicsdelsanimalsdelanoguera/"
+          "url": "https://www.instagram.com/amics_dels_animals_delanoguera"
         }
       ]
     },
@@ -1884,7 +1863,7 @@
       "municipality": "Amposta",
       "municipalityInscription": "Amposta",
       "isMunicipal": false,
-      "lastUpdate": "2025-10-31T00:00:00.000Z",
+      "lastUpdate": "2026-12-01T00:00:00.000Z",
       "socials": [
         {
           "type": "facebook",
@@ -1912,7 +1891,7 @@
       "municipality": "Alcanar",
       "municipalityInscription": "Alcanar",
       "isMunicipal": false,
-      "lastUpdate": "2025-10-31T00:00:00.000Z",
+      "lastUpdate": "2026-12-01T00:00:00.000Z",
       "socials": [
         {
           "type": "facebook",
@@ -1948,7 +1927,7 @@
       "municipality": "Flix",
       "municipalityInscription": "Flix",
       "isMunicipal": false,
-      "lastUpdate": "2025-10-31T00:00:00.000Z",
+      "lastUpdate": "2026-12-01T00:00:00.000Z",
       "socials": [
         {
           "type": "facebook",
@@ -1982,7 +1961,7 @@
       "municipality": "Tremp",
       "municipalityInscription": "Tremp",
       "isMunicipal": false,
-      "lastUpdate": "2025-10-31T00:00:00.000Z",
+      "lastUpdate": "2026-12-01T00:00:00.000Z",
       "socials": [
         {
           "type": "facebook",
@@ -1995,12 +1974,34 @@
       ]
     },
     {
+      "id": "ccd5b413",
+      "slug": "gatsort",
+      "name": "Associació de Gats Gatsort",
+      "shortName": "Gatsort",
+      "region": "pallars-sobira",
+      "province": "lleida",
+      "description": "Associació sense ànim de lucre dedicada al benestar dels gats/es urbans de la vila de Sort. Promoure campanyes d'esterilització per reduir la natalitat i així evitar la proliferació de gats de carrer, en col·laboració amb l’ajuntament de Sort. Protegir tots els animals i en especial els gats. Fomentar l’educació i sensibilització dels ciutadans envers l’abandonament dels animals en general i en concret dels gats.",
+      "adoptAnimalsURL": "https://www.facebook.com/profile.php?id=100083091382963",
+      "animalFocus": "cats",
+      "associativeInscriptionNumber": "70121",
+      "dateOfInscription": "2021-10-20T00:00:00.000Z",
+      "municipality": "Sort",
+      "municipalityInscription": "Sort",
+      "isMunicipal": false,
+      "lastUpdate": "2026-11-30T00:00:00.000Z",
+      "socials": [
+        {
+          "type": "facebook",
+          "url": "https://www.facebook.com/profile.php?id=100083091382963"
+        }
+      ]
+    },
+    {
       "id": "e23bce6c",
       "slug": "peluts-palau-danglesola",
       "name": "Associació Amics dels Peluts del Palau d'Anglesola",
       "shortName": "Amics dels Peluts del Palau d'Anglesola",
       "contactEmail": "amicspelutspalau@gmail.com",
-      "contactPhone": "682265316",
       "region": "pla-durgell",
       "province": "lleida",
       "description": "L'Associació Amics dels Peluts del Palau d'Anglesola és una entitat sense ànim de lucre dedicada a la protecció i benestar dels animals, especialment dels gats, gossos i ànecs del municipi. Treballem per fomentar l'esterilització per evitar camades no desitjades i duem a terme el mètode CER (captura, esterilització i retorn) amb els gats de carrer. També promovem la conscienciació ciutadana sobre el respecte i la cura dels animals, col·laborant amb voluntaris i veïns per garantir-los una vida digna i segura. A través d’aquesta plataforma volem donar a conèixer la nostra feina i trobar persones que comparteixin la nostra visió i vulguin aportar-hi el seu granet de sorra. Moltes gràcies!",
@@ -2011,7 +2012,7 @@
       "municipality": "el Palau d'Anglesola",
       "municipalityInscription": "el Palau d'Anglesola",
       "isMunicipal": false,
-      "lastUpdate": "2025-10-31T00:00:00.000Z",
+      "lastUpdate": "2026-11-30T00:00:00.000Z",
       "socials": [
         {
           "type": "instagram",
@@ -2034,7 +2035,7 @@
       "municipality": "Bellvís",
       "municipalityInscription": "Bellvís",
       "isMunicipal": false,
-      "lastUpdate": "2025-10-31T00:00:00.000Z",
+      "lastUpdate": "2026-12-01T00:00:00.000Z",
       "socials": [
         {
           "type": "instagram",
@@ -2057,7 +2058,7 @@
       "municipality": "Mollerussa",
       "municipalityInscription": "Mollerussa",
       "isMunicipal": false,
-      "lastUpdate": "2025-11-03T00:00:00.000Z",
+      "lastUpdate": "2026-12-01T00:00:00.000Z",
       "socials": [
         {
           "type": "instagram",
@@ -2070,7 +2071,6 @@
       "slug": "refugi-segarra",
       "name": "Associació Refugi la Segarra",
       "shortName": "Refugi la Segarra",
-      "contactEmail": "refugilasegarra@hotmail.com",
       "contactPhone": "680164015",
       "website": "https://refugisegarra.org",
       "region": "segarra",
@@ -2090,7 +2090,7 @@
       "municipality": "Cervera",
       "municipalityInscription": "Cervera",
       "isMunicipal": false,
-      "lastUpdate": "2025-10-31T00:00:00.000Z",
+      "lastUpdate": "2026-12-01T00:00:00.000Z",
       "socials": [
         {
           "type": "facebook",
@@ -2127,7 +2127,7 @@
       "municipality": "Tàrrega",
       "municipalityInscription": "Tàrrega",
       "isMunicipal": false,
-      "lastUpdate": "2025-10-31T00:00:00.000Z",
+      "lastUpdate": "2026-12-01T00:00:00.000Z",
       "socials": [
         {
           "type": "facebook",
@@ -2155,7 +2155,7 @@
       "municipality": "Tàrrega",
       "municipalityInscription": "Tàrrega",
       "isMunicipal": false,
-      "lastUpdate": "2025-11-03T00:00:00.000Z",
+      "lastUpdate": "2026-12-01T00:00:00.000Z",
       "socials": [
         {
           "type": "instagram",
@@ -2187,7 +2187,7 @@
       "municipality": "Seròs",
       "municipalityInscription": "Seròs",
       "isMunicipal": false,
-      "lastUpdate": "2025-10-31T00:00:00.000Z",
+      "lastUpdate": "2026-12-01T00:00:00.000Z",
       "socials": [
         {
           "type": "instagram",
@@ -2234,11 +2234,37 @@
       ],
       "municipality": "la Seu d'Urgell",
       "isMunicipal": true,
-      "lastUpdate": "2025-11-05T00:00:00.000Z",
+      "lastUpdate": "2026-12-01T00:00:00.000Z",
       "socials": [
         {
           "type": "facebook",
           "url": "https://www.facebook.com/refugianimalsbenavarre"
+        }
+      ]
+    },
+    {
+      "id": "82172335",
+      "slug": "vallgats",
+      "name": "Associació Vallgats",
+      "shortName": "Vallgats",
+      "contactEmail": "vallgats21@gmail.com",
+      "whatsAppPhone": "615621907",
+      "contactPhone": "615621907",
+      "region": "valles-oriental",
+      "province": "barcelona",
+      "description": "VALLGATS neix amb la necessitat ajudar els gats dels carrers del municipi de Lliçà de Vall. Per millorar-ne la qualitat de vida, proporcionar-los aliment, recer i assistència veterinària. Som un grup de voluntaris que no disposem de cap ajut econòmic, actuem gràcies a vosaltres, els nostres seguidors. Amb un sol euro pots ajudar-nos a seguir amb la nostra feina. Millorar la vida dels gats abandonats, maltractats o els que han nascut al carrer.",
+      "adoptAnimalsURL": "https://www.instagram.com/vallgats/",
+      "animalFocus": "cats",
+      "associativeInscriptionNumber": "70755",
+      "dateOfInscription": "2022-03-04T00:00:00.000Z",
+      "municipality": "Lliçà de Vall",
+      "municipalityInscription": "Lliçà de Vall",
+      "isMunicipal": false,
+      "lastUpdate": "2026-12-01T00:00:00.000Z",
+      "socials": [
+        {
+          "type": "instagram",
+          "url": "https://www.instagram.com/vallgats/"
         }
       ]
     },
@@ -2266,7 +2292,7 @@
       "municipality": "Sant Boi de Llobregat",
       "municipalityInscription": "Sant Boi de Llobregat",
       "isMunicipal": true,
-      "lastUpdate": "2025-10-31T00:00:00.000Z",
+      "lastUpdate": "2026-12-01T00:00:00.000Z",
       "socials": [
         {
           "type": "facebook",
@@ -2290,7 +2316,7 @@
       "municipality": "Barcelona",
       "municipalityInscription": "Barcelona",
       "isMunicipal": false,
-      "lastUpdate": "2025-10-31T00:00:00.000Z",
+      "lastUpdate": "2026-12-01T00:00:00.000Z",
       "socials": [
         {
           "type": "instagram",
@@ -2333,7 +2359,7 @@
       "municipality": "Sabadell",
       "municipalityInscription": "Sabadell",
       "isMunicipal": false,
-      "lastUpdate": "2025-10-31T00:00:00.000Z",
+      "lastUpdate": "2026-12-01T00:00:00.000Z",
       "socials": [
         {
           "type": "facebook",
@@ -2372,11 +2398,15 @@
       "municipality": "Manresa",
       "municipalityInscription": "Manresa",
       "isMunicipal": false,
-      "lastUpdate": "2025-10-31T00:00:00.000Z",
+      "lastUpdate": "2026-12-01T00:00:00.000Z",
       "socials": [
         {
           "type": "instagram",
           "url": "https://www.instagram.com/aixoplucmanresa/"
+        },
+        {
+          "type": "tiktok",
+          "url": "https://www.tiktok.com/@aixoplucmanresa"
         }
       ]
     },
@@ -2386,19 +2416,20 @@
       "name": "Associació pel rescat i la defensa dels animals de Blancafort",
       "shortName": "ARDA Blancafort",
       "contactEmail": "ardablancafort@gmail.com",
+      "whatsAppPhone": "696335662",
       "contactPhone": "696335662",
       "website": "https://sites.google.com/view/ardablancafort",
       "region": "conca-de-barbera",
       "province": "tarragona",
       "description": "A.R.D.A. Blancafort és una associació sense ànim de lucre oberta a totes les persones que desitgin col·laborar i lluitar pel benestar animal. El propòsit de l'entitat és vetllar pels drets i la protecció dels animals de la zona, així com d'implantar propostes que ajudin a millorar les condicions dels espais municipals i millorin la qualitat de vida de les mascotes. Els objectius principals són el rescat de gossos abandonats, el control de colònies felines i el foment d'una política pública que reguli la protecció i tinença d'animals.",
       "adoptAnimalsURL": "https://sites.google.com/view/ardablancafort/adopta-o-acull",
-      "animalFocus": "dogs",
+      "animalFocus": "cats&dogs",
       "associativeInscriptionNumber": "69221",
       "dateOfInscription": "2021-04-15T00:00:00.000Z",
       "municipality": "Blancafort",
       "municipalityInscription": "Blancafort",
       "isMunicipal": false,
-      "lastUpdate": "2025-11-05T00:00:00.000Z",
+      "lastUpdate": "2026-12-01T00:00:00.000Z",
       "socials": [
         {
           "type": "facebook",
@@ -2416,7 +2447,7 @@
       "name": "Associació Masnougats",
       "shortName": "MasnouGats",
       "contactEmail": "masnougats@gmail.com",
-      "whatsAppPhone": "666478350",
+      "whatsAppPhone": "722619894",
       "website": "https://masnougats.cat",
       "region": "maresme",
       "province": "barcelona",
@@ -2428,7 +2459,7 @@
       "municipality": "el Masnou",
       "municipalityInscription": "el Masnou",
       "isMunicipal": false,
-      "lastUpdate": "2025-10-31T00:00:00.000Z",
+      "lastUpdate": "2026-12-01T00:00:00.000Z",
       "socials": [
         {
           "type": "facebook",
@@ -2446,7 +2477,6 @@
       "name": "Associació Protectora d'Animals Pon una Patita en tu Corazón",
       "shortName": "APA Pupetc",
       "contactEmail": "apa.pupetc@gmail.com",
-      "whatsAppPhone": "665155678",
       "region": "barcelones",
       "province": "barcelona",
       "description": "Asoc.Protectora d'Animals \"Posa Una Patita A Tu Corazon\" Som una associació protectora d'animals de Catalunya, sense ànim de lucre.",
@@ -2457,7 +2487,7 @@
       "municipality": "l'Hospitalet de Llobregat",
       "municipalityInscription": "l'Hospitalet de Llobregat",
       "isMunicipal": false,
-      "lastUpdate": "2025-10-31T00:00:00.000Z",
+      "lastUpdate": "2026-12-01T00:00:00.000Z",
       "socials": [
         {
           "type": "facebook",
@@ -2488,15 +2518,15 @@
       "municipality": "el Masnou",
       "municipalityInscription": "el Masnou",
       "isMunicipal": false,
-      "lastUpdate": "2025-10-31T00:00:00.000Z",
+      "lastUpdate": "2026-11-30T00:00:00.000Z",
       "socials": [
-        {
-          "type": "facebook",
-          "url": "https://www.facebook.com/AssociacioEnDefensaDelsAnimalsDelMasnou"
-        },
         {
           "type": "instagram",
           "url": "https://www.instagram.com/adamprotectora"
+        },
+        {
+          "type": "facebook",
+          "url": "https://www.facebook.com/AssociacioEnDefensaDelsAnimalsDelMasnou"
         }
       ]
     },
@@ -2526,7 +2556,7 @@
       "municipality": "Olesa de Bonesvalls",
       "municipalityInscription": "Olesa de Bonesvalls",
       "isMunicipal": false,
-      "lastUpdate": "2025-10-31T00:00:00.000Z",
+      "lastUpdate": "2026-12-01T00:00:00.000Z",
       "socials": [
         {
           "type": "facebook",
@@ -2560,7 +2590,7 @@
       "municipality": "Vilassar de Dalt",
       "municipalityInscription": "Vilassar de Dalt",
       "isMunicipal": false,
-      "lastUpdate": "2025-10-31T00:00:00.000Z",
+      "lastUpdate": "2026-12-01T00:00:00.000Z",
       "socials": [
         {
           "type": "facebook",
@@ -2598,7 +2628,7 @@
       "municipality": "Berga",
       "municipalityInscription": "Berga",
       "isMunicipal": false,
-      "lastUpdate": "2025-10-31T00:00:00.000Z",
+      "lastUpdate": "2026-12-01T00:00:00.000Z",
       "socials": [
         {
           "type": "facebook",
@@ -2634,7 +2664,7 @@
       "municipality": "Lleida",
       "municipalityInscription": "Lleida",
       "isMunicipal": true,
-      "lastUpdate": "2025-10-31T00:00:00.000Z",
+      "lastUpdate": "2026-12-01T00:00:00.000Z",
       "socials": [
         {
           "type": "facebook",
@@ -2676,7 +2706,7 @@
       "municipality": "Barcelona",
       "municipalityInscription": "Barcelona",
       "isMunicipal": false,
-      "lastUpdate": "2025-10-31T00:00:00.000Z",
+      "lastUpdate": "2026-12-01T00:00:00.000Z",
       "socials": [
         {
           "type": "facebook",
@@ -2705,7 +2735,7 @@
       "municipality": "Sant Boi de Llobregat",
       "municipalityInscription": "Sant Boi de Llobregat",
       "isMunicipal": false,
-      "lastUpdate": "2025-10-31T00:00:00.000Z",
+      "lastUpdate": "2026-12-01T00:00:00.000Z",
       "socials": [
         {
           "type": "facebook",
@@ -2735,7 +2765,7 @@
       "municipality": "Reus",
       "municipalityInscription": "Reus",
       "isMunicipal": false,
-      "lastUpdate": "2025-10-31T00:00:00.000Z",
+      "lastUpdate": "2026-12-01T00:00:00.000Z",
       "socials": [
         {
           "type": "facebook",
@@ -2773,7 +2803,7 @@
       "municipality": "Gironella",
       "municipalityInscription": "Gironella",
       "isMunicipal": false,
-      "lastUpdate": "2025-10-31T00:00:00.000Z",
+      "lastUpdate": "2026-12-01T00:00:00.000Z",
       "socials": [
         {
           "type": "facebook",
@@ -2794,7 +2824,7 @@
       "slug": "amor-als-animals",
       "name": "Associació Amor Als Animals Maria Adam",
       "shortName": "Amor Als Animals",
-      "contactEmail": "amoralsanimals@gmail.com",
+      "contactEmail": "adopciones.mariaadam@gmail.com",
       "website": "https://amoralsanimals.org/",
       "region": "baix-llobregat",
       "province": "barcelona",
@@ -2813,7 +2843,7 @@
       "municipality": "Begues",
       "municipalityInscription": "Begues",
       "isMunicipal": false,
-      "lastUpdate": "2025-10-31T00:00:00.000Z",
+      "lastUpdate": "2026-12-01T00:00:00.000Z",
       "socials": [
         {
           "type": "instagram",
@@ -2839,7 +2869,7 @@
       "municipality": "Taradell",
       "municipalityInscription": "Taradell",
       "isMunicipal": false,
-      "lastUpdate": "2025-10-31T00:00:00.000Z",
+      "lastUpdate": "2026-12-01T00:00:00.000Z",
       "socials": [
         {
           "type": "instagram",
@@ -2870,7 +2900,7 @@
       "municipality": "el Masnou",
       "municipalityInscription": "el Masnou",
       "isMunicipal": false,
-      "lastUpdate": "2025-10-31T00:00:00.000Z",
+      "lastUpdate": "2026-12-01T00:00:00.000Z",
       "socials": [
         {
           "type": "instagram",
@@ -2909,7 +2939,7 @@
       "municipality": "Parets del Vallès",
       "municipalityInscription": "Parets del Vallès",
       "isMunicipal": false,
-      "lastUpdate": "2026-02-03T00:00:00.000Z",
+      "lastUpdate": "2026-12-01T00:00:00.000Z",
       "socials": [
         {
           "type": "instagram",
@@ -2926,7 +2956,7 @@
       "slug": "peluts-llica",
       "name": "Associació Protectora d'Animals Peluts Lliçà",
       "shortName": "Peluts Lliçà",
-      "contactEmail": "adopciones@peluts.cat",
+      "contactEmail": "info@peluts.cat",
       "website": "https://peluts.cat",
       "region": "valles-oriental",
       "province": "barcelona",
@@ -2938,7 +2968,7 @@
       "municipality": "Lliçà d'Amunt",
       "municipalityInscription": "Lliçà d'Amunt",
       "isMunicipal": false,
-      "lastUpdate": "2025-09-05T00:00:00.000Z",
+      "lastUpdate": "2026-12-01T00:00:00.000Z",
       "socials": [
         {
           "type": "instagram",
@@ -2956,6 +2986,7 @@
       "name": "Associació per a la Defensa dels Animals i la Natura d'Alella",
       "shortName": "ADANA",
       "contactEmail": "adopciones@adana.cat",
+      "whatsAppPhone": "630218224",
       "contactPhone": "630218224",
       "website": "https://www.adana.cat",
       "region": "maresme",
@@ -2975,7 +3006,7 @@
       "municipality": "Alella",
       "municipalityInscription": "Alella",
       "isMunicipal": false,
-      "lastUpdate": "2026-02-03T00:00:00.000Z",
+      "lastUpdate": "2026-12-01T00:00:00.000Z",
       "socials": [
         {
           "type": "instagram",
@@ -3006,7 +3037,7 @@
       "municipality": "Montcada i Reixac",
       "municipalityInscription": "Montcada i Reixac",
       "isMunicipal": false,
-      "lastUpdate": "2026-02-03T00:00:00.000Z",
+      "lastUpdate": "2026-12-01T00:00:00.000Z",
       "socials": [
         {
           "type": "instagram",
@@ -3039,7 +3070,7 @@
       "municipality": "Torrelles de Llobregat",
       "municipalityInscription": "Torrelles de Llobregat",
       "isMunicipal": false,
-      "lastUpdate": "2026-02-03T00:00:00.000Z",
+      "lastUpdate": "2026-12-01T00:00:00.000Z",
       "socials": [
         {
           "type": "instagram",
@@ -3067,7 +3098,7 @@
       "municipality": "Sant Cugat del Vallès",
       "municipalityInscription": "Sant Cugat del Vallès",
       "isMunicipal": false,
-      "lastUpdate": "2026-02-03T00:00:00.000Z",
+      "lastUpdate": "2026-12-01T00:00:00.000Z",
       "socials": [
         {
           "type": "instagram",
@@ -3098,7 +3129,7 @@
       "municipality": "Barcelona",
       "municipalityInscription": "Barcelona",
       "isMunicipal": false,
-      "lastUpdate": "2026-02-03T00:00:00.000Z",
+      "lastUpdate": "2026-12-01T00:00:00.000Z",
       "socials": [
         {
           "type": "instagram",
@@ -3127,7 +3158,7 @@
       "municipality": "Sant Sadurní d'Anoia",
       "municipalityInscription": "Sant Sadurní d'Anoia",
       "isMunicipal": false,
-      "lastUpdate": "2026-02-03T00:00:00.000Z",
+      "lastUpdate": "2026-12-01T00:00:00.000Z",
       "socials": [
         {
           "type": "instagram",
@@ -3149,7 +3180,7 @@
       "region": "maresme",
       "province": "barcelona",
       "description": "La Societat Protectora d'Animals de Mataró (SPAM) és una entitat dedicada a l'acollida, protecció i promoció de l'adopció d'animals abandonats des de 1971. Gestiona refugis on els animals reben atenció veterinària i emocional mentre esperen ser adoptats. A més, duen a terme campanyes de conscienciació sobre la tinença responsable d'animals i l'abandonament, així com programes educatius per fomentar el respecte cap als animals. També participen en la gestió de colònies de gats de carrer, promovent la seva esterilització i retorn al medi.",
-      "adoptAnimalsURL": "https://protectoramataro.org/buscador/",
+      "adoptAnimalsURL": "https://protectoramataro.org/adopta-un-animal/",
       "animalFocus": "cats&dogs",
       "shelter": [
         {
@@ -3176,7 +3207,7 @@
       "municipality": "Mataró",
       "municipalityInscription": "Mataró",
       "isMunicipal": false,
-      "lastUpdate": "2026-02-03T00:00:00.000Z",
+      "lastUpdate": "2026-12-01T00:00:00.000Z",
       "socials": [
         {
           "type": "instagram",
@@ -3189,37 +3220,11 @@
       ]
     },
     {
-      "id": "c8f203db",
-      "slug": "abam-apropat",
-      "name": "ABAM i APROPA'T",
-      "shortName": "ABAM i APROPA'T",
-      "contactEmail": "abamiapropat@gmail.com",
-      "contactPhone": "670651545",
-      "region": "maresme",
-      "province": "barcelona",
-      "description": "ABAM i APROPA'T són dues associacions amb refugis sense ànim de lucre constituïdes l’any 2002 i 2003 respectivament. Ambdues treballen per a l’assistència, recuperació i sociabilització d'animals abandonats i/o maltractats de les zones de Montgat i Tiana, i en promouen la seva adopció o acollida. Per motius de seguretat, les associacions ABAM i Apropa't no fan pública la ubicació dels seus refugis. Si desitges conèixer la seva localització o visitar-los, et recomanem posar-te en contacte directament amb ells.",
-      "adoptAnimalsURL": "https://www.facebook.com/abamiapropat",
-      "animalFocus": "cats&dogs",
-      "associativeInscriptionNumber": "26481",
-      "dateOfInscription": "2002-09-19T00:00:00.000Z",
-      "municipality": "Montgat",
-      "municipalityInscription": "Montgat",
-      "isMunicipal": false,
-      "lastUpdate": "2026-02-03T00:00:00.000Z",
-      "socials": [
-        {
-          "type": "facebook",
-          "url": "https://www.facebook.com/abamiapropat"
-        }
-      ]
-    },
-    {
       "id": "a2044591",
       "slug": "sos-bigotis",
       "name": "Associació SOS Bigotis",
       "shortName": "SOS Bigotis",
       "contactEmail": "sosbigotisbalaguer@gmail.com",
-      "whatsAppPhone": "611262013",
       "region": "noguera",
       "province": "lleida",
       "description": "Som un grup de voluntaris que ens hem unit per a vetllar pel benestar dels gats de carrer del nostre municipi. Ens hem constituït com associació sense ànim de lucre per a la realització del mètode C.E.R. (Captura, Esterilització i Retorn) i per a garantir la gestió ètica de les colònies felines. No disposem de refugi. Els diners recaptats es destinen a alimentació i despeses veterinàries.",
@@ -3230,7 +3235,7 @@
       "municipality": "Balaguer",
       "municipalityInscription": "Balaguer",
       "isMunicipal": false,
-      "lastUpdate": "2025-09-06T00:00:00.000Z",
+      "lastUpdate": "2026-12-01T00:00:00.000Z",
       "socials": [
         {
           "type": "instagram",
@@ -3262,7 +3267,7 @@
       "municipality": "Tarragona",
       "municipalityInscription": "Tarragona",
       "isMunicipal": false,
-      "lastUpdate": "2026-02-03T00:00:00.000Z",
+      "lastUpdate": "2026-12-01T00:00:00.000Z",
       "socials": [
         {
           "type": "instagram",
@@ -3280,8 +3285,7 @@
       "name": "Associació Gatets dels Hostalets",
       "shortName": "Gatets dels Hostalets",
       "whatsAppPhone": "660984612",
-      "contactPhone": "689383007",
-      "contactPhone2": "671701204",
+      "contactPhone": "671701204",
       "region": "anoia",
       "province": "barcelona",
       "description": "Gatets del Hostalets és un projecte de gestió i control de colònies de gats del carrer. Creiem que els gatets del carrer han de tenir una vida digna, per aixó vam decidir aportar el nostre petit granet de sorra pel seu benestar. Perquè les accions locals impacten al món, i a la vida. Ens ajudes? Amb un euro mensual, ens ajudaràs amb el menjar, les despeses veterinàries, gateres per les colònies.",
@@ -3292,7 +3296,7 @@
       "municipality": "els Hostalets de Pierola",
       "municipalityInscription": "els Hostalets de Pierola",
       "isMunicipal": false,
-      "lastUpdate": "2026-02-03T00:00:00.000Z",
+      "lastUpdate": "2026-12-01T00:00:00.000Z",
       "socials": [
         {
           "type": "instagram",
@@ -3313,18 +3317,18 @@
       "region": "alt-emporda",
       "province": "girona",
       "description": "L'Associació Jonquerenca Protectora de Gats (AJPG) és una entitat sense ànim de lucre. El que volem aconseguir és parar la població de gats als carrers de la jonquera i donar-los en adopció a famílies de confiança que el facin portar la seva vida el millor possible.",
-      "adoptAnimalsURL": "https://www.instagram.com/tramungats/",
+      "adoptAnimalsURL": "https://www.instagram.com/asogatslajonquera/",
       "animalFocus": "cats",
       "associativeInscriptionNumber": "57502",
       "dateOfInscription": "2015-12-03T00:00:00.000Z",
       "municipality": "la Jonquera",
       "municipalityInscription": "la Jonquera",
       "isMunicipal": false,
-      "lastUpdate": "2026-02-03T00:00:00.000Z",
+      "lastUpdate": "2026-12-01T00:00:00.000Z",
       "socials": [
         {
           "type": "instagram",
-          "url": "https://www.instagram.com/tramungats/"
+          "url": "https://www.instagram.com/asogatslajonquera/"
         },
         {
           "type": "facebook",
@@ -3357,7 +3361,7 @@
       "municipality": "Barcelona",
       "municipalityInscription": "Barcelona",
       "isMunicipal": false,
-      "lastUpdate": "2026-02-03T00:00:00.000Z",
+      "lastUpdate": "2026-12-01T00:00:00.000Z",
       "socials": [
         {
           "type": "instagram",
@@ -3384,7 +3388,7 @@
       "municipality": "Llagostera",
       "municipalityInscription": "Llagostera",
       "isMunicipal": false,
-      "lastUpdate": "2026-05-13T00:00:00.000Z",
+      "lastUpdate": "2026-12-01T00:00:00.000Z",
       "socials": [
         {
           "type": "instagram",
@@ -3418,7 +3422,7 @@
       "municipality": "Llagostera",
       "municipalityInscription": "Llagostera",
       "isMunicipal": false,
-      "lastUpdate": "2026-02-03T00:00:00.000Z",
+      "lastUpdate": "2026-12-01T00:00:00.000Z",
       "socials": [
         {
           "type": "instagram",
@@ -3455,7 +3459,7 @@
       "municipality": "Tossa de Mar",
       "municipalityInscription": "Tossa de Mar",
       "isMunicipal": false,
-      "lastUpdate": "2026-02-03T00:00:00.000Z",
+      "lastUpdate": "2026-12-01T00:00:00.000Z",
       "socials": [
         {
           "type": "instagram",
@@ -3483,7 +3487,7 @@
       "municipality": "Campdevànol",
       "municipalityInscription": "Campdevànol",
       "isMunicipal": false,
-      "lastUpdate": "2026-02-03T00:00:00.000Z",
+      "lastUpdate": "2026-12-01T00:00:00.000Z",
       "socials": [
         {
           "type": "instagram",
@@ -3509,7 +3513,7 @@
       "municipality": "Barcelona",
       "municipalityInscription": "Barcelona",
       "isMunicipal": false,
-      "lastUpdate": "2026-02-13T00:00:00.000Z",
+      "lastUpdate": "2026-12-01T00:00:00.000Z",
       "socials": [
         {
           "type": "instagram",
@@ -3523,7 +3527,6 @@
       "name": "Asociación Plataforma Animalista de Sant Cugat del Vallès",
       "shortName": "PAS",
       "contactEmail": "pas@pascugat.org",
-      "contactPhone": "685843357",
       "website": "https://www.pascugat.org/ca",
       "region": "valles-occidental",
       "province": "barcelona",
@@ -3535,7 +3538,7 @@
       "municipality": "Sant Cugat del Vallès",
       "municipalityInscription": "Sant Cugat del Vallès",
       "isMunicipal": false,
-      "lastUpdate": "2026-02-03T00:00:00.000Z",
+      "lastUpdate": "2026-12-01T00:00:00.000Z",
       "socials": [
         {
           "type": "instagram",
@@ -3562,7 +3565,7 @@
       "municipality": "Badalona",
       "municipalityInscription": "Badalona",
       "isMunicipal": false,
-      "lastUpdate": "2026-09-09T00:00:00.000Z",
+      "lastUpdate": "2026-12-01T00:00:00.000Z",
       "socials": [
         {
           "type": "instagram",
@@ -3600,7 +3603,7 @@
       "municipality": "Caldes de Montbui",
       "municipalityInscription": "Caldes de Montbui",
       "isMunicipal": false,
-      "lastUpdate": "2026-02-03T00:00:00.000Z",
+      "lastUpdate": "2026-12-01T00:00:00.000Z",
       "socials": [
         {
           "type": "instagram",
@@ -3614,6 +3617,7 @@
       "name": "Alberg d'Animals de les Terres de l'Ebre",
       "shortName": "Alberg Terres de l'Ebre",
       "contactEmail": "albergdanimas@gmail.com",
+      "whatsAppPhone": "657181437",
       "contactPhone": "657181437",
       "website": "https://albergdanimals.com",
       "region": "baix-ebre",
@@ -3633,7 +3637,7 @@
       "municipality": "Camarles",
       "municipalityInscription": "Camarles",
       "isMunicipal": false,
-      "lastUpdate": "2025-09-09T00:00:00.000Z",
+      "lastUpdate": "2026-12-01T00:00:00.000Z",
       "socials": [
         {
           "type": "instagram",
@@ -3661,7 +3665,7 @@
       "municipality": "el Vendrell",
       "municipalityInscription": "el Vendrell",
       "isMunicipal": false,
-      "lastUpdate": "2026-02-03T00:00:00.000Z",
+      "lastUpdate": "2026-12-01T00:00:00.000Z",
       "socials": [
         {
           "type": "facebook",
@@ -3696,7 +3700,7 @@
       "municipality": "Dosrius",
       "municipalityInscription": "Dosrius",
       "isMunicipal": false,
-      "lastUpdate": "2026-02-03T00:00:00.000Z",
+      "lastUpdate": "2026-12-01T00:00:00.000Z",
       "socials": [
         {
           "type": "instagram",
@@ -3725,7 +3729,7 @@
       "municipality": "Santa Coloma de Gramenet",
       "municipalityInscription": "Santa Coloma de Gramenet",
       "isMunicipal": false,
-      "lastUpdate": "2026-02-03T00:00:00.000Z",
+      "lastUpdate": "2026-12-01T00:00:00.000Z",
       "socials": [
         {
           "type": "instagram",
@@ -3759,7 +3763,7 @@
       "municipality": "Esplugues de Llobregat",
       "municipalityInscription": "Esplugues de Llobregat",
       "isMunicipal": false,
-      "lastUpdate": "2026-02-03T00:00:00.000Z",
+      "lastUpdate": "2026-12-01T00:00:00.000Z",
       "socials": [
         {
           "type": "instagram",
@@ -3790,7 +3794,7 @@
       "municipality": "Sant Celoni",
       "municipalityInscription": "Sant Celoni",
       "isMunicipal": false,
-      "lastUpdate": "2026-02-03T00:00:00.000Z",
+      "lastUpdate": "2026-12-01T00:00:00.000Z",
       "socials": [
         {
           "type": "instagram",
@@ -3799,30 +3803,6 @@
         {
           "type": "facebook",
           "url": "https://www.facebook.com/GalgosCatalunya/"
-        }
-      ]
-    },
-    {
-      "id": "53c96b76",
-      "slug": "arbra",
-      "name": "Adopcions Responsables i Benestar Animal",
-      "shortName": "ARBRA",
-      "contactEmail": "adopcionsresponsables@gmail.com",
-      "region": "valles-oriental",
-      "province": "barcelona",
-      "description": "L'associació ARBRA va néixer al març del 2011 a Sta. Eulàlia de Ronçana, amb l'objectiu de donar una llar als animals que han estat abandonats, principalment al nostre municipi, així com d'altres llocs. També és important per a nosaltres la conscienciació ciutadana envers el respecte cap a tot tipus d'ésser viu. El nostre objectiu principal és trobar una família definitiva a tots aquests animals, i fins que arribi aquest moment, tenir cura d'ells. Ens ajudes a seguir salvant vides?",
-      "adoptAnimalsURL": "https://www.instagram.com/arbra_associacio/",
-      "animalFocus": "cats&dogs",
-      "associativeInscriptionNumber": "44897",
-      "dateOfInscription": "2011-04-29T00:00:00.000Z",
-      "municipality": "Santa Eulàlia de Ronçana",
-      "municipalityInscription": "Santa Eulàlia de Ronçana",
-      "isMunicipal": false,
-      "lastUpdate": "2026-02-03T00:00:00.000Z",
-      "socials": [
-        {
-          "type": "instagram",
-          "url": "https://www.instagram.com/arbra_associacio/"
         }
       ]
     },
@@ -3851,7 +3831,7 @@
       "municipality": "Vallirana",
       "municipalityInscription": "Vallirana",
       "isMunicipal": false,
-      "lastUpdate": "2026-02-03T00:00:00.000Z",
+      "lastUpdate": "2026-12-01T00:00:00.000Z",
       "socials": [
         {
           "type": "instagram",
@@ -3877,7 +3857,7 @@
       "municipality": "Reus",
       "municipalityInscription": "Reus",
       "isMunicipal": false,
-      "lastUpdate": "2026-02-03T00:00:00.000Z",
+      "lastUpdate": "2026-12-01T00:00:00.000Z",
       "socials": [
         {
           "type": "instagram",
@@ -3906,7 +3886,7 @@
       "municipality": "Tortosa",
       "municipalityInscription": "Tortosa",
       "isMunicipal": false,
-      "lastUpdate": "2025-09-09T00:00:00.000Z",
+      "lastUpdate": "2026-12-01T00:00:00.000Z",
       "socials": [
         {
           "type": "instagram",
@@ -3936,7 +3916,7 @@
       "municipality": "Barcelona",
       "municipalityInscription": "Barcelona",
       "isMunicipal": false,
-      "lastUpdate": "2026-02-03T00:00:00.000Z",
+      "lastUpdate": "2026-12-01T00:00:00.000Z",
       "socials": [
         {
           "type": "instagram",
@@ -3969,7 +3949,7 @@
       "municipality": "l'Ametlla del Vallès",
       "municipalityInscription": "l'Ametlla del Vallès",
       "isMunicipal": false,
-      "lastUpdate": "2025-09-06T00:00:00.000Z"
+      "lastUpdate": "2026-11-30T00:00:00.000Z"
     },
     {
       "id": "da612cad",
@@ -3987,7 +3967,7 @@
       "municipality": "Puigcerdà",
       "municipalityInscription": "Puigcerdà",
       "isMunicipal": false,
-      "lastUpdate": "2026-02-03T00:00:00.000Z",
+      "lastUpdate": "2026-12-01T00:00:00.000Z",
       "socials": [
         {
           "type": "instagram",
@@ -4005,17 +3985,18 @@
       "name": "Asociación Grupo de Ayuda al Perro Ratonero Bodeguero Andaluz",
       "shortName": "GAB",
       "contactEmail": "info@grupoayudabodegueros.org",
+      "website": "https://grupoayudabodegueros.org",
       "region": "valles-oriental",
       "province": "barcelona",
       "description": "Ens dediquem a rescatar gossos de carrer, abandonats, de gossera i ens assegurem que tindran una família per sempre. Lluitem contra el maltractament i l'abandó, especialment del Bodeguero Andaluz, una de les races espanyoles pitjor tractades al nostre país. Associació sense ànim de lucre.",
-      "adoptAnimalsURL": "https://petshelter.miwuki.com/p/q7GQvrbq",
+      "adoptAnimalsURL": "https://grupoayudabodegueros.org/en-adopcion/",
       "animalFocus": "dogs",
       "associativeInscriptionNumber": "58754",
       "dateOfInscription": "2016-05-24T00:00:00.000Z",
       "municipality": "la Roca del Vallès",
       "municipalityInscription": "la Roca del Vallès",
       "isMunicipal": false,
-      "lastUpdate": "2026-02-03T00:00:00.000Z",
+      "lastUpdate": "2026-12-01T00:00:00.000Z",
       "socials": [
         {
           "type": "instagram",
@@ -4050,7 +4031,7 @@
       "municipality": "Òdena",
       "municipalityInscription": "Òdena",
       "isMunicipal": false,
-      "lastUpdate": "2026-02-03T00:00:00.000Z",
+      "lastUpdate": "2026-12-01T00:00:00.000Z",
       "socials": [
         {
           "type": "instagram",
@@ -4079,7 +4060,7 @@
       "municipality": "Cervià de les Garrigues",
       "municipalityInscription": "Cervià de les Garrigues",
       "isMunicipal": false,
-      "lastUpdate": "2026-02-03T00:00:00.000Z",
+      "lastUpdate": "2026-12-01T00:00:00.000Z",
       "socials": [
         {
           "type": "instagram",
@@ -4106,7 +4087,7 @@
       "municipality": "Barcelona",
       "municipalityInscription": "Barcelona",
       "isMunicipal": false,
-      "lastUpdate": "2026-02-03T00:00:00.000Z",
+      "lastUpdate": "2026-12-01T00:00:00.000Z",
       "socials": [
         {
           "type": "instagram",
@@ -4130,7 +4111,7 @@
       "municipality": "Malgrat de Mar",
       "municipalityInscription": "Malgrat de Mar",
       "isMunicipal": false,
-      "lastUpdate": "2026-02-03T00:00:00.000Z",
+      "lastUpdate": "2026-12-01T00:00:00.000Z",
       "socials": [
         {
           "type": "instagram",
@@ -4155,7 +4136,7 @@
       "municipality": "Cunit",
       "municipalityInscription": "Cunit",
       "isMunicipal": false,
-      "lastUpdate": "2026-09-09T00:00:00.000Z",
+      "lastUpdate": "2026-12-01T00:00:00.000Z",
       "socials": [
         {
           "type": "instagram",
@@ -4183,7 +4164,7 @@
       "municipality": "Cunit",
       "municipalityInscription": "Cunit",
       "isMunicipal": false,
-      "lastUpdate": "2026-02-03T00:00:00.000Z",
+      "lastUpdate": "2026-12-01T00:00:00.000Z",
       "socials": [
         {
           "type": "facebook",
@@ -4207,7 +4188,7 @@
       "municipality": "Calafell",
       "municipalityInscription": "Calafell",
       "isMunicipal": false,
-      "lastUpdate": "2026-02-03T00:00:00.000Z",
+      "lastUpdate": "2026-12-01T00:00:00.000Z",
       "socials": [
         {
           "type": "facebook",
@@ -4238,7 +4219,7 @@
       "municipality": "Cabrera de Mar",
       "municipalityInscription": "Cabrera de Mar",
       "isMunicipal": false,
-      "lastUpdate": "2026-02-10T00:00:00.000Z",
+      "lastUpdate": "2026-12-01T00:00:00.000Z",
       "socials": [
         {
           "type": "facebook",
@@ -4262,7 +4243,7 @@
       "municipality": "Cornellà de Llobregat",
       "municipalityInscription": "Cornellà de Llobregat",
       "isMunicipal": false,
-      "lastUpdate": "2026-02-10T00:00:00.000Z",
+      "lastUpdate": "2026-12-01T00:00:00.000Z",
       "socials": [
         {
           "type": "facebook",
@@ -4292,7 +4273,7 @@
       "municipality": "Castelldefels",
       "municipalityInscription": "Castelldefels",
       "isMunicipal": false,
-      "lastUpdate": "2025-09-26T00:00:00.000Z",
+      "lastUpdate": "2026-12-01T00:00:00.000Z",
       "socials": [
         {
           "type": "facebook",
@@ -4323,8 +4304,12 @@
       "municipality": "Moià",
       "municipalityInscription": "Moià",
       "isMunicipal": false,
-      "lastUpdate": "2026-02-10T00:00:00.000Z",
+      "lastUpdate": "2026-12-01T00:00:00.000Z",
       "socials": [
+        {
+          "type": "instagram",
+          "url": "https://www.instagram.com/raammoianes"
+        },
         {
           "type": "facebook",
           "url": "https://www.facebook.com/profile.php?id=100070786266156"
@@ -4350,7 +4335,7 @@
       "municipality": "Bigues i Riells del Fai",
       "municipalityInscription": "Bigues i Riells del Fai",
       "isMunicipal": false,
-      "lastUpdate": "2026-02-10T00:00:00.000Z",
+      "lastUpdate": "2026-12-01T00:00:00.000Z",
       "socials": [
         {
           "type": "facebook",
@@ -4386,7 +4371,7 @@
       "municipality": "Vilassar de Mar",
       "municipalityInscription": "Vilassar de Mar",
       "isMunicipal": false,
-      "lastUpdate": "2026-02-10T00:00:00.000Z",
+      "lastUpdate": "2026-12-01T00:00:00.000Z",
       "socials": [
         {
           "type": "instagram",
@@ -4404,7 +4389,6 @@
       "name": "Associació Progat Cornella",
       "shortName": "Progat Cornella",
       "contactEmail": "progat.cornellamiau@gmail.com",
-      "website": "https://progatcornella.org",
       "region": "baix-llobregat",
       "province": "barcelona",
       "description": "El desembre del 2006, un grup de persones ens vam unir preocupades per la situació en què es trobaven els gats del carrer a Cornellà, ja que fins aquell moment l'única solució per controlar aquests animals era la recollida i el sacrifici. Els inicis van ser molt difícils i vam haver de superar moltes traves, però la nostra lluita finalment va donar els seus fruits i vam aconseguir que l'Ajuntament ens brindés la seva ajuda. Iniciem campanyes d'esterilitzacions i de control de diverses colònies. Tan bons van ser els resultats que l'Ajuntament de la nostra ciutat avui continua ajudant-nos quant a esterilitzacions. Però nosaltres volíem més per a ells, oferir-los ajuda quan estan malalts, alimentar-los i proporcionar-los una vida digna i tan satisfactòria com sigui possible. Per això, el desembre del 2006 va néixer PROGAT CORNELLÀ.",
@@ -4415,7 +4399,7 @@
       "municipality": "Cornellà de Llobregat",
       "municipalityInscription": "Cornellà de Llobregat",
       "isMunicipal": false,
-      "lastUpdate": "2026-02-10T00:00:00.000Z",
+      "lastUpdate": "2026-12-01T00:00:00.000Z",
       "socials": [
         {
           "type": "instagram",
@@ -4443,7 +4427,7 @@
       "municipality": "Arenys de Mar",
       "municipalityInscription": "Arenys de Mar",
       "isMunicipal": false,
-      "lastUpdate": "2026-02-10T00:00:00.000Z",
+      "lastUpdate": "2026-12-01T00:00:00.000Z",
       "socials": [
         {
           "type": "facebook",
@@ -4468,7 +4452,7 @@
       "municipality": "Pineda de Mar",
       "municipalityInscription": "Pineda de Mar",
       "isMunicipal": false,
-      "lastUpdate": "2026-02-10T00:00:00.000Z",
+      "lastUpdate": "2026-12-01T00:00:00.000Z",
       "socials": [
         {
           "type": "instagram",
@@ -4486,7 +4470,6 @@
       "name": "Progat Vila-seca",
       "shortName": "Progat Vila-seca",
       "contactEmail": "progatvilaseca@hotmail.es",
-      "contactPhone": "652059359",
       "website": "https://progatvilaseca.blogspot.com",
       "region": "tarragones",
       "province": "tarragona",
@@ -4498,7 +4481,7 @@
       "municipality": "Vila-seca",
       "municipalityInscription": "Vila-seca",
       "isMunicipal": false,
-      "lastUpdate": "2026-02-10T00:00:00.000Z",
+      "lastUpdate": "2026-12-01T00:00:00.000Z",
       "socials": [
         {
           "type": "instagram",
@@ -4527,7 +4510,7 @@
       "municipality": "Santa Eulàlia de Ronçana",
       "municipalityInscription": "Santa Eulàlia de Ronçana",
       "isMunicipal": false,
-      "lastUpdate": "2025-09-26T00:00:00.000Z",
+      "lastUpdate": "2026-12-01T00:00:00.000Z",
       "socials": [
         {
           "type": "instagram",
@@ -4554,7 +4537,7 @@
       "municipality": "Figueres",
       "municipalityInscription": "Figueres",
       "isMunicipal": false,
-      "lastUpdate": "2026-02-10T00:00:00.000Z",
+      "lastUpdate": "2026-12-01T00:00:00.000Z",
       "socials": [
         {
           "type": "instagram",
@@ -4573,6 +4556,7 @@
       "shortName": "SOS Maullidos",
       "contactEmail": "sos.maullidos@gmail.com",
       "whatsAppPhone": "644359605",
+      "contactPhone": "644359605",
       "website": "https://sosmaullidospalleja.wordpress.com",
       "region": "baix-llobregat",
       "province": "barcelona",
@@ -4584,7 +4568,7 @@
       "municipality": "Pallejà",
       "municipalityInscription": "Pallejà",
       "isMunicipal": false,
-      "lastUpdate": "2025-09-26T00:00:00.000Z",
+      "lastUpdate": "2026-12-01T00:00:00.000Z",
       "socials": [
         {
           "type": "instagram",
@@ -4612,7 +4596,7 @@
       "municipality": "Figueres",
       "municipalityInscription": "Figueres",
       "isMunicipal": false,
-      "lastUpdate": "2026-02-10T00:00:00.000Z",
+      "lastUpdate": "2026-12-01T00:00:00.000Z",
       "socials": [
         {
           "type": "instagram",
@@ -4621,31 +4605,6 @@
         {
           "type": "facebook",
           "url": "https://www.facebook.com/profile.php?id=100069100126434"
-        }
-      ]
-    },
-    {
-      "id": "615524c1",
-      "slug": "canae",
-      "name": "Associació S.O.S Border collie",
-      "shortName": "CANAE",
-      "whatsAppPhone": "654735377",
-      "contactPhone": "654735377",
-      "region": "alt-emporda",
-      "province": "girona",
-      "description": "Som una assosiació sense ànim de lucre situada a la ciutat de Figueres i al poble de Vilafant. Treballem amb l'ajuda de voluntaris en el rescat de principalment de gossos víctimes d'abandonament, però també tota mena d'animals que ho necessitin. Els recollim, donem atenció veterinària i busquem una nova llar per ells. Els nostres gossos estan en cases d'acollida i en el nostre recinte.",
-      "adoptAnimalsURL": "https://www.instagram.com/associacio.canae_oficial/",
-      "animalFocus": "cats&dogs",
-      "associativeInscriptionNumber": "42864",
-      "dateOfInscription": "2010-07-05T00:00:00.000Z",
-      "municipality": "Figueres",
-      "municipalityInscription": "Figueres",
-      "isMunicipal": false,
-      "lastUpdate": "2026-02-10T00:00:00.000Z",
-      "socials": [
-        {
-          "type": "instagram",
-          "url": "https://www.instagram.com/associacio.canae_oficial/"
         }
       ]
     },
@@ -4667,7 +4626,7 @@
       "municipality": "Cunit",
       "municipalityInscription": "Cunit",
       "isMunicipal": false,
-      "lastUpdate": "2025-09-26T00:00:00.000Z",
+      "lastUpdate": "2026-12-01T00:00:00.000Z",
       "socials": [
         {
           "type": "instagram",
@@ -4696,7 +4655,7 @@
       "municipality": "Olesa de Montserrat",
       "municipalityInscription": "Olesa de Montserrat",
       "isMunicipal": false,
-      "lastUpdate": "2025-09-26T00:00:00.000Z",
+      "lastUpdate": "2026-12-01T00:00:00.000Z",
       "socials": [
         {
           "type": "instagram",
@@ -4720,7 +4679,7 @@
       "municipality": "Castellar del Vallès",
       "municipalityInscription": "Castellar del Vallès",
       "isMunicipal": false,
-      "lastUpdate": "2026-02-10T00:00:00.000Z",
+      "lastUpdate": "2026-12-01T00:00:00.000Z",
       "socials": [
         {
           "type": "instagram",
@@ -4749,7 +4708,7 @@
       "municipality": "Calafell",
       "municipalityInscription": "Calafell",
       "isMunicipal": false,
-      "lastUpdate": "2026-02-10T00:00:00.000Z",
+      "lastUpdate": "2026-12-01T00:00:00.000Z",
       "socials": [
         {
           "type": "instagram",
@@ -4778,7 +4737,7 @@
       "municipality": "Mollet del Vallès",
       "municipalityInscription": "Mollet del Vallès",
       "isMunicipal": false,
-      "lastUpdate": "2026-02-10T00:00:00.000Z",
+      "lastUpdate": "2026-12-01T00:00:00.000Z",
       "socials": [
         {
           "type": "instagram",
@@ -4796,7 +4755,6 @@
       "name": "Associació Adoptagat",
       "shortName": "Adoptagat",
       "contactEmail": "adoptagat@hotmail.com",
-      "whatsAppPhone": "673038177",
       "region": "anoia",
       "province": "barcelona",
       "description": "El nostre objectiu és millorar la qualitat de vida dels gats abandonats al carrer: Alimentar-los, donar-los assistència veterinària, esterilitzar-los, vacunar-los... cercar adoptants o cases d'acollida per a ells La nostra tasca requereix voluntaris però també recursos econòmics per pagar pinso i veterinari. Qualsevol ajuda ens pot servir per SALVARLOS Tots els voluntaris treballem de forma altruista. Associació registrada al Departament d'Entitats Jurídiques (Generalitat).",
@@ -4807,7 +4765,7 @@
       "municipality": "Igualada",
       "municipalityInscription": "Igualada",
       "isMunicipal": false,
-      "lastUpdate": "2026-02-10T00:00:00.000Z",
+      "lastUpdate": "2026-12-01T00:00:00.000Z",
       "socials": [
         {
           "type": "instagram",
@@ -4824,19 +4782,19 @@
       "slug": "degats",
       "name": "Associació Defensa dels Gats",
       "shortName": "DEGATS",
-      "contactEmail": "adopciones@degats.org",
+      "contactEmail": "degatsbcn@gmail.com",
       "website": "https://www.degats.org",
       "region": "barcelones",
       "province": "barcelona",
       "description": "Som una associació formada per voluntaris que volen aquests petits éssers que un dia es van colar a les nostres vides. Ajudem a alimentar i controlar colònies de gats a Barcelona, rescatant i donant en adopció cadells i gats adults abandonats. Volem conscienciar sobre el respecte i la tinença responsable com a únic camí per solucionar la dramàtica situació dels gats sense llar. Tu pots formar-ne part, anima't.",
-      "adoptAnimalsURL": "https://www.instagram.com/degats/",
+      "adoptAnimalsURL": "https://www.degats.org/adopta/",
       "animalFocus": "cats",
       "associativeInscriptionNumber": "44576",
       "dateOfInscription": "2011-03-16T00:00:00.000Z",
       "municipality": "Barcelona",
       "municipalityInscription": "Barcelona",
       "isMunicipal": false,
-      "lastUpdate": "2026-02-10T00:00:00.000Z",
+      "lastUpdate": "2026-12-01T00:00:00.000Z",
       "socials": [
         {
           "type": "instagram",
@@ -4866,7 +4824,7 @@
       "municipality": "Cadaqués",
       "municipalityInscription": "Cadaqués",
       "isMunicipal": false,
-      "lastUpdate": "2026-02-10T00:00:00.000Z",
+      "lastUpdate": "2026-12-01T00:00:00.000Z",
       "socials": [
         {
           "type": "instagram",
@@ -4875,32 +4833,6 @@
         {
           "type": "facebook",
           "url": "https://www.facebook.com/profile.php?id=61552284463447"
-        }
-      ]
-    },
-    {
-      "id": "5e270ca4",
-      "slug": "agab",
-      "name": "Associació Amics dels Gats i Animals de Balenyà",
-      "shortName": "AGAB",
-      "contactEmail": "pitucuca@gmail.com",
-      "whatsAppPhone": "634480448",
-      "contactPhone": "634480448",
-      "region": "osona",
-      "province": "barcelona",
-      "description": "Som una associació sense ànim de lucre, sense refugi i amb pocs recursos que necessita la voluntat dels particulars per poder seguir endavant.",
-      "adoptAnimalsURL": "https://www.facebook.com/amicsanimalsbalenyaseva",
-      "animalFocus": "cats&dogs",
-      "associativeInscriptionNumber": "57309",
-      "dateOfInscription": "2015-10-30T00:00:00.000Z",
-      "municipality": "Balenyà",
-      "municipalityInscription": "Balenyà",
-      "isMunicipal": false,
-      "lastUpdate": "2026-02-10T00:00:00.000Z",
-      "socials": [
-        {
-          "type": "facebook",
-          "url": "https://www.facebook.com/amicsanimalsbalenyaseva"
         }
       ]
     },
@@ -4920,7 +4852,7 @@
       "municipality": "Olot",
       "municipalityInscription": "Olot",
       "isMunicipal": false,
-      "lastUpdate": "2026-02-10T00:00:00.000Z",
+      "lastUpdate": "2026-12-01T00:00:00.000Z",
       "socials": [
         {
           "type": "facebook",
@@ -4954,7 +4886,7 @@
       "municipality": "Olot",
       "municipalityInscription": "Olot",
       "isMunicipal": false,
-      "lastUpdate": "2026-02-10T00:00:00.000Z",
+      "lastUpdate": "2026-12-01T00:00:00.000Z",
       "socials": [
         {
           "type": "facebook",
@@ -4983,7 +4915,7 @@
       "municipality": "Vilanova i la Geltrú",
       "municipalityInscription": "Vilanova i la Geltrú",
       "isMunicipal": false,
-      "lastUpdate": "2026-02-10T00:00:00.000Z",
+      "lastUpdate": "2026-12-01T00:00:00.000Z",
       "socials": [
         {
           "type": "facebook",
@@ -5015,7 +4947,7 @@
       "municipality": "Salt",
       "municipalityInscription": "Salt",
       "isMunicipal": false,
-      "lastUpdate": "2026-02-10T00:00:00.000Z",
+      "lastUpdate": "2026-12-01T00:00:00.000Z",
       "socials": [
         {
           "type": "facebook",
@@ -5045,7 +4977,7 @@
       "municipality": "Cornellà de Llobregat",
       "municipalityInscription": "Cornellà de Llobregat",
       "isMunicipal": false,
-      "lastUpdate": "2026-04-03T00:00:00.000Z",
+      "lastUpdate": "2026-12-01T00:00:00.000Z",
       "socials": [
         {
           "type": "facebook",
@@ -5074,7 +5006,7 @@
       "municipality": "Olot",
       "municipalityInscription": "Olot",
       "isMunicipal": false,
-      "lastUpdate": "2026-04-03T00:00:00.000Z",
+      "lastUpdate": "2026-12-01T00:00:00.000Z",
       "socials": [
         {
           "type": "facebook",
@@ -5098,7 +5030,7 @@
       "municipality": "Lleida",
       "municipalityInscription": "Lleida",
       "isMunicipal": false,
-      "lastUpdate": "2026-04-03T00:00:00.000Z",
+      "lastUpdate": "2026-12-01T00:00:00.000Z",
       "socials": [
         {
           "type": "facebook",
@@ -5112,7 +5044,6 @@
       "name": "Associació Animalista Rescat",
       "shortName": "Rescat",
       "contactEmail": "asociacion.animalista.rescat@hotmail.com",
-      "whatsAppPhone": "699163793",
       "website": "https://asociacion-rescat.cat",
       "region": "barcelones",
       "province": "barcelona",
@@ -5132,7 +5063,7 @@
       "municipality": "Barcelona",
       "municipalityInscription": "Barcelona",
       "isMunicipal": false,
-      "lastUpdate": "2026-04-03T00:00:00.000Z",
+      "lastUpdate": "2026-12-01T00:00:00.000Z",
       "socials": [
         {
           "type": "facebook",
@@ -5165,7 +5096,7 @@
       "municipality": "Manlleu",
       "municipalityInscription": "Manlleu",
       "isMunicipal": false,
-      "lastUpdate": "2025-10-21T00:00:00.000Z",
+      "lastUpdate": "2026-12-01T00:00:00.000Z",
       "socials": [
         {
           "type": "facebook",
@@ -5195,7 +5126,7 @@
       "municipality": "Manresa",
       "municipalityInscription": "Manresa",
       "isMunicipal": false,
-      "lastUpdate": "2026-04-03T00:00:00.000Z",
+      "lastUpdate": "2026-12-01T00:00:00.000Z",
       "socials": [
         {
           "type": "facebook",
@@ -5224,7 +5155,7 @@
       "municipality": "Roda de Berà",
       "municipalityInscription": "Roda de Berà",
       "isMunicipal": false,
-      "lastUpdate": "2026-04-03T00:00:00.000Z",
+      "lastUpdate": "2026-12-01T00:00:00.000Z",
       "socials": [
         {
           "type": "facebook",
@@ -5247,15 +5178,19 @@
       "region": "barcelones",
       "province": "barcelona",
       "description": "Badagats és una associació sense ànim de lucre, amb més de 300 gats, l'objectiu dels quals és ajudar, acollir i millorar la qualitat de vida dels gats abandonats i del carrer. Volem donar a conèixer els nostres gats i aconseguir adopcions responsables. A més de seguir amb la nostra tasca de rescatar, cuidar i esterilitzar.",
-      "adoptAnimalsURL": "https://badagats.org/listado",
+      "adoptAnimalsURL": "https://www.instagram.com/badagats",
       "animalFocus": "cats",
       "associativeInscriptionNumber": "30006",
       "dateOfInscription": "2005-01-25T00:00:00.000Z",
       "municipality": "Badalona",
       "municipalityInscription": "Badalona",
       "isMunicipal": false,
-      "lastUpdate": "2026-04-03T00:00:00.000Z",
+      "lastUpdate": "2026-12-01T00:00:00.000Z",
       "socials": [
+        {
+          "type": "instagram",
+          "url": "https://www.instagram.com/badagats"
+        },
         {
           "type": "facebook",
           "url": "https://www.facebook.com/Badagats"
@@ -5280,7 +5215,7 @@
       "municipality": "Sant Feliu de Codines",
       "municipalityInscription": "Sant Feliu de Codines",
       "isMunicipal": false,
-      "lastUpdate": "2026-04-03T00:00:00.000Z",
+      "lastUpdate": "2026-12-01T00:00:00.000Z",
       "socials": [
         {
           "type": "instagram",
@@ -5313,7 +5248,7 @@
       "municipality": "Creixell",
       "municipalityInscription": "Creixell",
       "isMunicipal": false,
-      "lastUpdate": "2026-04-03T00:00:00.000Z",
+      "lastUpdate": "2026-12-01T00:00:00.000Z",
       "socials": [
         {
           "type": "instagram",
@@ -5341,7 +5276,7 @@
       "municipality": "Cornellà de Llobregat",
       "municipalityInscription": "Cornellà de Llobregat",
       "isMunicipal": false,
-      "lastUpdate": "2026-04-03T00:00:00.000Z",
+      "lastUpdate": "2026-12-01T00:00:00.000Z",
       "socials": [
         {
           "type": "facebook",
@@ -5367,7 +5302,7 @@
       "municipality": "Barcelona",
       "municipalityInscription": "Barcelona",
       "isMunicipal": false,
-      "lastUpdate": "2026-04-03T00:00:00.000Z",
+      "lastUpdate": "2026-12-01T00:00:00.000Z",
       "socials": [
         {
           "type": "instagram",
@@ -5401,7 +5336,7 @@
       "municipality": "Barcelona",
       "municipalityInscription": "Barcelona",
       "isMunicipal": false,
-      "lastUpdate": "2026-04-03T00:00:00.000Z",
+      "lastUpdate": "2026-12-01T00:00:00.000Z",
       "socials": [
         {
           "type": "instagram",
@@ -5419,13 +5354,11 @@
       "name": "Associació Gats del Carrer del Baix Llobregat",
       "shortName": "Gats del Carrer",
       "contactEmail": "gatsdelcarrer@yahoo.es",
-      "whatsAppPhone": "651626346",
-      "contactPhone": "651626346",
       "website": "https://gatsdelcarrer.org",
       "region": "baix-llobregat",
       "province": "barcelona",
       "description": "L'Associació Gats del Carrer som un grup de persones compromeses amb els animals que, en col·laboració amb diferents veterinaris, treballem per aconseguir una millor qualitat de vida dels animals que viuen al carrer.",
-      "adoptAnimalsURL": "https://www.instagram.com/gatsdelcarrer/",
+      "adoptAnimalsURL": "https://www.instagram.com/gatsdelcarrerdelbaixllobregat",
       "animalFocus": "cats&dogs",
       "associativeInscriptionNumber": "49119",
       "dateOfInscription": "2012-11-19T00:00:00.000Z",
@@ -5436,7 +5369,7 @@
       "socials": [
         {
           "type": "instagram",
-          "url": "https://www.instagram.com/gatsdelcarrer/"
+          "url": "https://www.instagram.com/gatsdelcarrerdelbaixllobregat"
         },
         {
           "type": "facebook",
@@ -5460,7 +5393,7 @@
       "municipality": "Sant Vicenç de Castellet",
       "municipalityInscription": "Sant Vicenç de Castellet",
       "isMunicipal": false,
-      "lastUpdate": "2026-04-03T00:00:00.000Z",
+      "lastUpdate": "2026-12-01T00:00:00.000Z",
       "socials": [
         {
           "type": "instagram",
@@ -5488,7 +5421,7 @@
       "municipality": "Sant Vicenç de Montalt",
       "municipalityInscription": "Sant Vicenç de Montalt",
       "isMunicipal": false,
-      "lastUpdate": "2026-04-03T00:00:00.000Z",
+      "lastUpdate": "2026-12-01T00:00:00.000Z",
       "socials": [
         {
           "type": "instagram",
@@ -5521,7 +5454,7 @@
       "municipality": "Sant Feliu de Llobregat",
       "municipalityInscription": "Sant Feliu de Llobregat",
       "isMunicipal": false,
-      "lastUpdate": "2026-09-09T00:00:00.000Z",
+      "lastUpdate": "2026-12-01T00:00:00.000Z",
       "socials": [
         {
           "type": "instagram",
@@ -5550,7 +5483,7 @@
       "municipality": "Igualada",
       "municipalityInscription": "Igualada",
       "isMunicipal": false,
-      "lastUpdate": "2025-10-11T00:00:00.000Z",
+      "lastUpdate": "2026-11-30T00:00:00.000Z",
       "socials": [
         {
           "type": "instagram",
@@ -5578,7 +5511,7 @@
       "municipality": "la Roca del Vallès",
       "municipalityInscription": "la Roca del Vallès",
       "isMunicipal": false,
-      "lastUpdate": "2025-09-30T00:00:00.000Z",
+      "lastUpdate": "2026-12-01T00:00:00.000Z",
       "socials": [
         {
           "type": "instagram",
@@ -5595,20 +5528,19 @@
       "slug": "geligats",
       "name": "Associació d'Amics dels Gats sense Sostre de Gelida",
       "shortName": "Geligats",
-      "contactEmail": "adopta@geligats.com",
-      "whatsAppPhone": "681194625",
+      "contactEmail": "info.geligats@gmail.com",
       "website": "https://www.geligats.com",
       "region": "alt-penedes",
       "province": "barcelona",
       "description": "Som una associació de protecció d’animals sense ànim de lucre, registrada en el registre d’associacions de la Generalitat de Catalunya, també en el d’entitats de l’Ajuntament de Gelida i en l’Associació Comissió Interlocutora de protectores d’animals de Catalunya (CIPAC).",
-      "adoptAnimalsURL": "https://www.geligats.com/adopcions/",
+      "adoptAnimalsURL": "https://www.geligats.com/adopcions",
       "animalFocus": "cats",
       "associativeInscriptionNumber": "52902",
       "dateOfInscription": "2014-04-24T00:00:00.000Z",
       "municipality": "Gelida",
       "municipalityInscription": "Gelida",
       "isMunicipal": false,
-      "lastUpdate": "2026-04-03T00:00:00.000Z",
+      "lastUpdate": "2026-12-01T00:00:00.000Z",
       "socials": [
         {
           "type": "instagram",
@@ -5626,7 +5558,7 @@
       "name": "Help Guau",
       "shortName": "Help Guau",
       "contactEmail": "adopciones@helpguau.com",
-      "whatsAppPhone": "937561114",
+      "contactPhone": "937561114",
       "website": "https://www.helpguau.com",
       "region": "maresme",
       "province": "barcelona",
@@ -5644,7 +5576,7 @@
       "municipality": "Argentona",
       "municipalityInscription": "Argentona",
       "isMunicipal": false,
-      "lastUpdate": "2025-10-02T00:00:00.000Z",
+      "lastUpdate": "2026-12-01T00:00:00.000Z",
       "socials": [
         {
           "type": "instagram",
@@ -5675,7 +5607,7 @@
       "municipality": "Castelldefels",
       "municipalityInscription": "Castelldefels",
       "isMunicipal": false,
-      "lastUpdate": "2026-04-03T00:00:00.000Z",
+      "lastUpdate": "2026-12-01T00:00:00.000Z",
       "socials": [
         {
           "type": "instagram",
@@ -5703,7 +5635,7 @@
       "municipality": "Bonastre",
       "municipalityInscription": "Bonastre",
       "isMunicipal": false,
-      "lastUpdate": "2026-04-03T00:00:00.000Z",
+      "lastUpdate": "2026-12-01T00:00:00.000Z",
       "socials": [
         {
           "type": "instagram",
@@ -5731,7 +5663,7 @@
       "municipality": "la Garriga",
       "municipalityInscription": "la Garriga",
       "isMunicipal": false,
-      "lastUpdate": "2026-04-03T00:00:00.000Z",
+      "lastUpdate": "2026-12-01T00:00:00.000Z",
       "socials": [
         {
           "type": "instagram",
@@ -5759,7 +5691,7 @@
       "municipality": "Sant Boi de Llobregat",
       "municipalityInscription": "Sant Boi de Llobregat",
       "isMunicipal": false,
-      "lastUpdate": "2026-04-03T00:00:00.000Z",
+      "lastUpdate": "2026-12-01T00:00:00.000Z",
       "socials": [
         {
           "type": "instagram",
@@ -5788,7 +5720,7 @@
       "municipality": "Terrassa",
       "municipalityInscription": "Terrassa",
       "isMunicipal": false,
-      "lastUpdate": "2026-04-03T00:00:00.000Z",
+      "lastUpdate": "2026-12-01T00:00:00.000Z",
       "socials": [
         {
           "type": "instagram",
@@ -5806,7 +5738,7 @@
       "name": "Associació Salvem Animals Recollits",
       "shortName": "SAR",
       "contactEmail": "protectora.sar.org@gmail.com",
-      "contactPhone": "666717950",
+      "whatsAppPhone": "610290890",
       "website": "https://protectorasar.org",
       "region": "valles-occidental",
       "province": "barcelona",
@@ -5818,7 +5750,7 @@
       "municipality": "Terrassa",
       "municipalityInscription": "Terrassa",
       "isMunicipal": false,
-      "lastUpdate": "2026-04-03T00:00:00.000Z",
+      "lastUpdate": "2026-12-01T00:00:00.000Z",
       "socials": [
         {
           "type": "facebook",
@@ -5831,6 +5763,7 @@
       "slug": "apao",
       "name": "Associació Protectora d'Animals de l'Ordal",
       "shortName": "APAO",
+      "website": "https://apaocat.com",
       "region": "baix-llobregat",
       "province": "barcelona",
       "description": "L'associació APAO es crea el 15 de gener del 2010 arran del rescat urgent de 100 gats i 3 gossos que havien de ser desnonats d'un refugi que no reunia permisos ni condicions. En 48 hores trobem una masia de lloguer, adeqüem diversos espais i els traslladem.El nostre principal objectiu és consolidar el refugi que hem creat que està dedicat especialment per a gats, però també al nostre projecte hi ha dedicada una part per a gossos que per la seva edat o minusvalidesa no poden viure en altres refugis on se'ls dóna una atenció especial.",
@@ -5841,7 +5774,7 @@
       "municipality": "Corbera de Llobregat",
       "municipalityInscription": "Corbera de Llobregat",
       "isMunicipal": false,
-      "lastUpdate": "2026-04-03T00:00:00.000Z",
+      "lastUpdate": "2026-12-01T00:00:00.000Z",
       "socials": [
         {
           "type": "facebook",
@@ -5850,34 +5783,6 @@
         {
           "type": "instagram",
           "url": "https://www.instagram.com/apaocatsanctuary/"
-        }
-      ]
-    },
-    {
-      "id": "9c23a87e",
-      "slug": "seproan",
-      "name": "Associació de Protecció d'Animals de Sallent",
-      "shortName": "Seproan",
-      "contactEmail": "seproan_sallent@hotmail.com",
-      "region": "bages",
-      "province": "barcelona",
-      "description": "Som una associació sense ànim de lucre, formada per voluntaris, per ajudar els animals (gossos i gats) perduts, abandonats i maltractats. Vetllem per la seva recuperació i posterior adopció amb families responsables. També tenim cura de les colònies de gats del carrer.",
-      "adoptAnimalsURL": "https://www.instagram.com/seproansallent/",
-      "animalFocus": "cats&dogs",
-      "associativeInscriptionNumber": "25767",
-      "dateOfInscription": "2002-02-08T00:00:00.000Z",
-      "municipality": "Sallent",
-      "municipalityInscription": "Sallent",
-      "isMunicipal": false,
-      "lastUpdate": "2026-04-03T00:00:00.000Z",
-      "socials": [
-        {
-          "type": "facebook",
-          "url": "https://www.facebook.com/seproan.sallent"
-        },
-        {
-          "type": "instagram",
-          "url": "https://www.instagram.com/seproansallent/"
         }
       ]
     },
@@ -5898,7 +5803,7 @@
       "municipality": "Badalona",
       "municipalityInscription": "Badalona",
       "isMunicipal": false,
-      "lastUpdate": "2026-04-03T00:00:00.000Z",
+      "lastUpdate": "2026-12-01T00:00:00.000Z",
       "socials": [
         {
           "type": "facebook",
@@ -5928,7 +5833,7 @@
       "municipality": "Palamós",
       "municipalityInscription": "Palamós",
       "isMunicipal": false,
-      "lastUpdate": "2026-04-03T00:00:00.000Z",
+      "lastUpdate": "2026-12-01T00:00:00.000Z",
       "socials": [
         {
           "type": "facebook",
@@ -5957,7 +5862,7 @@
       "municipality": "l'Ampolla",
       "municipalityInscription": "l'Ampolla",
       "isMunicipal": false,
-      "lastUpdate": "2026-04-03T00:00:00.000Z",
+      "lastUpdate": "2026-12-01T00:00:00.000Z",
       "socials": [
         {
           "type": "facebook",
@@ -5974,6 +5879,7 @@
       "slug": "sos-gat-salou",
       "name": "Associació SOS Gat Salou",
       "shortName": "SOS Gat Salou",
+      "contactEmail": "madox-lau@hotmail.com",
       "whatsAppPhone": "666228689",
       "contactPhone": "666228689",
       "region": "tarragones",
@@ -5986,7 +5892,7 @@
       "municipality": "Salou",
       "municipalityInscription": "Salou",
       "isMunicipal": false,
-      "lastUpdate": "2026-04-03T00:00:00.000Z",
+      "lastUpdate": "2026-12-01T00:00:00.000Z",
       "socials": [
         {
           "type": "facebook",
@@ -6015,7 +5921,7 @@
       "municipality": "Barcelona",
       "municipalityInscription": "Barcelona",
       "isMunicipal": false,
-      "lastUpdate": "2026-04-03T00:00:00.000Z",
+      "lastUpdate": "2026-12-01T00:00:00.000Z",
       "socials": [
         {
           "type": "facebook",
@@ -6045,7 +5951,7 @@
       "municipality": "Banyeres del Penedès",
       "municipalityInscription": "Banyeres del Penedès",
       "isMunicipal": false,
-      "lastUpdate": "2026-04-03T00:00:00.000Z",
+      "lastUpdate": "2026-12-01T00:00:00.000Z",
       "socials": [
         {
           "type": "facebook",
@@ -6076,7 +5982,7 @@
       "municipality": "Sant Quirze del Vallès",
       "municipalityInscription": "Sant Quirze del Vallès",
       "isMunicipal": false,
-      "lastUpdate": "2026-04-03T00:00:00.000Z",
+      "lastUpdate": "2026-12-01T00:00:00.000Z",
       "socials": [
         {
           "type": "facebook",
@@ -6105,7 +6011,7 @@
       "municipality": "Cerdanyola del Vallès",
       "municipalityInscription": "Cerdanyola del Vallès",
       "isMunicipal": false,
-      "lastUpdate": "2026-04-03T00:00:00.000Z",
+      "lastUpdate": "2026-12-01T00:00:00.000Z",
       "socials": [
         {
           "type": "facebook",
@@ -6137,7 +6043,7 @@
       "municipality": "Canyelles",
       "municipalityInscription": "Canyelles",
       "isMunicipal": false,
-      "lastUpdate": "2026-04-03T00:00:00.000Z",
+      "lastUpdate": "2026-12-01T00:00:00.000Z",
       "socials": [
         {
           "type": "facebook",
@@ -6155,7 +6061,6 @@
       "name": "Associació de la Vall d'Àger per a la defensa dels Animals i el Medi Ambient",
       "shortName": "DAIMA",
       "contactEmail": "associaciodaima@gmail.com",
-      "whatsAppPhone": "619752210",
       "region": "noguera",
       "province": "lleida",
       "description": "DAIMA és una associació de la Vall d'Àger dedicada a la defensa dels animals i el medi ambient. Els seus objectius principals són la protecció dels animals domèstics i salvatges, la conservació del patrimoni natural i la promoció de la justícia mediambiental. Per aconseguir-ho, l’associació acull i assisteix animals abandonats o maltractats, fomenta l’adopció, col·labora amb l’administració en la recollida d’animals, canalitza denúncies de maltractament, i promou la sensibilització ciutadana.",
@@ -6166,7 +6071,7 @@
       "municipality": "Àger",
       "municipalityInscription": "Àger",
       "isMunicipal": false,
-      "lastUpdate": "2025-11-15T00:00:00.000Z",
+      "lastUpdate": "2026-12-01T00:00:00.000Z",
       "socials": [
         {
           "type": "facebook",
@@ -6187,14 +6092,14 @@
       "region": "urgell",
       "province": "lleida",
       "description": "Associació sense ànim de lucre que té com a objectiu la gestió i control de gats ferals al poble de Verdú (Lleida) mitjançant el Mètode CER (captura-estirilització-retorn). Intentem millorar la qualitat de vida de les colònies urbanes i retirar-les a gats domèstics, malalts i cadells per buscar adopcions responsables. No disposem de cap mena de subvenció, les colònies són molt nombroses i els seus membres es troben en molt mal estat. Ens ajudes a ajudar-los?",
-      "adoptAnimalsURL": "https://www.facebook.com/AssociacioDAIMA",
+      "adoptAnimalsURL": "https://www.instagram.com/gatsdeverdu/",
       "animalFocus": "cats",
       "associativeInscriptionNumber": "72908",
       "dateOfInscription": "2023-04-18T00:00:00.000Z",
       "municipality": "Verdú",
       "municipalityInscription": "Verdú",
       "isMunicipal": false,
-      "lastUpdate": "2026-04-03T00:00:00.000Z",
+      "lastUpdate": "2026-12-01T00:00:00.000Z",
       "socials": [
         {
           "type": "instagram",
@@ -6218,7 +6123,7 @@
       "municipality": "Cervera",
       "municipalityInscription": "Cervera",
       "isMunicipal": false,
-      "lastUpdate": "2026-04-03T00:00:00.000Z",
+      "lastUpdate": "2026-12-01T00:00:00.000Z",
       "socials": [
         {
           "type": "instagram",
@@ -6248,7 +6153,7 @@
       "municipality": "Bràfim",
       "municipalityInscription": "Bràfim",
       "isMunicipal": false,
-      "lastUpdate": "2026-04-03T00:00:00.000Z",
+      "lastUpdate": "2026-12-01T00:00:00.000Z",
       "socials": [
         {
           "type": "instagram",
@@ -6278,7 +6183,7 @@
       "municipality": "Puigpelat",
       "municipalityInscription": "Puigpelat",
       "isMunicipal": false,
-      "lastUpdate": "2025-10-08T00:00:00.000Z",
+      "lastUpdate": "2026-12-01T00:00:00.000Z",
       "socials": [
         {
           "type": "instagram",
@@ -6296,7 +6201,6 @@
       "name": "Associació Mas Animals",
       "shortName": "Mas Animals",
       "contactEmail": "masanimals@gmail.com",
-      "whatsAppPhone": "621001276",
       "region": "alt-camp",
       "province": "tarragona",
       "description": "Som una associació sense ànim de lucre formada per voluntaris, que intenta millorar la qualitat de vida dels animals, més específicament, dels felins. Gestionem colònies mitjançant el mètode C.E.R, cuidem del seu entorn així com de les cures veterinàries quan és necessari. També pretenem difondre informació sobre les necessitats i el caràcter real dels gats.",
@@ -6307,7 +6211,7 @@
       "municipality": "Cabra del Camp",
       "municipalityInscription": "Cabra del Camp",
       "isMunicipal": false,
-      "lastUpdate": "2026-04-03T00:00:00.000Z",
+      "lastUpdate": "2026-12-01T00:00:00.000Z",
       "socials": [
         {
           "type": "instagram",
@@ -6320,34 +6224,11 @@
       ]
     },
     {
-      "id": "27a0c069",
-      "slug": "gats-vilabella",
-      "name": "Associació Gats de Vilabella Boig per Tu",
-      "shortName": "Gats de Vilabella",
-      "region": "alt-camp",
-      "province": "tarragona",
-      "description": "Associació de gats de Vilabella sense ànim de lucre que ajuda a les colònies✨AJUDA'NS fent difusió, voluntariat, adoptant, acollint, alimentant",
-      "adoptAnimalsURL": "https://www.instagram.com/boigpertu_vilabella/",
-      "animalFocus": "cats",
-      "associativeInscriptionNumber": "66356",
-      "dateOfInscription": "2019-10-08T00:00:00.000Z",
-      "municipality": "Vilabella",
-      "municipalityInscription": "Vilabella",
-      "isMunicipal": false,
-      "lastUpdate": "2026-04-03T00:00:00.000Z",
-      "socials": [
-        {
-          "type": "instagram",
-          "url": "https://www.instagram.com/boigpertu_vilabella/"
-        }
-      ]
-    },
-    {
       "id": "d60a524b",
       "slug": "plagats",
       "name": "Associació PlaGats",
       "shortName": "PlaGats",
-      "contactEmail": "hola@plagatsadopta.org",
+      "contactEmail": "adopcioplagats@gmail.com",
       "contactPhone": "626658996",
       "website": "https://plagatsadopta.org",
       "region": "alt-camp",
@@ -6360,7 +6241,7 @@
       "municipality": "el Pla de Santa Maria",
       "municipalityInscription": "el Pla de Santa Maria",
       "isMunicipal": false,
-      "lastUpdate": "2025-09-30T00:00:00.000Z",
+      "lastUpdate": "2026-12-01T00:00:00.000Z",
       "socials": [
         {
           "type": "instagram",
@@ -6393,7 +6274,7 @@
       "municipality": "Linyola",
       "municipalityInscription": "Linyola",
       "isMunicipal": false,
-      "lastUpdate": "2026-04-03T00:00:00.000Z",
+      "lastUpdate": "2026-12-01T00:00:00.000Z",
       "socials": [
         {
           "type": "instagram",
@@ -6412,6 +6293,7 @@
       "shortName": "MOIEN",
       "contactEmail": "moienpobla@gmail.com",
       "whatsAppPhone": "644295961",
+      "website": "https://moien.lovable.app",
       "region": "pallars-jussa",
       "province": "lleida",
       "description": "Gats Moien és una associació sense ànim de lucre dedicada a la protecció i benestar dels gats de la Pobla de Segur. El nostre dia a dia se centra en alimentar i cuidar més de 300 gats de carrer repartits en 12 colònies controlades, recollir gats abandonats o en situació de risc per donar-los una segona oportunitat, fomentar l'adopció responsable, trobant famílies que els donin una llar definitiva. Tot això és possible gràcies a l'esforç dels voluntaris i al suport dels socis i col·laboradors. El nostre objectiu és clar: garantir una vida digna i segura a tots els gats que depenen de nosaltres.",
@@ -6422,7 +6304,7 @@
       "municipality": "la Pobla de Segur",
       "municipalityInscription": "la Pobla de Segur",
       "isMunicipal": false,
-      "lastUpdate": "2025-10-02T00:00:00.000Z",
+      "lastUpdate": "2026-12-01T00:00:00.000Z",
       "socials": [
         {
           "type": "instagram",
@@ -6447,7 +6329,7 @@
       "municipality": "Badalona",
       "municipalityInscription": "Badalona",
       "isMunicipal": false,
-      "lastUpdate": "2026-04-03T00:00:00.000Z",
+      "lastUpdate": "2026-12-01T00:00:00.000Z",
       "socials": [
         {
           "type": "instagram",
@@ -6473,15 +6355,11 @@
       "municipality": "Vacarisses",
       "municipalityInscription": "Vacarisses",
       "isMunicipal": false,
-      "lastUpdate": "2026-04-03T00:00:00.000Z",
+      "lastUpdate": "2026-12-01T00:00:00.000Z",
       "socials": [
         {
           "type": "instagram",
           "url": "https://www.instagram.com/d._a._v._a/"
-        },
-        {
-          "type": "facebook",
-          "url": "https://www.facebook.com/rescatanimal/"
         }
       ]
     },
@@ -6500,7 +6378,7 @@
       "municipality": "Vacarisses",
       "municipalityInscription": "Vacarisses",
       "isMunicipal": false,
-      "lastUpdate": "2026-04-03T00:00:00.000Z",
+      "lastUpdate": "2026-12-01T00:00:00.000Z",
       "socials": [
         {
           "type": "instagram",
@@ -6525,7 +6403,7 @@
       "municipality": "Vacarisses",
       "municipalityInscription": "Vacarisses",
       "isMunicipal": false,
-      "lastUpdate": "2026-04-03T00:00:00.000Z",
+      "lastUpdate": "2026-12-01T00:00:00.000Z",
       "socials": [
         {
           "type": "instagram",
@@ -6552,7 +6430,7 @@
       "municipality": "Vacarisses",
       "municipalityInscription": "Vacarisses",
       "isMunicipal": false,
-      "lastUpdate": "2026-04-03T00:00:00.000Z",
+      "lastUpdate": "2026-12-01T00:00:00.000Z",
       "socials": [
         {
           "type": "instagram",
@@ -6579,7 +6457,7 @@
       "municipality": "Torroella de Montgrí",
       "municipalityInscription": "Torroella de Montgrí",
       "isMunicipal": false,
-      "lastUpdate": "2026-04-03T00:00:00.000Z",
+      "lastUpdate": "2026-12-01T00:00:00.000Z",
       "socials": [
         {
           "type": "facebook",
@@ -6603,7 +6481,7 @@
       "municipality": "Reus",
       "municipalityInscription": "Reus",
       "isMunicipal": false,
-      "lastUpdate": "2025-10-06T00:00:00.000Z",
+      "lastUpdate": "2026-12-01T00:00:00.000Z",
       "socials": [
         {
           "type": "facebook",
@@ -6630,7 +6508,7 @@
       "municipality": "Sanaüja",
       "municipalityInscription": "Sanaüja",
       "isMunicipal": false,
-      "lastUpdate": "2026-04-03T00:00:00.000Z",
+      "lastUpdate": "2026-12-01T00:00:00.000Z",
       "socials": [
         {
           "type": "instagram",
@@ -6656,7 +6534,7 @@
       "municipality": "Ginestar",
       "municipalityInscription": "Ginestar",
       "isMunicipal": false,
-      "lastUpdate": "2026-04-03T00:00:00.000Z",
+      "lastUpdate": "2026-12-01T00:00:00.000Z",
       "socials": [
         {
           "type": "instagram",
@@ -6710,7 +6588,7 @@
       "municipality": "Benissanet",
       "municipalityInscription": "Benissanet",
       "isMunicipal": false,
-      "lastUpdate": "2026-04-03T00:00:00.000Z",
+      "lastUpdate": "2026-12-01T00:00:00.000Z",
       "socials": [
         {
           "type": "instagram",
@@ -6737,7 +6615,7 @@
       "municipality": "Vimbodí i Poblet",
       "municipalityInscription": "Vimbodí i Poblet",
       "isMunicipal": false,
-      "lastUpdate": "2026-04-03T00:00:00.000Z",
+      "lastUpdate": "2026-12-01T00:00:00.000Z",
       "socials": [
         {
           "type": "instagram",
@@ -6755,7 +6633,6 @@
       "name": "Associació Montblanc Gat i Gos",
       "shortName": "Montblanc GatGos",
       "contactEmail": "montblanc.gatigos@gmail.com",
-      "contactPhone": "628356097",
       "region": "conca-de-barbera",
       "province": "tarragona",
       "description": "Som una associació de Montblanc que tenim l'objectiu de millorar les condicions dels animals que viuen al carrer, els que són abandonats i els que estan perduts. Ens dediquem a alimentar, esterilitzar i vetllar pel benestar dels gats i gossos de la nostra vila. També ens encarreguem de buscar-los una llar, vetllant perquè sigui una adopció responsable i definitiva. La nostra tasca és possible gràcies a la col·laboració de voluntaris i a les aportacions econòmiques de la gent que ens ajuda a tirar endavant el projecte.",
@@ -6766,7 +6643,7 @@
       "municipality": "Montblanc",
       "municipalityInscription": "Montblanc",
       "isMunicipal": false,
-      "lastUpdate": "2026-09-09T00:00:00.000Z",
+      "lastUpdate": "2026-12-01T00:00:00.000Z",
       "socials": [
         {
           "type": "instagram",
@@ -6793,7 +6670,7 @@
       "municipality": "Vilaverd",
       "municipalityInscription": "Vilaverd",
       "isMunicipal": false,
-      "lastUpdate": "2026-04-03T00:00:00.000Z",
+      "lastUpdate": "2026-12-01T00:00:00.000Z",
       "socials": [
         {
           "type": "instagram",
@@ -6811,7 +6688,6 @@
       "name": "Associació Animalista Voluntarios Nómadas",
       "shortName": "Voluntarios Nómadas",
       "contactEmail": "info@voluntariosnomadas.com",
-      "whatsAppPhone": "747442547",
       "region": "barcelones",
       "province": "barcelona",
       "description": "Som un grup dedicat al rescat i recuperació de mascotes, principalment gossets. Som a Barcelona. Tenim totes les ganes i molta il·lusió, però no comptem amb cap mena de subvenció. Sortim endavant gràcies a les aportacions dels adoptants i als nostres treballs. Però no n'hi ha prou per poder seguir tirant endavant i donant una oportunitat a totes les bestioles que ens necessiten.",
@@ -6822,7 +6698,7 @@
       "municipality": "Barcelona",
       "municipalityInscription": "Barcelona",
       "isMunicipal": false,
-      "lastUpdate": "2026-04-03T00:00:00.000Z",
+      "lastUpdate": "2026-12-01T00:00:00.000Z",
       "socials": [
         {
           "type": "instagram",
@@ -6850,7 +6726,7 @@
       "municipality": "l'Hospitalet de Llobregat",
       "municipalityInscription": "l'Hospitalet de Llobregat",
       "isMunicipal": false,
-      "lastUpdate": "2026-04-03T00:00:00.000Z",
+      "lastUpdate": "2026-12-01T00:00:00.000Z",
       "socials": [
         {
           "type": "instagram",
@@ -6879,7 +6755,7 @@
       "municipality": "Vilafranca del Penedès",
       "municipalityInscription": "Vilafranca del Penedès",
       "isMunicipal": false,
-      "lastUpdate": "2025-10-19T00:00:00.000Z",
+      "lastUpdate": "2026-12-01T00:00:00.000Z",
       "socials": [
         {
           "type": "instagram",
@@ -6909,7 +6785,7 @@
       "municipality": "Olivella",
       "municipalityInscription": "Olivella",
       "isMunicipal": false,
-      "lastUpdate": "2025-09-30T00:00:00.000Z",
+      "lastUpdate": "2026-12-01T00:00:00.000Z",
       "socials": [
         {
           "type": "instagram",
@@ -6938,7 +6814,7 @@
       "municipality": "Olivella",
       "municipalityInscription": "Olivella",
       "isMunicipal": false,
-      "lastUpdate": "2025-10-03T00:00:00.000Z",
+      "lastUpdate": "2026-12-01T00:00:00.000Z",
       "socials": [
         {
           "type": "instagram",
@@ -6969,7 +6845,7 @@
       "municipality": "Canyelles",
       "municipalityInscription": "Canyelles",
       "isMunicipal": false,
-      "lastUpdate": "2026-04-03T00:00:00.000Z",
+      "lastUpdate": "2026-12-01T00:00:00.000Z",
       "socials": [
         {
           "type": "instagram",
@@ -7001,7 +6877,7 @@
       "municipality": "Canyelles",
       "municipalityInscription": "Canyelles",
       "isMunicipal": false,
-      "lastUpdate": "2026-04-03T00:00:00.000Z",
+      "lastUpdate": "2026-12-01T00:00:00.000Z",
       "socials": [
         {
           "type": "instagram",
@@ -7030,7 +6906,7 @@
       "municipality": "Sant Pere de Ribes",
       "municipalityInscription": "Sant Pere de Ribes",
       "isMunicipal": false,
-      "lastUpdate": "2026-04-03T00:00:00.000Z",
+      "lastUpdate": "2026-12-01T00:00:00.000Z",
       "socials": [
         {
           "type": "instagram",
@@ -7048,8 +6924,7 @@
       "name": "Associació Malugats",
       "shortName": "Malugats",
       "contactEmail": "colonia.malugats@gmail.com",
-      "whatsAppPhone": "641175396",
-      "contactPhone": "641175396",
+      "contactPhone": "641148268",
       "region": "garraf",
       "province": "barcelona",
       "description": "Malugats és una colònia de gatets que neix de la necessitat d'alimentar els nostres “veïns no humans” que viuen en situacions deplorables al carrer.",
@@ -7060,7 +6935,7 @@
       "municipality": "Vilanova i la Geltrú",
       "municipalityInscription": "Vilanova i la Geltrú",
       "isMunicipal": false,
-      "lastUpdate": "2026-04-03T00:00:00.000Z",
+      "lastUpdate": "2026-12-01T00:00:00.000Z",
       "socials": [
         {
           "type": "instagram",
@@ -7087,7 +6962,7 @@
       "municipality": "Tàrrega",
       "municipalityInscription": "Tàrrega",
       "isMunicipal": false,
-      "lastUpdate": "2025-10-03T00:00:00.000Z",
+      "lastUpdate": "2026-11-30T00:00:00.000Z",
       "socials": [
         {
           "type": "facebook",
@@ -7111,7 +6986,7 @@
       "municipality": "Guimerà",
       "municipalityInscription": "Guimerà",
       "isMunicipal": false,
-      "lastUpdate": "2025-09-29T00:00:00.000Z",
+      "lastUpdate": "2026-12-01T00:00:00.000Z",
       "socials": [
         {
           "type": "instagram",
@@ -7134,7 +7009,7 @@
       "municipality": "Oliana",
       "municipalityInscription": "Oliana",
       "isMunicipal": false,
-      "lastUpdate": "2026-04-03T00:00:00.000Z",
+      "lastUpdate": "2026-12-01T00:00:00.000Z",
       "socials": [
         {
           "type": "instagram",
@@ -7157,7 +7032,7 @@
       "municipality": "Tàrrega",
       "municipalityInscription": "Tàrrega",
       "isMunicipal": false,
-      "lastUpdate": "2026-04-03T00:00:00.000Z",
+      "lastUpdate": "2026-12-01T00:00:00.000Z",
       "socials": [
         {
           "type": "instagram",
@@ -7180,7 +7055,7 @@
       "municipality": "la Granadella",
       "municipalityInscription": "la Granadella",
       "isMunicipal": false,
-      "lastUpdate": "2026-04-03T00:00:00.000Z",
+      "lastUpdate": "2026-12-01T00:00:00.000Z",
       "socials": [
         {
           "type": "instagram",
@@ -7208,7 +7083,7 @@
       "municipality": "la Secuita",
       "municipalityInscription": "la Secuita",
       "isMunicipal": false,
-      "lastUpdate": "2026-04-03T00:00:00.000Z",
+      "lastUpdate": "2026-12-01T00:00:00.000Z",
       "socials": [
         {
           "type": "instagram",
@@ -7236,7 +7111,7 @@
       "municipality": "Guissona",
       "municipalityInscription": "Guissona",
       "isMunicipal": false,
-      "lastUpdate": "2026-04-03T00:00:00.000Z",
+      "lastUpdate": "2026-12-01T00:00:00.000Z",
       "socials": [
         {
           "type": "instagram",
@@ -7261,7 +7136,7 @@
       "municipality": "Sant Fost de Campsentelles",
       "municipalityInscription": "Sant Fost de Campsentelles",
       "isMunicipal": false,
-      "lastUpdate": "2026-04-03T00:00:00.000Z",
+      "lastUpdate": "2026-12-01T00:00:00.000Z",
       "socials": [
         {
           "type": "instagram",
@@ -7290,7 +7165,7 @@
       "municipality": "Palau-saverdera",
       "municipalityInscription": "Palau-saverdera",
       "isMunicipal": false,
-      "lastUpdate": "2026-04-03T00:00:00.000Z",
+      "lastUpdate": "2026-12-01T00:00:00.000Z",
       "socials": [
         {
           "type": "facebook",
@@ -7315,7 +7190,7 @@
       "municipality": "Olost",
       "municipalityInscription": "Olost",
       "isMunicipal": false,
-      "lastUpdate": "2026-04-03T00:00:00.000Z",
+      "lastUpdate": "2026-12-01T00:00:00.000Z",
       "socials": [
         {
           "type": "facebook",
@@ -7341,7 +7216,7 @@
       "municipality": "Barcelona",
       "municipalityInscription": "Barcelona",
       "isMunicipal": false,
-      "lastUpdate": "2025-07-04T00:00:00.000Z",
+      "lastUpdate": "2026-12-01T00:00:00.000Z",
       "socials": [
         {
           "type": "facebook",
@@ -7350,6 +7225,10 @@
         {
           "type": "instagram",
           "url": "https://www.instagram.com/sosweimaraner_org/"
+        },
+        {
+          "type": "tiktok",
+          "url": "https://www.tiktok.com/@sosweimaraner_org"
         }
       ]
     },
@@ -7369,7 +7248,7 @@
       "municipality": "Mataró",
       "municipalityInscription": "Mataró",
       "isMunicipal": false,
-      "lastUpdate": "2025-07-04T00:00:00.000Z",
+      "lastUpdate": "2026-12-01T00:00:00.000Z",
       "socials": [
         {
           "type": "facebook",
@@ -7399,7 +7278,7 @@
       "municipality": "Martorell",
       "municipalityInscription": "Martorell",
       "isMunicipal": false,
-      "lastUpdate": "2025-10-06T00:00:00.000Z",
+      "lastUpdate": "2026-12-01T00:00:00.000Z",
       "socials": [
         {
           "type": "facebook",
@@ -7419,7 +7298,7 @@
       "contactEmail": "info.somgats@gmail.com",
       "region": "pla-durgell",
       "province": "lleida",
-      "description": "Associació sense ànims de lucre Molle Gats neix amb la idea d'ajudar als gats que sobreviuen com poden als carrers de Mollerussa. • Busquem voluntaris, cases d'acollida, teamers… tota ajuda serà benvinguda. Poc a poc us anirem presentant als gats.",
+      "description": "Associació sense ànims de lucre Som Gats neix amb la idea d'ajudar als gats que sobreviuen com poden als carrers de Mollerussa. • Busquem voluntaris, cases d'acollida, teamers… tota ajuda serà benvinguda. Poc a poc us anirem presentant als gats.",
       "adoptAnimalsURL": "https://www.instagram.com/som.gats/",
       "animalFocus": "cats",
       "associativeInscriptionNumber": "77921",
@@ -7427,7 +7306,7 @@
       "municipality": "el Palau d'Anglesola",
       "municipalityInscription": "el Palau d'Anglesola",
       "isMunicipal": false,
-      "lastUpdate": "2025-10-03T00:00:00.000Z",
+      "lastUpdate": "2026-12-01T00:00:00.000Z",
       "socials": [
         {
           "type": "instagram",
@@ -7454,7 +7333,7 @@
       "municipality": "Puig-reig",
       "municipalityInscription": "Puig-reig",
       "isMunicipal": false,
-      "lastUpdate": "2025-10-03T00:00:00.000Z",
+      "lastUpdate": "2026-12-01T00:00:00.000Z",
       "socials": [
         {
           "type": "instagram",
@@ -7486,7 +7365,7 @@
       "municipality": "Deltebre",
       "municipalityInscription": "Deltebre",
       "isMunicipal": false,
-      "lastUpdate": "2025-10-12T00:00:00.000Z",
+      "lastUpdate": "2026-12-01T00:00:00.000Z",
       "socials": [
         {
           "type": "facebook",
@@ -7516,7 +7395,7 @@
       "municipality": "la Sénia",
       "municipalityInscription": "la Sénia",
       "isMunicipal": false,
-      "lastUpdate": "2025-10-12T00:00:00.000Z",
+      "lastUpdate": "2026-12-01T00:00:00.000Z",
       "socials": [
         {
           "type": "facebook",
@@ -7552,7 +7431,7 @@
       "municipality": "Barcelona",
       "municipalityInscription": "Barcelona",
       "isMunicipal": true,
-      "lastUpdate": "2025-08-16T00:00:00.000Z"
+      "lastUpdate": "2026-12-01T00:00:00.000Z"
     },
     {
       "id": "b103f17f",
@@ -7560,17 +7439,18 @@
       "name": "Associació Poteta Blava",
       "shortName": "Poteta Blava",
       "contactEmail": "potetablava@gmail.com",
+      "website": "https://www.potetablava.com",
       "region": "baix-llobregat",
       "province": "barcelona",
       "description": "Aquest projecte neix de la il·lusió d'un grup de voluntaris de colònies felines. Mancant una protectora que vetlli pels drets dels nostres animals, decidim crear una associació per millorar la seva qualitat de vida. No rebem cap mena de subvenció, així que necessitem la vostra ajuda per seguir salvant vides, alimentant amb pinso de qualitat, oferint atenció veterinària i buscant famílies per a gats que necessiten la calor d'una llar.",
-      "adoptAnimalsURL": "https://www.instagram.com/queremos_protectora_prat/",
+      "adoptAnimalsURL": "https://www.instagram.com/potetablava",
       "animalFocus": "cats",
       "associativeInscriptionNumber": "73947",
       "dateOfInscription": "2023-10-19T00:00:00.000Z",
       "municipality": "el Prat de Llobregat",
       "municipalityInscription": "el Prat de Llobregat",
       "isMunicipal": false,
-      "lastUpdate": "2025-08-16T00:00:00.000Z",
+      "lastUpdate": "2026-12-01T00:00:00.000Z",
       "socials": [
         {
           "type": "facebook",
@@ -7578,11 +7458,7 @@
         },
         {
           "type": "instagram",
-          "url": "https://www.instagram.com/queremos_protectora_prat/"
-        },
-        {
-          "type": "tiktok",
-          "url": "https://www.tiktok.com/@potetablava"
+          "url": "https://www.instagram.com/potetablava"
         }
       ]
     },
@@ -7602,7 +7478,7 @@
       "municipality": "Caldes de Malavella",
       "municipalityInscription": "Caldes de Malavella",
       "isMunicipal": false,
-      "lastUpdate": "2025-10-08T00:00:00.000Z",
+      "lastUpdate": "2026-12-01T00:00:00.000Z",
       "socials": [
         {
           "type": "facebook",
@@ -7631,7 +7507,7 @@
       "municipality": "Caldes d'Estrac",
       "municipalityInscription": "Caldes d'Estrac",
       "isMunicipal": false,
-      "lastUpdate": "2025-08-17T00:00:00.000Z",
+      "lastUpdate": "2026-12-01T00:00:00.000Z",
       "socials": [
         {
           "type": "facebook",
@@ -7660,7 +7536,7 @@
       "municipality": "Sabadell",
       "municipalityInscription": "Sabadell",
       "isMunicipal": false,
-      "lastUpdate": "2025-08-20T00:00:00.000Z",
+      "lastUpdate": "2026-12-01T00:00:00.000Z",
       "socials": [
         {
           "type": "facebook",
@@ -7682,7 +7558,6 @@
       "name": "Associació El Solar dels Gats",
       "shortName": "El Solar dels Gats",
       "contactEmail": "elsolardelsgats@gmail.com",
-      "website": "https://elsolardelsgats.es",
       "region": "valles-occidental",
       "province": "barcelona",
       "description": "Som una associació sense ànim de lucre que gestiona íntegrament un espai amb més de 200 gats i gates.",
@@ -7693,7 +7568,7 @@
       "municipality": "Sabadell",
       "municipalityInscription": "Sabadell",
       "isMunicipal": false,
-      "lastUpdate": "2026-09-09T00:00:00.000Z",
+      "lastUpdate": "2026-12-01T00:00:00.000Z",
       "socials": [
         {
           "type": "facebook",
@@ -7731,7 +7606,7 @@
       "municipality": "Montmeló",
       "municipalityInscription": "Montmeló",
       "isMunicipal": false,
-      "lastUpdate": "2026-09-16T00:00:00.000Z",
+      "lastUpdate": "2026-12-01T00:00:00.000Z",
       "socials": [
         {
           "type": "facebook",
@@ -7762,7 +7637,7 @@
       "municipality": "Caldes de Montbui",
       "municipalityInscription": "Caldes de Montbui",
       "isMunicipal": false,
-      "lastUpdate": "2025-09-28T00:00:00.000Z",
+      "lastUpdate": "2026-12-01T00:00:00.000Z",
       "socials": [
         {
           "type": "instagram",
@@ -7788,7 +7663,7 @@
       "municipality": "Salt",
       "municipalityInscription": "Salt",
       "isMunicipal": false,
-      "lastUpdate": "2025-11-16T00:00:00.000Z",
+      "lastUpdate": "2026-12-01T00:00:00.000Z",
       "socials": [
         {
           "type": "instagram",
@@ -7817,7 +7692,7 @@
       "municipality": "Casserres",
       "municipalityInscription": "Casserres",
       "isMunicipal": false,
-      "lastUpdate": "2025-09-28T00:00:00.000Z",
+      "lastUpdate": "2026-12-01T00:00:00.000Z",
       "socials": [
         {
           "type": "instagram",
@@ -7846,7 +7721,7 @@
       "municipality": "Cruïlles, Monells i Sant Sadurní de l'Heura",
       "municipalityInscription": "Cruïlles, Monells i Sant Sadurní de l'Heura",
       "isMunicipal": false,
-      "lastUpdate": "2025-09-30T00:00:00.000Z",
+      "lastUpdate": "2026-12-01T00:00:00.000Z",
       "socials": [
         {
           "type": "instagram",
@@ -7860,19 +7735,18 @@
       "name": "Asociación de Defensa y Ayuda de Gatos y Animales de Compañia",
       "shortName": "ADAGATS",
       "contactEmail": "infoadagats@gmail.com",
-      "contactPhone": "655477488",
       "website": "https://adagatsanimales.blogspot.com/",
       "region": "barcelones",
       "province": "barcelona",
       "description": "ADAGATS s'ha creat amb la idea de ser una associació de CASES D'ACOLLIDA. No tenim refugis. Pensem que els animals no només necessiten menjar, cures veterinàries i un recer sinó que també necessiten l'afecte i l'amor que, per la seva massificació, moltes vegades no se'ls pot prestar als refugis. Pensem que els refugis han de ser una opció “de pas”, no una llar definitiva. La nostra finalitat és rescatar i ajudar animals i trobar-los una nova llar.",
-      "adoptAnimalsURL": "https://adagatsanimales.blogspot.com/search/label/En%20adopci%C3%B3n",
+      "adoptAnimalsURL": "https://www.facebook.com/adagats/",
       "animalFocus": "cats",
       "associativeInscriptionNumber": "55215",
       "dateOfInscription": "2025-01-09T00:00:00.000Z",
       "municipality": "Barcelona",
       "municipalityInscription": "Barcelona",
       "isMunicipal": false,
-      "lastUpdate": "2025-09-30T00:00:00.000Z",
+      "lastUpdate": "2026-11-30T00:00:00.000Z",
       "socials": [
         {
           "type": "instagram",
@@ -7901,7 +7775,7 @@
       "municipality": "la Roca del Vallès",
       "municipalityInscription": "la Roca del Vallès",
       "isMunicipal": false,
-      "lastUpdate": "2025-09-30T00:00:00.000Z",
+      "lastUpdate": "2026-12-01T00:00:00.000Z",
       "socials": [
         {
           "type": "instagram",
@@ -7919,7 +7793,6 @@
       "name": "Associació els Bigotis del Camí",
       "shortName": "Bigotis del Camí",
       "contactEmail": "bigotisdelcami@gmail.com",
-      "contactPhone": "695639878",
       "region": "anoia",
       "province": "barcelona",
       "description": "Bigotis del Camí som una associació de Vilanova del Camí que cuida i protegeix els gatets de carrer. Ens encarreguem d’alimentar-los, esterilitzar-los i buscar-los una vida millor amb famílies que els estimin. Creiem en el respecte als animals i en fer del món un lloc més just per a ells.",
@@ -7930,7 +7803,7 @@
       "municipality": "Vilanova del Camí",
       "municipalityInscription": "Vilanova del Camí",
       "isMunicipal": false,
-      "lastUpdate": "2025-10-01T00:00:00.000Z",
+      "lastUpdate": "2026-12-01T00:00:00.000Z",
       "socials": [
         {
           "type": "instagram",
@@ -7959,7 +7832,7 @@
       "municipality": "Argentona",
       "municipalityInscription": "Argentona",
       "isMunicipal": false,
-      "lastUpdate": "2025-10-01T00:00:00.000Z",
+      "lastUpdate": "2026-12-01T00:00:00.000Z",
       "socials": [
         {
           "type": "instagram",
@@ -7990,7 +7863,7 @@
       "municipality": "Mataró",
       "municipalityInscription": "Mataró",
       "isMunicipal": false,
-      "lastUpdate": "2025-10-01T00:00:00.000Z",
+      "lastUpdate": "2026-12-01T00:00:00.000Z",
       "socials": [
         {
           "type": "instagram",
@@ -8013,8 +7886,6 @@
       "shortName": "BATEC",
       "contactEmail": "infobatec22@gmail.com",
       "whatsAppPhone": "622098728",
-      "contactPhone": "622098728",
-      "website": "https://batec-cardedeu.cat",
       "region": "valles-oriental",
       "province": "barcelona",
       "description": "Associació Animalista sense ànim de lucre de Cardedeu. El nostre propòsit és protegir i vetllar pel benestar animal. Conscienciar i afavorir una conducta més cívica, responsable i empàtica en defensa i preservació dels animals i el seu hàbitat. Des del respecte, empatia i amor, treballem per ells. Ens ajudes a aconseguir un món millor per als animals?",
@@ -8025,7 +7896,7 @@
       "municipality": "Cardedeu",
       "municipalityInscription": "Cardedeu",
       "isMunicipal": false,
-      "lastUpdate": "2025-10-01T00:00:00.000Z",
+      "lastUpdate": "2026-12-01T00:00:00.000Z",
       "socials": [
         {
           "type": "instagram",
@@ -8043,7 +7914,7 @@
       "name": "Associació Mixets de Llinars",
       "shortName": "Mixets de Llinars",
       "contactEmail": "mixetsllinars@gmail.com",
-      "contactPhone": "610384730",
+      "contactPhone": "681895666",
       "website": "https://mixetsdellinars.weebly.com",
       "region": "valles-oriental",
       "province": "barcelona",
@@ -8055,7 +7926,7 @@
       "municipality": "Llinars del Vallès",
       "municipalityInscription": "Llinars del Vallès",
       "isMunicipal": false,
-      "lastUpdate": "2025-10-01T00:00:00.000Z",
+      "lastUpdate": "2026-12-01T00:00:00.000Z",
       "socials": [
         {
           "type": "instagram",
@@ -8084,7 +7955,7 @@
       "municipality": "la Llagosta",
       "municipalityInscription": "la Llagosta",
       "isMunicipal": false,
-      "lastUpdate": "2025-10-22T00:00:00.000Z",
+      "lastUpdate": "2026-12-01T00:00:00.000Z",
       "socials": [
         {
           "type": "instagram",
@@ -8113,7 +7984,7 @@
       "municipality": "Masquefa",
       "municipalityInscription": "Masquefa",
       "isMunicipal": false,
-      "lastUpdate": "2026-08-15T00:00:00.000Z",
+      "lastUpdate": "2026-12-01T00:00:00.000Z",
       "socials": [
         {
           "type": "instagram",
@@ -8144,7 +8015,7 @@
       "municipality": "Santa Margarida de Montbui",
       "municipalityInscription": "Santa Margarida de Montbui",
       "isMunicipal": false,
-      "lastUpdate": "2025-10-02T00:00:00.000Z",
+      "lastUpdate": "2026-12-01T00:00:00.000Z",
       "socials": [
         {
           "type": "instagram",
@@ -8162,8 +8033,6 @@
       "name": "Associació Gatejades",
       "shortName": "Gatejades",
       "contactEmail": "info@gatejades.cat",
-      "whatsAppPhone": "606415411",
-      "contactPhone": "606415411",
       "website": "https://www.gatejades.cat",
       "region": "selva",
       "province": "girona",
@@ -8175,7 +8044,7 @@
       "municipality": "Riells i Viabrea",
       "municipalityInscription": "Riells i Viabrea",
       "isMunicipal": false,
-      "lastUpdate": "2025-10-03T00:00:00.000Z",
+      "lastUpdate": "2026-12-01T00:00:00.000Z",
       "socials": [
         {
           "type": "instagram",
@@ -8194,7 +8063,7 @@
       "shortName": "ADALL",
       "contactEmail": "associacioadall@gmail.com",
       "whatsAppPhone": "616546154",
-      "website": "https://entitatsllavaneres.cat/adall",
+      "website": "https://www.associacioadall.es/llavaneres",
       "region": "maresme",
       "province": "barcelona",
       "description": "ADALL és una associació sense ànim de lucre fundat per un grup de persones que estimem i respectem els animals. El nostre principal objectiu és vetllar pel benestar i fomentar el respecte envers els animals, per tal d’evitar el maltractament i els abandonaments al nostre municipi. A més d'alimentar-los, controlem les colònies de gats i promovem les adopcions d’animals sense sostre.",
@@ -8205,7 +8074,7 @@
       "municipality": "Sant Andreu de Llavaneres",
       "municipalityInscription": "Sant Andreu de Llavaneres",
       "isMunicipal": false,
-      "lastUpdate": "2025-10-03T00:00:00.000Z",
+      "lastUpdate": "2026-12-01T00:00:00.000Z",
       "socials": [
         {
           "type": "instagram",
@@ -8239,7 +8108,7 @@
       "municipality": "Malgrat de Mar",
       "municipalityInscription": "Malgrat de Mar",
       "isMunicipal": false,
-      "lastUpdate": "2025-10-03T00:00:00.000Z",
+      "lastUpdate": "2026-12-01T00:00:00.000Z",
       "socials": [
         {
           "type": "instagram",
@@ -8267,7 +8136,7 @@
       "municipality": "Riumors",
       "municipalityInscription": "Riumors",
       "isMunicipal": false,
-      "lastUpdate": "2025-10-14T00:00:00.000Z",
+      "lastUpdate": "2026-12-01T00:00:00.000Z",
       "socials": [
         {
           "type": "instagram",
@@ -8285,8 +8154,6 @@
       "name": "Associació GatCeloni",
       "shortName": "GatCeloni",
       "contactEmail": "adopcio.gatceloni@gmail.com",
-      "whatsAppPhone": "613531907",
-      "contactPhone": "613531907",
       "region": "valles-oriental",
       "province": "barcelona",
       "description": "Entitat sense ànim de lucre dedicada a cuidar els gatets del carrer 😽. Aplicam el mètode CER (Captura, Esterilització i Retorn) per controlar les colònies de manera ètica i sostenible. També promovem l'adopció responsable.",
@@ -8297,7 +8164,7 @@
       "municipality": "Sant Celoni",
       "municipalityInscription": "Sant Celoni",
       "isMunicipal": false,
-      "lastUpdate": "2025-10-08T00:00:00.000Z",
+      "lastUpdate": "2026-12-01T00:00:00.000Z",
       "socials": [
         {
           "type": "instagram",
@@ -8333,7 +8200,7 @@
       "municipality": "el Pont de Vilomara i Rocafort",
       "municipalityInscription": "el Pont de Vilomara i Rocafort",
       "isMunicipal": false,
-      "lastUpdate": "2025-10-03T00:00:00.000Z",
+      "lastUpdate": "2026-12-01T00:00:00.000Z",
       "socials": [
         {
           "type": "instagram",
@@ -8362,7 +8229,7 @@
       "municipality": "Cànoves i Samalús",
       "municipalityInscription": "Cànoves i Samalús",
       "isMunicipal": false,
-      "lastUpdate": "2025-10-03T00:00:00.000Z",
+      "lastUpdate": "2026-12-01T00:00:00.000Z",
       "socials": [
         {
           "type": "instagram",
@@ -8392,7 +8259,7 @@
       "municipality": "la Seu d'Urgell",
       "municipalityInscription": "la Seu d'Urgell",
       "isMunicipal": false,
-      "lastUpdate": "2025-10-05T00:00:00.000Z",
+      "lastUpdate": "2026-12-01T00:00:00.000Z",
       "socials": [
         {
           "type": "instagram",
@@ -8420,7 +8287,7 @@
       "municipality": "el Perelló",
       "municipalityInscription": "el Perelló",
       "isMunicipal": false,
-      "lastUpdate": "2025-10-08T00:00:00.000Z",
+      "lastUpdate": "2026-12-01T00:00:00.000Z",
       "socials": [
         {
           "type": "instagram",
@@ -8448,7 +8315,7 @@
       "municipality": "Sant Jaume d'Enveja",
       "municipalityInscription": "Sant Jaume d'Enveja",
       "isMunicipal": false,
-      "lastUpdate": "2025-10-05T00:00:00.000Z",
+      "lastUpdate": "2026-12-01T00:00:00.000Z",
       "socials": [
         {
           "type": "instagram",
@@ -8475,7 +8342,7 @@
       "municipality": "Tortosa",
       "municipalityInscription": "Tortosa",
       "isMunicipal": false,
-      "lastUpdate": "2025-10-05T00:00:00.000Z",
+      "lastUpdate": "2026-12-01T00:00:00.000Z",
       "socials": [
         {
           "type": "instagram",
@@ -8504,7 +8371,7 @@
       "municipality": "Cervelló",
       "municipalityInscription": "Cervelló",
       "isMunicipal": false,
-      "lastUpdate": "2025-10-05T00:00:00.000Z",
+      "lastUpdate": "2026-12-01T00:00:00.000Z",
       "socials": [
         {
           "type": "instagram",
@@ -8536,7 +8403,7 @@
       "municipality": "Aiguafreda",
       "municipalityInscription": "Aiguafreda",
       "isMunicipal": false,
-      "lastUpdate": "2025-10-05T00:00:00.000Z",
+      "lastUpdate": "2026-12-01T00:00:00.000Z",
       "socials": [
         {
           "type": "instagram",
@@ -8565,7 +8432,7 @@
       "municipality": "Tarragona",
       "municipalityInscription": "Tarragona",
       "isMunicipal": false,
-      "lastUpdate": "2025-10-08T00:00:00.000Z",
+      "lastUpdate": "2026-12-01T00:00:00.000Z",
       "socials": [
         {
           "type": "instagram",
@@ -8597,7 +8464,7 @@
       "municipality": "Torredembarra",
       "municipalityInscription": "Torredembarra",
       "isMunicipal": false,
-      "lastUpdate": "2025-10-05T00:00:00.000Z",
+      "lastUpdate": "2026-12-01T00:00:00.000Z",
       "socials": [
         {
           "type": "instagram",
@@ -8630,7 +8497,7 @@
       "municipality": "la Riera de Gaià",
       "municipalityInscription": "la Riera de Gaià",
       "isMunicipal": false,
-      "lastUpdate": "2025-10-05T00:00:00.000Z",
+      "lastUpdate": "2026-12-01T00:00:00.000Z",
       "socials": [
         {
           "type": "instagram",
@@ -8643,6 +8510,7 @@
       "slug": "amor-animal",
       "name": "Associació Amor Animal",
       "shortName": "Amor Animal",
+      "whatsAppPhone": "613500095",
       "region": "tarragones",
       "province": "tarragona",
       "description": "Associació creada per a la protecció i benestar de la fauna urbana de la Pobla de Mafumet. Gestionem de forma ètica el control de colònies felines mitjançant el mètode CER, així com el rescat dels animals (gats, gossos i fures) perduts, abandonats, malalts o que corrin perill al carrer, per difondre i promocionar una adopció responsable.",
@@ -8653,7 +8521,7 @@
       "municipality": "la Pobla de Mafumet",
       "municipalityInscription": "la Pobla de Mafumet",
       "isMunicipal": false,
-      "lastUpdate": "2025-10-05T00:00:00.000Z",
+      "lastUpdate": "2026-12-01T00:00:00.000Z",
       "socials": [
         {
           "type": "instagram",
@@ -8683,7 +8551,7 @@
       "municipality": "la Bisbal del Penedès",
       "municipalityInscription": "la Bisbal del Penedès",
       "isMunicipal": false,
-      "lastUpdate": "2025-10-05T00:00:00.000Z",
+      "lastUpdate": "2026-12-01T00:00:00.000Z",
       "socials": [
         {
           "type": "instagram",
@@ -8706,7 +8574,6 @@
       "shortName": "Bisbalgat",
       "contactEmail": "bisbalgat@yahoo.es",
       "whatsAppPhone": "618293661",
-      "contactPhone": "618293661",
       "region": "baix-emporda",
       "province": "girona",
       "description": "Som una associació sense ànim de lucre, integrada per voluntaris que operem a La Bisbal. Apliquem mètode CER (capturar-esterilitzar-retornar) per millorar la vida dels gats de colònia. S'evita la sobrepoblació felina, els conflictes veïnals... Els gats s'alimenten amb pinso i es manté l'entorn net. Sovint \"apareixen\" gats abandonats o neixen petits al carrer i promovem la seva acollida i adopció.",
@@ -8717,7 +8584,7 @@
       "municipality": "la Bisbal d'Empordà",
       "municipalityInscription": "la Bisbal d'Empordà",
       "isMunicipal": false,
-      "lastUpdate": "2025-10-08T00:00:00.000Z",
+      "lastUpdate": "2026-12-01T00:00:00.000Z",
       "socials": [
         {
           "type": "instagram",
@@ -8745,7 +8612,7 @@
       "municipality": "Lleida",
       "municipalityInscription": "Lleida",
       "isMunicipal": false,
-      "lastUpdate": "2025-10-06T00:00:00.000Z",
+      "lastUpdate": "2026-12-01T00:00:00.000Z",
       "socials": [
         {
           "type": "instagram",
@@ -8772,7 +8639,7 @@
       "municipality": "Dosrius",
       "municipalityInscription": "Dosrius",
       "isMunicipal": false,
-      "lastUpdate": "2025-10-06T00:00:00.000Z",
+      "lastUpdate": "2026-12-01T00:00:00.000Z",
       "socials": [
         {
           "type": "instagram",
@@ -8789,7 +8656,6 @@
       "slug": "mussagats",
       "name": "Associació Mussagats Vilaplana",
       "shortName": "Mussagats Vilaplana",
-      "contactPhone": "649773936",
       "region": "baix-camp",
       "province": "tarragona",
       "description": "L’associació Mussagats Vilaplana es dedica a la protecció i gestió ètica dels gats ferals o de carrer del municipi de Vilaplana (Baix Camp). Segons publicacions locals, desenvolupen el sistema de Captura‑Esterilització‑Retorn (CER) per controlar la població felina, col·laboren amb l’Ajuntament per imposar la normativa vigent sobre mascotes i activitats de benestar animal, instalen casetes i punts d’alimentació, i fan tasques de sensibilització i educació entre escolars i veïns sobre la cura i convivència amb colònies de gats.",
@@ -8800,7 +8666,7 @@
       "municipality": "Vilaplana",
       "municipalityInscription": "Vilaplana",
       "isMunicipal": false,
-      "lastUpdate": "2025-10-06T00:00:00.000Z",
+      "lastUpdate": "2026-12-01T00:00:00.000Z",
       "socials": [
         {
           "type": "instagram",
@@ -8828,7 +8694,7 @@
       "municipality": "Vilanova de la Barca",
       "municipalityInscription": "Vilanova de la Barca",
       "isMunicipal": false,
-      "lastUpdate": "2025-10-14T00:00:00.000Z",
+      "lastUpdate": "2026-12-01T00:00:00.000Z",
       "socials": [
         {
           "type": "instagram",
@@ -8855,7 +8721,7 @@
       "municipality": "Albatàrrec",
       "municipalityInscription": "Albatàrrec",
       "isMunicipal": false,
-      "lastUpdate": "2025-10-07T00:00:00.000Z",
+      "lastUpdate": "2026-12-01T00:00:00.000Z",
       "socials": [
         {
           "type": "instagram",
@@ -8883,7 +8749,7 @@
       "municipality": "Vic",
       "municipalityInscription": "Vic",
       "isMunicipal": false,
-      "lastUpdate": "2025-10-07T00:00:00.000Z",
+      "lastUpdate": "2026-12-01T00:00:00.000Z",
       "socials": [
         {
           "type": "instagram",
@@ -8900,22 +8766,22 @@
       "slug": "tona-gats",
       "name": "Associació Tona Gats",
       "shortName": "Tona Gats",
-      "contactEmail": "info@tonagats.cat",
+      "contactEmail": "gatsdetona@gmail.com",
       "region": "osona",
       "province": "barcelona",
       "description": "Tot i que ja no funcionem com a associació formal, continuem actius com a grup de voluntariat compromès amb el benestar dels gats de carrer 🐱. Col·laborem en coordinació amb l’entitat municipal per controlar la reproducció mitjançant el mètode CER (Captura, Esterilització i Retorn) i alimentem colònies de gats procurant-los una vida digna. També acollim gats que busquen una llar definitiva, tot fomentant l’adopció responsable 😊",
-      "adoptAnimalsURL": "https://www.instagram.com/gatsdetona/",
+      "adoptAnimalsURL": "https://www.instagram.com/gatsdetona",
       "animalFocus": "cats&dogs",
       "associativeInscriptionNumber": "53443",
       "dateOfInscription": "2014-06-16T00:00:00.000Z",
       "municipality": "Tona",
       "municipalityInscription": "Tona",
       "isMunicipal": false,
-      "lastUpdate": "2025-10-08T00:00:00.000Z",
+      "lastUpdate": "2026-12-01T00:00:00.000Z",
       "socials": [
         {
           "type": "instagram",
-          "url": "https://www.instagram.com/gatsdetona/"
+          "url": "https://www.instagram.com/gatsdetona"
         },
         {
           "type": "facebook",
@@ -8939,7 +8805,7 @@
       "municipality": "Sils",
       "municipalityInscription": "Sils",
       "isMunicipal": false,
-      "lastUpdate": "2025-10-07T00:00:00.000Z",
+      "lastUpdate": "2026-12-01T00:00:00.000Z",
       "socials": [
         {
           "type": "instagram",
@@ -8967,7 +8833,7 @@
       "municipality": "Vic",
       "municipalityInscription": "Vic",
       "isMunicipal": false,
-      "lastUpdate": "2025-10-13T00:00:00.000Z",
+      "lastUpdate": "2026-12-01T00:00:00.000Z",
       "socials": [
         {
           "type": "instagram",
@@ -8996,7 +8862,7 @@
       "municipality": "l'Ametlla de Mar",
       "municipalityInscription": "l'Ametlla de Mar",
       "isMunicipal": false,
-      "lastUpdate": "2025-10-08T00:00:00.000Z",
+      "lastUpdate": "2026-12-01T00:00:00.000Z",
       "socials": [
         {
           "type": "instagram",
@@ -9018,7 +8884,6 @@
       "name": "Associació L'Aldea: Projecte Gat",
       "shortName": "Projecte Gat",
       "contactEmail": "laldea.projectegat@gmail.com",
-      "contactPhone": "660877540",
       "region": "baix-ebre",
       "province": "tarragona",
       "description": "L'Associació L'Aldea: Projecte Gat neix amb l'objectiu de dignificar i millorar la vida de les colònies de gats de L'Aldea. Seguim el mètode CER (capturar-esterilitzar-retornar) i ens encarreguem de promocionar les adopcions responsables d'aquells gats que es troben al carrer però que no són ferals.",
@@ -9029,7 +8894,7 @@
       "municipality": "l'Aldea",
       "municipalityInscription": "l'Aldea",
       "isMunicipal": false,
-      "lastUpdate": "2025-10-08T00:00:00.000Z",
+      "lastUpdate": "2026-12-01T00:00:00.000Z",
       "socials": [
         {
           "type": "instagram",
@@ -9062,7 +8927,7 @@
       "municipality": "Tarragona",
       "municipalityInscription": "Tarragona",
       "isMunicipal": false,
-      "lastUpdate": "2025-10-08T00:00:00.000Z",
+      "lastUpdate": "2026-12-01T00:00:00.000Z",
       "socials": [
         {
           "type": "instagram",
@@ -9080,6 +8945,7 @@
       "name": "Associació Animalista d'Alòs de Balaguer",
       "shortName": "Animalista d'Alòs de Balaguer",
       "contactEmail": "aaab.gats@gmail.com",
+      "whatsAppPhone": "629666524",
       "website": "https://aaab.sukycms.com",
       "region": "noguera",
       "province": "lleida",
@@ -9091,7 +8957,7 @@
       "municipality": "Alòs de Balaguer",
       "municipalityInscription": "Alòs de Balaguer",
       "isMunicipal": false,
-      "lastUpdate": "2025-10-12T00:00:00.000Z",
+      "lastUpdate": "2026-12-01T00:00:00.000Z",
       "socials": [
         {
           "type": "instagram",
@@ -9124,7 +8990,7 @@
       "municipality": "Montornès del Vallès",
       "municipalityInscription": "Montornès del Vallès",
       "isMunicipal": false,
-      "lastUpdate": "2025-10-12T00:00:00.000Z",
+      "lastUpdate": "2026-12-01T00:00:00.000Z",
       "socials": [
         {
           "type": "instagram",
@@ -9156,7 +9022,7 @@
       "municipality": "Montornès del Vallès",
       "municipalityInscription": "Montornès del Vallès",
       "isMunicipal": false,
-      "lastUpdate": "2025-10-12T00:00:00.000Z",
+      "lastUpdate": "2026-12-01T00:00:00.000Z",
       "socials": [
         {
           "type": "instagram",
@@ -9189,7 +9055,7 @@
       "municipality": "Vilanova del Vallès",
       "municipalityInscription": "Vilanova del Vallès",
       "isMunicipal": false,
-      "lastUpdate": "2025-10-12T00:00:00.000Z",
+      "lastUpdate": "2026-12-01T00:00:00.000Z",
       "socials": [
         {
           "type": "instagram",
@@ -9218,7 +9084,7 @@
       "municipality": "Calella",
       "municipalityInscription": "Calella",
       "isMunicipal": false,
-      "lastUpdate": "2025-10-12T00:00:00.000Z",
+      "lastUpdate": "2026-12-01T00:00:00.000Z",
       "socials": [
         {
           "type": "instagram",
@@ -9249,7 +9115,7 @@
       "municipality": "Sant Feliu de Llobregat",
       "municipalityInscription": "Sant Feliu de Llobregat",
       "isMunicipal": false,
-      "lastUpdate": "2025-10-12T00:00:00.000Z",
+      "lastUpdate": "2026-12-01T00:00:00.000Z",
       "socials": [
         {
           "type": "instagram",
@@ -9276,7 +9142,7 @@
       "municipality": "Sant Climent de Llobregat",
       "municipalityInscription": "Sant Climent de Llobregat",
       "isMunicipal": false,
-      "lastUpdate": "2025-10-12T00:00:00.000Z",
+      "lastUpdate": "2026-12-01T00:00:00.000Z",
       "socials": [
         {
           "type": "instagram",
@@ -9305,7 +9171,7 @@
       "municipality": "Santa Bàrbara",
       "municipalityInscription": "Santa Bàrbara",
       "isMunicipal": false,
-      "lastUpdate": "2025-10-19T00:00:00.000Z",
+      "lastUpdate": "2026-12-01T00:00:00.000Z",
       "socials": [
         {
           "type": "instagram",
@@ -9339,7 +9205,7 @@
       "municipality": "Vilafranca del Penedès",
       "municipalityInscription": "Vilafranca del Penedès",
       "isMunicipal": false,
-      "lastUpdate": "2025-10-12T00:00:00.000Z",
+      "lastUpdate": "2026-12-01T00:00:00.000Z",
       "socials": [
         {
           "type": "instagram",
@@ -9367,7 +9233,7 @@
       "municipality": "Lladó",
       "municipalityInscription": "Lladó",
       "isMunicipal": false,
-      "lastUpdate": "2025-10-12T00:00:00.000Z",
+      "lastUpdate": "2026-12-01T00:00:00.000Z",
       "socials": [
         {
           "type": "instagram",
@@ -9395,7 +9261,7 @@
       "municipality": "Badalona",
       "municipalityInscription": "Badalona",
       "isMunicipal": false,
-      "lastUpdate": "2025-10-12T00:00:00.000Z",
+      "lastUpdate": "2026-12-01T00:00:00.000Z",
       "socials": [
         {
           "type": "instagram",
@@ -9419,7 +9285,7 @@
       "municipality": "Piera",
       "municipalityInscription": "Piera",
       "isMunicipal": false,
-      "lastUpdate": "2025-10-12T00:00:00.000Z",
+      "lastUpdate": "2026-12-01T00:00:00.000Z",
       "socials": [
         {
           "type": "instagram",
@@ -9450,7 +9316,7 @@
       "municipality": "Gavà",
       "municipalityInscription": "Gavà",
       "isMunicipal": false,
-      "lastUpdate": "2026-09-09T00:00:00.000Z",
+      "lastUpdate": "2026-12-01T00:00:00.000Z",
       "socials": [
         {
           "type": "instagram",
@@ -9471,7 +9337,7 @@
       "slug": "progat-barbera",
       "name": "Progat Barberà, Associació per la Protecció i Esterilització del Gat Urbà de Carrer",
       "shortName": "Progat Barberà",
-      "contactEmail": "progatbarbera.donaciones@gmail.com",
+      "contactEmail": "progatbarbera@hotmail.es",
       "whatsAppPhone": "615236659",
       "contactPhone": "615236659",
       "website": "https://progatbarbera.org",
@@ -9485,7 +9351,7 @@
       "municipality": "Barberà del Vallès",
       "municipalityInscription": "Barberà del Vallès",
       "isMunicipal": false,
-      "lastUpdate": "2025-10-12T00:00:00.000Z",
+      "lastUpdate": "2026-12-01T00:00:00.000Z",
       "socials": [
         {
           "type": "instagram",
@@ -9512,7 +9378,7 @@
       "municipality": "Sant Esteve Sesrovires",
       "municipalityInscription": "Sant Esteve Sesrovires",
       "isMunicipal": false,
-      "lastUpdate": "2025-10-12T00:00:00.000Z",
+      "lastUpdate": "2026-12-01T00:00:00.000Z",
       "socials": [
         {
           "type": "instagram",
@@ -9543,7 +9409,7 @@
       "municipality": "Centelles",
       "municipalityInscription": "Centelles",
       "isMunicipal": false,
-      "lastUpdate": "2025-10-13T00:00:00.000Z",
+      "lastUpdate": "2026-12-01T00:00:00.000Z",
       "socials": [
         {
           "type": "instagram",
@@ -9576,7 +9442,7 @@
       "municipality": "Ripollet",
       "municipalityInscription": "Ripollet",
       "isMunicipal": false,
-      "lastUpdate": "2025-10-22T00:00:00.000Z",
+      "lastUpdate": "2026-12-01T00:00:00.000Z",
       "socials": [
         {
           "type": "instagram",
@@ -9612,7 +9478,7 @@
       "municipality": "Sant Andreu de la Barca",
       "municipalityInscription": "Sant Andreu de la Barca",
       "isMunicipal": false,
-      "lastUpdate": "2025-10-22T00:00:00.000Z",
+      "lastUpdate": "2026-12-01T00:00:00.000Z",
       "socials": [
         {
           "type": "instagram",
@@ -9630,7 +9496,6 @@
       "name": "Associació Progat Gats de la Barca",
       "shortName": "Progat Gats de la Barca",
       "contactEmail": "gatssantandreudelabarca@gmail.com",
-      "whatsAppPhone": "654986548",
       "contactPhone": "652411925",
       "region": "baix-llobregat",
       "province": "barcelona",
@@ -9642,7 +9507,7 @@
       "municipality": "Sant Andreu de la Barca",
       "municipalityInscription": "Sant Andreu de la Barca",
       "isMunicipal": false,
-      "lastUpdate": "2025-10-22T00:00:00.000Z",
+      "lastUpdate": "2026-12-01T00:00:00.000Z",
       "socials": [
         {
           "type": "instagram",
@@ -9660,6 +9525,7 @@
       "name": "Associació Bremen, Ajuda i Protecció Animal",
       "shortName": "Bremen",
       "contactEmail": "asociacionbremen@gmail.com",
+      "whatsAppPhone": "694903274",
       "region": "garraf",
       "province": "barcelona",
       "description": "L’Associació Bremen, Ajuda i Protecció Animal és una entitat ubicada a Canyelles (Garraf) que es dedica a la defensa i protecció dels animals i del medi ambient. La seva tasca principal consisteix en el rescat, acollida i cura d’animals abandonats o en situació de risc, proporcionant-los alimentació, atenció veterinària i buscant per a ells adopcions responsables. També treballa en la gestió de colònies de gats ferals, promou la tinença responsable d’animals i col·labora amb altres entitats i administracions per millorar el benestar animal a la comunitat.",
@@ -9670,7 +9536,7 @@
       "municipality": "Canyelles",
       "municipalityInscription": "Canyelles",
       "isMunicipal": false,
-      "lastUpdate": "2025-10-22T00:00:00.000Z",
+      "lastUpdate": "2026-12-01T00:00:00.000Z",
       "socials": [
         {
           "type": "instagram",
@@ -9700,7 +9566,7 @@
       "municipality": "Aiguamúrcia",
       "municipalityInscription": "Aiguamúrcia",
       "isMunicipal": false,
-      "lastUpdate": "2025-10-23T00:00:00.000Z",
+      "lastUpdate": "2026-12-01T00:00:00.000Z",
       "socials": [
         {
           "type": "instagram",
@@ -9729,7 +9595,7 @@
       "municipality": "Vila-rodona",
       "municipalityInscription": "Vila-rodona",
       "isMunicipal": false,
-      "lastUpdate": "2026-04-21T00:00:00.000Z",
+      "lastUpdate": "2026-12-01T00:00:00.000Z",
       "socials": [
         {
           "type": "instagram",
@@ -9757,7 +9623,7 @@
       "municipality": "Palau-solità i Plegamans",
       "municipalityInscription": "Palau-solità i Plegamans",
       "isMunicipal": false,
-      "lastUpdate": "2025-10-23T00:00:00.000Z",
+      "lastUpdate": "2026-12-01T00:00:00.000Z",
       "socials": [
         {
           "type": "instagram",
@@ -9782,7 +9648,7 @@
       "municipality": "Masquefa",
       "municipalityInscription": "Masquefa",
       "isMunicipal": false,
-      "lastUpdate": "2025-10-27T00:00:00.000Z",
+      "lastUpdate": "2026-12-01T00:00:00.000Z",
       "socials": [
         {
           "type": "instagram",
@@ -9810,7 +9676,7 @@
       "municipality": "Sant Llorenç de la Muga",
       "municipalityInscription": "Sant Llorenç de la Muga",
       "isMunicipal": false,
-      "lastUpdate": "2025-11-04T00:00:00.000Z",
+      "lastUpdate": "2026-12-01T00:00:00.000Z",
       "socials": [
         {
           "type": "instagram",
@@ -9834,7 +9700,7 @@
       "municipality": "Vilanova i la Geltrú",
       "municipalityInscription": "Vilanova i la Geltrú",
       "isMunicipal": false,
-      "lastUpdate": "2026-04-30T00:00:00.000Z",
+      "lastUpdate": "2026-12-01T00:00:00.000Z",
       "socials": [
         {
           "type": "instagram",
@@ -9861,7 +9727,7 @@
       "municipality": "l'Albiol",
       "municipalityInscription": "l'Albiol",
       "isMunicipal": false,
-      "lastUpdate": "2026-05-13T00:00:00.000Z",
+      "lastUpdate": "2026-12-01T00:00:00.000Z",
       "socials": [
         {
           "type": "instagram",
@@ -9893,7 +9759,7 @@
       "municipality": "Vidreres",
       "municipalityInscription": "Vidreres",
       "isMunicipal": false,
-      "lastUpdate": "2026-09-04T00:00:00.000Z",
+      "lastUpdate": "2026-12-01T00:00:00.000Z",
       "socials": [
         {
           "type": "instagram",
@@ -9911,6 +9777,7 @@
       "name": "Associació Els Bons Gats",
       "shortName": "Els Bons Gats",
       "contactEmail": "elsbonsgats@gmail.com",
+      "whatsAppPhone": "658598918",
       "website": "https://elsbonsgats.wordpress.com",
       "region": "baix-emporda",
       "province": "girona",
@@ -9922,7 +9789,7 @@
       "municipality": "Albons",
       "municipalityInscription": "Albons",
       "isMunicipal": false,
-      "lastUpdate": "2026-09-13T00:00:00.000Z",
+      "lastUpdate": "2026-12-01T00:00:00.000Z",
       "socials": [
         {
           "type": "instagram",
@@ -9957,7 +9824,7 @@
       ],
       "municipality": "Banyoles",
       "isMunicipal": true,
-      "lastUpdate": "2026-09-13T00:00:00.000Z",
+      "lastUpdate": "2026-12-01T00:00:00.000Z",
       "socials": [
         {
           "type": "instagram",
@@ -9991,9 +9858,9 @@
       ],
       "municipality": "Girona",
       "isMunicipal": false,
-      "lastUpdate": "2026-09-13T00:00:00.000Z"
+      "lastUpdate": "2026-12-01T00:00:00.000Z"
     }
   ],
-  "total": 333,
-  "generatedAt": "2026-10-26T17:23:08.296Z"
+  "total": 328,
+  "generatedAt": "2026-12-01T15:38:41.055Z"
 }

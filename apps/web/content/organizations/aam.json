@@ -3,7 +3,6 @@
   "slug": "aam",
   "name": "Associació Animalista de Manlleu",
   "shortName": "AAM",
-  "logo": "https://www.entitatsmanlleu.cat/wp-content/uploads/2014/10/Logo_Associaci%C3%B3-Animalista-de-Manlleu-604x270.png",
   "contactEmail": "animalistesdemanlleu@gmail.com",
   "contactPhone": "607919334",
   "region": "osona",
@@ -17,7 +16,7 @@
   "municipalityInscription": "Manlleu",
   "isMunicipal": false,
   "isActive": true,
-  "lastUpdate": "2025-10-21T00:00:00.000Z",
+  "lastUpdate": "2026-12-01T00:00:00.000Z",
   "enabledLogoUsage": true,
   "socials": [
     {
@@ -30,7 +29,7 @@
     }
   ],
   "sitemap": {
-    "lastmod": "2025-10-21T00:00:00.000Z",
+    "lastmod": "2026-12-01T00:00:00.000Z",
     "changefreq": "monthly",
     "priority": 0.5
   }

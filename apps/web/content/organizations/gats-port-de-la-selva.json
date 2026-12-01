@@ -5,7 +5,6 @@
   "shortName": "Gats del Port de la Selva",
   "logo": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgXcvviX6PAA1mMvxbT5BNrW3CGtI4ZxorfDUC5EgeyxLU69FuG6k6CGDtiJMdIkLqhf-k9Gehzdn09-rtfk4lKiMmz_B-88D8e6oLWPL_DSINHUnyRs13UhuWCUz8mnsgUhuph-Vo_jWQx/s320/AEGPS.jpg",
   "contactEmail": "gatsportselva@gmail.com",
-  "contactPhone": "667783013",
   "region": "alt-emporda",
   "province": "girona",
   "description": "Associació amb la col·laboració de l’Ajuntament del nostre poble hem començat un projecte de control de les colònies de gats per donar resposta a la problemàtica existent a causa de la presència descontrolada d’aquests animals  i de  l’augment continuat de la seva població, cosa que crea conflictes amb alguns dels veïns o estiuejants, a part dels problemes de caire sanitari de la població felina mateixa.",
@@ -17,15 +16,19 @@
   "municipalityInscription": "el Port de la Selva",
   "isMunicipal": false,
   "isActive": true,
-  "lastUpdate": "2025-10-30T00:00:00.000Z",
+  "lastUpdate": "2026-11-30T00:00:00.000Z",
   "socials": [
     {
       "type": "facebook",
       "url": "https://www.facebook.com/gatsdeportdelaselva"
+    },
+    {
+      "type": "instagram",
+      "url": "https://www.instagram.com/associaciogatsportdelaselva"
     }
   ],
   "sitemap": {
-    "lastmod": "2025-10-30T00:00:00.000Z",
+    "lastmod": "2026-11-30T00:00:00.000Z",
     "changefreq": "monthly",
     "priority": 0.5
   }

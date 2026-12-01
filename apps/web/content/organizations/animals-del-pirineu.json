@@ -5,9 +5,8 @@
   "shortName": "Animals del Pirineu",
   "logo": "https://apapirineu.com/wp-content/uploads/2024/04/logotransparente_opt.png",
   "contactEmail": "apapirineu@gmail.com",
-  "whatsAppPhone": "677297293",
+  "whatsAppPhone": "615621111",
   "contactPhone": "677297293",
-  "website": "https://apapirineu.com",
   "region": "alt-urgell",
   "province": "lleida",
   "description": "Som una petita organització de La Seu d'Urgell, sense ànim de lucre que ajuda als animals sense llar.",
@@ -19,7 +18,7 @@
   "municipalityInscription": "la Seu d'Urgell",
   "isMunicipal": false,
   "isActive": true,
-  "lastUpdate": "2025-10-30T00:00:00.000Z",
+  "lastUpdate": "2026-11-30T00:00:00.000Z",
   "socials": [
     {
       "type": "facebook",
@@ -31,7 +30,7 @@
     }
   ],
   "sitemap": {
-    "lastmod": "2025-10-30T00:00:00.000Z",
+    "lastmod": "2026-11-30T00:00:00.000Z",
     "changefreq": "monthly",
     "priority": 0.5
   }

@@ -5,10 +5,11 @@
   "shortName": "Petjades Espluga",
   "logo": "https://www.adopta-un-animal.es/entities/protectora/622747d3cf14aa79e3a6bc9c/imagenes/img_principal.jpeg",
   "contactEmail": "petjades.espluga@gmail.com",
+  "website": "https://refugipetjades.com",
   "region": "conca-de-barbera",
   "province": "tarragona",
   "description": "Associació sense ànim de lucre dedicada a la protecció i benestar dels animals, especialment gats i gossos, al municipi de l'Espluga de Francolí. Gestiona colònies de gats mitjançant el mètode CER (Captura, Esterilització i Retorn) i fomenta l'adopció responsable.",
-  "adoptAnimalsURL": "https://www.instagram.com/petjades_espluga/",
+  "adoptAnimalsURL": "https://www.instagram.com/refugi.petjades.espluga",
   "animalFocus": "cats&dogs",
   "associativeInscriptionNumber": "69455",
   "dateOfInscription": "2021-06-11T00:00:00.000Z",
@@ -16,7 +17,7 @@
   "municipalityInscription": "l'Espluga de Francolí",
   "isMunicipal": false,
   "isActive": true,
-  "lastUpdate": "2025-10-31T00:00:00.000Z",
+  "lastUpdate": "2026-12-01T00:00:00.000Z",
   "socials": [
     {
       "type": "facebook",
@@ -24,11 +25,11 @@
     },
     {
       "type": "instagram",
-      "url": "https://www.instagram.com/petjades_espluga/"
+      "url": "https://www.instagram.com/refugi.petjades.espluga"
     }
   ],
   "sitemap": {
-    "lastmod": "2025-10-31T00:00:00.000Z",
+    "lastmod": "2026-12-01T00:00:00.000Z",
     "changefreq": "monthly",
     "priority": 0.5
   }

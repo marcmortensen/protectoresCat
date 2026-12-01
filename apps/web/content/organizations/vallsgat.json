@@ -5,7 +5,6 @@
   "shortName": "VallsGat",
   "logo": "https://d1kvlp4er3agpe.cloudfront.net/resources/images/groups/1/8/9/5/0/joxyua6tdl.jpg",
   "contactEmail": "adopcionvg@gmail.com",
-  "contactPhone": "669666794",
   "website": "https://vallsgat.weebly.com",
   "region": "alt-camp",
   "province": "tarragona",
@@ -18,7 +17,7 @@
   "municipalityInscription": "Valls",
   "isMunicipal": false,
   "isActive": true,
-  "lastUpdate": "2025-08-14T00:00:00.000Z",
+  "lastUpdate": "2026-12-01T00:00:00.000Z",
   "socials": [
     {
       "type": "facebook",
@@ -30,7 +29,7 @@
     }
   ],
   "sitemap": {
-    "lastmod": "2025-08-14T00:00:00.000Z",
+    "lastmod": "2026-12-01T00:00:00.000Z",
     "changefreq": "monthly",
     "priority": 0.5
   }

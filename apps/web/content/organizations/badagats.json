@@ -9,7 +9,7 @@
   "region": "barcelones",
   "province": "barcelona",
   "description": "Badagats és una associació sense ànim de lucre, amb més de 300 gats, l'objectiu dels quals és ajudar, acollir i millorar la qualitat de vida dels gats abandonats i del carrer. Volem donar a conèixer els nostres gats i aconseguir adopcions responsables. A més de seguir amb la nostra tasca de rescatar, cuidar i esterilitzar.",
-  "adoptAnimalsURL": "https://badagats.org/listado",
+  "adoptAnimalsURL": "https://www.instagram.com/badagats",
   "animalFocus": "cats",
   "associativeInscriptionNumber": "30006",
   "dateOfInscription": "2005-01-25T00:00:00.000Z",
@@ -17,15 +17,19 @@
   "municipalityInscription": "Badalona",
   "isMunicipal": false,
   "isActive": true,
-  "lastUpdate": "2026-04-03T00:00:00.000Z",
+  "lastUpdate": "2026-12-01T00:00:00.000Z",
   "socials": [
+    {
+      "type": "instagram",
+      "url": "https://www.instagram.com/badagats"
+    },
     {
       "type": "facebook",
       "url": "https://www.facebook.com/Badagats"
     }
   ],
   "sitemap": {
-    "lastmod": "2026-04-03T00:00:00.000Z",
+    "lastmod": "2026-12-01T00:00:00.000Z",
     "changefreq": "monthly",
     "priority": 0.5
   }

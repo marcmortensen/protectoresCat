@@ -5,7 +5,6 @@
   "shortName": "Adoptagat",
   "logo": "https://d1kvlp4er3agpe.cloudfront.net/resources/images/users/9/2/3/0/1/uxsqao2zrw.jpg",
   "contactEmail": "adoptagat@hotmail.com",
-  "whatsAppPhone": "673038177",
   "region": "anoia",
   "province": "barcelona",
   "description": "El nostre objectiu és millorar la qualitat de vida dels gats abandonats al carrer: Alimentar-los, donar-los assistència veterinària, esterilitzar-los, vacunar-los... cercar adoptants o cases d'acollida per a ells La nostra tasca requereix voluntaris però també recursos econòmics per pagar pinso i veterinari. Qualsevol ajuda ens pot servir per SALVARLOS Tots els voluntaris treballem de forma altruista. Associació registrada al Departament d'Entitats Jurídiques (Generalitat).",
@@ -17,7 +16,7 @@
   "municipalityInscription": "Igualada",
   "isMunicipal": false,
   "isActive": true,
-  "lastUpdate": "2026-02-10T00:00:00.000Z",
+  "lastUpdate": "2026-12-01T00:00:00.000Z",
   "socials": [
     {
       "type": "instagram",
@@ -29,7 +28,7 @@
     }
   ],
   "sitemap": {
-    "lastmod": "2026-02-10T00:00:00.000Z",
+    "lastmod": "2026-12-01T00:00:00.000Z",
     "changefreq": "monthly",
     "priority": 0.5
   }

@@ -3,6 +3,7 @@
   "slug": "amor-animal",
   "name": "Associació Amor Animal",
   "shortName": "Amor Animal",
+  "whatsAppPhone": "613500095",
   "region": "tarragones",
   "province": "tarragona",
   "description": "Associació creada per a la protecció i benestar de la fauna urbana de la Pobla de Mafumet. Gestionem de forma ètica el control de colònies felines mitjançant el mètode CER, així com el rescat dels animals (gats, gossos i fures) perduts, abandonats, malalts o que corrin perill al carrer, per difondre i promocionar una adopció responsable.",
@@ -14,7 +15,7 @@
   "municipalityInscription": "la Pobla de Mafumet",
   "isMunicipal": false,
   "isActive": true,
-  "lastUpdate": "2025-10-05T00:00:00.000Z",
+  "lastUpdate": "2026-12-01T00:00:00.000Z",
   "socials": [
     {
       "type": "instagram",
@@ -26,7 +27,7 @@
     }
   ],
   "sitemap": {
-    "lastmod": "2025-10-05T00:00:00.000Z",
+    "lastmod": "2026-12-01T00:00:00.000Z",
     "changefreq": "monthly",
     "priority": 0.5
   }

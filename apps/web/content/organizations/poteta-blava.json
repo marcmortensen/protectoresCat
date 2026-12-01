@@ -4,10 +4,11 @@
   "name": "Associació Poteta Blava",
   "shortName": "Poteta Blava",
   "contactEmail": "potetablava@gmail.com",
+  "website": "https://www.potetablava.com",
   "region": "baix-llobregat",
   "province": "barcelona",
   "description": "Aquest projecte neix de la il·lusió d'un grup de voluntaris de colònies felines. Mancant una protectora que vetlli pels drets dels nostres animals, decidim crear una associació per millorar la seva qualitat de vida. No rebem cap mena de subvenció, així que necessitem la vostra ajuda per seguir salvant vides, alimentant amb pinso de qualitat, oferint atenció veterinària i buscant famílies per a gats que necessiten la calor d'una llar.",
-  "adoptAnimalsURL": "https://www.instagram.com/queremos_protectora_prat/",
+  "adoptAnimalsURL": "https://www.instagram.com/potetablava",
   "animalFocus": "cats",
   "associativeInscriptionNumber": "73947",
   "dateOfInscription": "2023-10-19T00:00:00.000Z",
@@ -15,7 +16,7 @@
   "municipalityInscription": "el Prat de Llobregat",
   "isMunicipal": false,
   "isActive": true,
-  "lastUpdate": "2025-08-16T00:00:00.000Z",
+  "lastUpdate": "2026-12-01T00:00:00.000Z",
   "socials": [
     {
       "type": "facebook",
@@ -23,15 +24,11 @@
     },
     {
       "type": "instagram",
-      "url": "https://www.instagram.com/queremos_protectora_prat/"
-    },
-    {
-      "type": "tiktok",
-      "url": "https://www.tiktok.com/@potetablava"
+      "url": "https://www.instagram.com/potetablava"
     }
   ],
   "sitemap": {
-    "lastmod": "2025-08-16T00:00:00.000Z",
+    "lastmod": "2026-12-01T00:00:00.000Z",
     "changefreq": "monthly",
     "priority": 0.5
   }

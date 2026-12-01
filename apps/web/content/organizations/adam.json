@@ -19,19 +19,19 @@
   "municipalityInscription": "el Masnou",
   "isMunicipal": false,
   "isActive": true,
-  "lastUpdate": "2025-10-31T00:00:00.000Z",
+  "lastUpdate": "2026-11-30T00:00:00.000Z",
   "socials": [
-    {
-      "type": "facebook",
-      "url": "https://www.facebook.com/AssociacioEnDefensaDelsAnimalsDelMasnou"
-    },
     {
       "type": "instagram",
       "url": "https://www.instagram.com/adamprotectora"
+    },
+    {
+      "type": "facebook",
+      "url": "https://www.facebook.com/AssociacioEnDefensaDelsAnimalsDelMasnou"
     }
   ],
   "sitemap": {
-    "lastmod": "2025-10-31T00:00:00.000Z",
+    "lastmod": "2026-11-30T00:00:00.000Z",
     "changefreq": "monthly",
     "priority": 0.5
   }

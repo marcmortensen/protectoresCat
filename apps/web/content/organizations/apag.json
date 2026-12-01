@@ -5,7 +5,6 @@
   "shortName": "APAG",
   "logo": "https://i0.wp.com/protectoragranollers.org/wp-content/uploads/2024/06/logo-apag.webp",
   "contactEmail": "info@protectoragranollers.org",
-  "whatsAppPhone": "675643755",
   "contactPhone": "938402777",
   "website": "https://protectoragranollers.org",
   "region": "valles-oriental",
@@ -27,7 +26,7 @@
   "municipalityInscription": "Granollers",
   "isMunicipal": false,
   "isActive": true,
-  "lastUpdate": "2025-10-30T00:00:00.000Z",
+  "lastUpdate": "2026-12-01T00:00:00.000Z",
   "enabledLogoUsage": true,
   "socials": [
     {
@@ -40,7 +39,7 @@
     }
   ],
   "sitemap": {
-    "lastmod": "2025-10-30T00:00:00.000Z",
+    "lastmod": "2026-12-01T00:00:00.000Z",
     "changefreq": "monthly",
     "priority": 0.5
   }

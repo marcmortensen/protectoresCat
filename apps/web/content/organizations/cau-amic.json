@@ -4,12 +4,13 @@
   "name": "Associació Protectora d'Animals El Cau Amic",
   "shortName": "El Cau Amic",
   "logo": "https://www.cauamic.cat/wp-content/uploads/2024/01/Logo-Cau-Prote-Quadrat.png",
-  "contactEmail": "info@cauamic.cat",
+  "contactEmail": "adopcions@cauamic.cat",
+  "contactPhone": "637508428",
   "website": "https://www.cauamic.cat",
   "region": "valles-occidental",
   "province": "barcelona",
   "description": "El CAU AMIC és una associació, grup d’amics dels animals, que voluntàriament i de forma altruista dóna auxili i acollida temporal a animals que ho necessiten. Som l’Associació Protectora, que rescatem i cuidem gats, gossos i altres animals abandonats a Sant Cugat del Vallès, Mira-sol, La Floresta, Valldoreix i Les Planes. El Cau Amic és el seu refugi. Els estimem, els passegem, els cuidem i els reeduquem per a que puguin tenir una segona oportunitat en una bona família",
-  "adoptAnimalsURL": "https://www.cauamic.cat/adopcions/gossos/",
+  "adoptAnimalsURL": "https://cauamic.cat/adopcions/",
   "animalFocus": "cats&dogs",
   "associativeInscriptionNumber": "18367",
   "dateOfInscription": "1996-07-16T00:00:00.000Z",
@@ -17,7 +18,7 @@
   "municipalityInscription": "Sant Cugat del Vallès",
   "isMunicipal": false,
   "isActive": true,
-  "lastUpdate": "2025-10-30T00:00:00.000Z",
+  "lastUpdate": "2026-11-30T00:00:00.000Z",
   "socials": [
     {
       "type": "instagram",
@@ -26,10 +27,14 @@
     {
       "type": "facebook",
       "url": "https://www.facebook.com/cauamicsantcugat/"
+    },
+    {
+      "type": "tiktok",
+      "url": "https://www.tiktok.com/@elcauamic"
     }
   ],
   "sitemap": {
-    "lastmod": "2025-10-30T00:00:00.000Z",
+    "lastmod": "2026-11-30T00:00:00.000Z",
     "changefreq": "monthly",
     "priority": 0.5
   }

@@ -3,7 +3,6 @@
   "slug": "progat-sant-boi",
   "name": "Associació Progat Sant Boi",
   "shortName": "Progat Sant Boi",
-  "logo": "https://d1kvlp4er3agpe.cloudfront.net/resources/images/groups/1/5/9/2/2/a6recx9rmw.jpg",
   "contactEmail": "progatssantboi@gmail.com",
   "region": "baix-llobregat",
   "province": "barcelona",
@@ -16,7 +15,7 @@
   "municipalityInscription": "Sant Boi de Llobregat",
   "isMunicipal": false,
   "isActive": true,
-  "lastUpdate": "2026-04-03T00:00:00.000Z",
+  "lastUpdate": "2026-12-01T00:00:00.000Z",
   "enabledLogoUsage": true,
   "socials": [
     {
@@ -29,7 +28,7 @@
     }
   ],
   "sitemap": {
-    "lastmod": "2026-04-03T00:00:00.000Z",
+    "lastmod": "2026-12-01T00:00:00.000Z",
     "changefreq": "monthly",
     "priority": 0.5
   }

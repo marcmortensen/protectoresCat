@@ -3,7 +3,6 @@
   "slug": "calma-felina",
   "name": "Associació Calma Felina",
   "shortName": "Calma Felina",
-  "logo": "https://static.wixstatic.com/media/1a436e_e6195f60f5c5452080f5fc7cf3c81cd9~mv2.jpg",
   "contactEmail": "calmafelina@gmail.com",
   "whatsAppPhone": "653362761",
   "website": "https://calmafelina.wixsite.com/calma-felina",
@@ -18,7 +17,7 @@
   "municipalityInscription": "Olivella",
   "isMunicipal": false,
   "isActive": true,
-  "lastUpdate": "2025-09-30T00:00:00.000Z",
+  "lastUpdate": "2026-12-01T00:00:00.000Z",
   "enabledLogoUsage": true,
   "socials": [
     {
@@ -31,7 +30,7 @@
     }
   ],
   "sitemap": {
-    "lastmod": "2025-09-30T00:00:00.000Z",
+    "lastmod": "2026-12-01T00:00:00.000Z",
     "changefreq": "monthly",
     "priority": 0.5
   }
