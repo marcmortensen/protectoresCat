@@ -9859,8 +9859,36 @@
       "municipality": "Girona",
       "isMunicipal": false,
       "lastUpdate": "2026-12-01T00:00:00.000Z"
+    },
+    {
+      "id": "dc72477a",
+      "slug": "vataradell",
+      "name": "Associació Animalista Veu Animal de Taradell",
+      "shortName": "Veu Animal de Taradell",
+      "contactEmail": "vanimaltaradell@gmail.com",
+      "region": "osona",
+      "province": "barcelona",
+      "description": "Associació d'animals sense ànim de lucre, nascuda a Taradell i destinada a millorar al benestar animal i la convivència. Controlem colònies de gats de carrer, els hi oferim bons refugis, cuidem la seva salut i els hi busquem cases d'adopció.\nTambé lluitem per una bona recollida i identificació d'animals perduts en el poble.",
+      "adoptAnimalsURL": "https://www.instagram.com/vataradell",
+      "animalFocus": "cats",
+      "associativeInscriptionNumber": "64568",
+      "dateOfInscription": "2018-11-27T00:00:00.000Z",
+      "municipality": "Taradell",
+      "municipalityInscription": "Taradell",
+      "isMunicipal": false,
+      "lastUpdate": "2026-12-02T00:00:00.000Z",
+      "socials": [
+        {
+          "type": "instagram",
+          "url": "https://www.instagram.com/vanimaltaradell/"
+        },
+        {
+          "type": "facebook",
+          "url": "https://www.facebook.com/groups/922492944607628"
+        }
+      ]
     }
   ],
-  "total": 328,
-  "generatedAt": "2026-12-01T15:38:41.055Z"
+  "total": 329,
+  "generatedAt": "2026-12-02T09:29:26.967Z"
 }
