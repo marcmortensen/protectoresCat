@@ -106,7 +106,7 @@
       "website": "https://www.galgos112.es",
       "region": "baix-emporda",
       "province": "girona",
-      "description": "L'associació Galgos 112 (Associació Protectora de Llebrers Galgos 112) va ser creada el 13 d'abril del 2008 a Sant Feliu de Guíxols (Girona), per un grup de persones amb una finalitat comuna: contribuir al reconeixement dels gossos llebrers, llebrers i podencs, com a animals de companyia a Espanya i al món. Galgos 112 està formada per un grup de persones, totes voluntàries, que tenim una finalitat comuna: donar a conèixer al món la realitat dels gossos llebrers, llebrers i podencs, a Espanya alhora que canviem aquesta situació. Els anys d'experiència ens han mostrat que la solució a la sobreexplotació i el maltractament que pateixen els gossos de caça en general i els llebrers i podencs en particular, no se solucionarà si no canvia la mentalitat de les moltes persones que encara els veuen com a simples eines . Perquè aquest canvi succeeixi cal tenir un bon cos normatiu, que ha de ser degudament aplicat, així com aprofundir en l'educació de la nostra societat. A Galgos 112 centrem part important del nostre esforç en assolir aquest canvi. L'associació ha anat incrementant la seva presència al territori amb el pas del temps. Als seus inicis Galgos 112 comptava amb voluntaris a Girona, Barcelona, València, i Sevilla. A dia d'avui hi ha delegacions a tots aquests llocs més Tarragona, Castelló, Alacant, Màlaga, Saragossa, La Rioja, Navarra, Cantàbria, Astúries, la Corunya, Pontevedra i Suïssa. A més col·labora de forma assídua amb Holanda, Bèlgica i França",
+      "description": "L'associació Galgos 112 (Associació Protectora de Llebrers Galgos 112) va ser creada el 13 d'abril del 2008 a Sant Feliu de Guíxols (Girona), per un grup de persones amb una finalitat comuna: contribuir al reconeixement dels gossos llebrers, llebrers i podencs, com a animals de companyia a Espanya i al món. Galgos 112 està formada per un grup de persones, totes voluntàries, que tenim una finalitat comuna: donar a conèixer al món la realitat dels gossos llebrers, llebrers i podencs, a Espanya alhora que canviem aquesta situació. Els anys d'experiència ens han mostrat que la solució a la sobreexplotació i el maltractament que pateixen els gossos de caça en general i els llebrers i podencs en particular, no se solucionarà si no canvia la mentalitat de les moltes persones que encara els veuen com a simples eines . Perquè aquest canvi succeeixi cal tenir un bon cos normatiu, que ha de ser degudament aplicat, així com aprofundir en l'educació de la nostra societat. A Galgos 112 centrem part important del nostre esforç en assolir aquest canvi. L'associació ha anat incrementant la seva presència al territori amb el pas del temps. Als seus inicis Galgos 112 comptava amb voluntaris a Girona, Barcelona, València, i Sevilla. A dia d'avui hi ha delegacions a tots aquests llocs més Tarragona, Castelló, Alacant, Màlaga, Saragossa, La Rioja, Navarra, Cantàbria, Astúries, la Corunya, Pontevedra i Suïssa. A més col·labora de forma assídua amb Holanda, Bèlgica i França.",
       "adoptAnimalsURL": "https://www.galgos112.es/lang-es/pag/adopta/",
       "animalFocus": "dogs",
       "associativeInscriptionNumber": "36861",
@@ -188,34 +188,6 @@
       ]
     },
     {
-      "id": "ce373933",
-      "slug": "terra-viva",
-      "name": "Terra viva Associació Protectora Animals Garrotxa",
-      "shortName": "Terra viva",
-      "contactEmail": "protectoraterraviva@gmail.com",
-      "region": "garrotxa",
-      "province": "girona",
-      "description": "Som una associació sense ànim de lucre creada amb la finalitat de promoure l'adopció d'animals, en especial els animals de la comarca de la Garrotxa. També promoure l'identificació i l'esterilització dels animals de companyia per a reduir el nombre d'abandonaments com a conseqüència de les cadelledes indesitjades. Entre els nostres objectius hi ha la creació de campanyes i projectes per promoure l'adopció, conscienciar a la població sobre l'abandonament, l'esterilització i l'identificació dels animals de companyia, així com projectes d'àmbit social i terapèutic. Si vols col·laborar amb nosaltres no dubtis en contactar-nos! Necessitem voluntaris per a difondre els animals en adopció, cases d'acollida per a cadells que necessitin biberó, animals malalts mentre es recuperen i tots aquells animals que pel motiu que sigui no poden estar al Centre (animals vells, malalts crònics, gats, animals exòtics...).",
-      "adoptAnimalsURL": "https://www.facebook.com/protectoraterraviva/",
-      "animalFocus": "cats&dogs",
-      "associativeInscriptionNumber": "46344",
-      "dateOfInscription": "2011-11-24T00:00:00.000Z",
-      "municipality": "Olot",
-      "municipalityInscription": "Olot",
-      "isMunicipal": false,
-      "lastUpdate": "2026-11-30T00:00:00.000Z",
-      "socials": [
-        {
-          "type": "facebook",
-          "url": "https://www.facebook.com/protectoraterraviva/"
-        },
-        {
-          "type": "instagram",
-          "url": "https://www.instagram.com/terraviva_protectora_garrotxa/"
-        }
-      ]
-    },
-    {
       "id": "54500e86",
       "slug": "refugi-ripolles",
       "name": "Refugi d'Animals del Ripollés",
@@ -292,7 +264,6 @@
       "slug": "ccae",
       "name": "Centre Comarcal de protecció i adopció d'animals de companyia a l’Alt Empordà",
       "shortName": "CCAE",
-      "contactEmail": "mambient.ccae@ddgi.es",
       "contactPhone": "972503088",
       "website": "https://cuidam.mediambient-altemporda.org",
       "region": "alt-emporda",
@@ -381,6 +352,10 @@
         {
           "type": "instagram",
           "url": "https://www.instagram.com/anxovapeluda"
+        },
+        {
+          "type": "tiktok",
+          "url": "https://www.tiktok.com/@anxovapeluda"
         }
       ]
     },
@@ -2305,6 +2280,7 @@
       "slug": "bgig",
       "name": "Associació Barcelona Gat i Gos",
       "shortName": "BGiG",
+      "contactEmail": "infogats@barcelonagatigos.org",
       "website": "https://barcelonagatigos.org",
       "region": "barcelones",
       "province": "barcelona",
@@ -2316,7 +2292,7 @@
       "municipality": "Barcelona",
       "municipalityInscription": "Barcelona",
       "isMunicipal": false,
-      "lastUpdate": "2026-12-01T00:00:00.000Z",
+      "lastUpdate": "2026-12-02T00:00:00.000Z",
       "socials": [
         {
           "type": "instagram",
@@ -9889,6 +9865,6 @@
       ]
     }
   ],
-  "total": 329,
-  "generatedAt": "2026-12-02T09:29:26.967Z"
+  "total": 328,
+  "generatedAt": "2026-12-02T14:38:00.415Z"
 }

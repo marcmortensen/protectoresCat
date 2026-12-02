@@ -116,7 +116,7 @@ export const organizations: Organization[] = [
     region: 'baix-emporda',
     province: 'girona',
     adoptAnimalsURL: 'https://www.galgos112.es/lang-es/pag/adopta/',
-    description: `L'associació Galgos 112 (Associació Protectora de Llebrers Galgos 112) va ser creada el 13 d'abril del 2008 a Sant Feliu de Guíxols (Girona), per un grup de persones amb una finalitat comuna: contribuir al reconeixement dels gossos llebrers, llebrers i podencs, com a animals de companyia a Espanya i al món. Galgos 112 està formada per un grup de persones, totes voluntàries, que tenim una finalitat comuna: donar a conèixer al món la realitat dels gossos llebrers, llebrers i podencs, a Espanya alhora que canviem aquesta situació. Els anys d'experiència ens han mostrat que la solució a la sobreexplotació i el maltractament que pateixen els gossos de caça en general i els llebrers i podencs en particular, no se solucionarà si no canvia la mentalitat de les moltes persones que encara els veuen com a simples eines . Perquè aquest canvi succeeixi cal tenir un bon cos normatiu, que ha de ser degudament aplicat, així com aprofundir en l'educació de la nostra societat. A Galgos 112 centrem part important del nostre esforç en assolir aquest canvi. L'associació ha anat incrementant la seva presència al territori amb el pas del temps. Als seus inicis Galgos 112 comptava amb voluntaris a Girona, Barcelona, València, i Sevilla. A dia d'avui hi ha delegacions a tots aquests llocs més Tarragona, Castelló, Alacant, Màlaga, Saragossa, La Rioja, Navarra, Cantàbria, Astúries, la Corunya, Pontevedra i Suïssa. A més col·labora de forma assídua amb Holanda, Bèlgica i França`,
+    description: `L'associació Galgos 112 (Associació Protectora de Llebrers Galgos 112) va ser creada el 13 d'abril del 2008 a Sant Feliu de Guíxols (Girona), per un grup de persones amb una finalitat comuna: contribuir al reconeixement dels gossos llebrers, llebrers i podencs, com a animals de companyia a Espanya i al món. Galgos 112 està formada per un grup de persones, totes voluntàries, que tenim una finalitat comuna: donar a conèixer al món la realitat dels gossos llebrers, llebrers i podencs, a Espanya alhora que canviem aquesta situació. Els anys d'experiència ens han mostrat que la solució a la sobreexplotació i el maltractament que pateixen els gossos de caça en general i els llebrers i podencs en particular, no se solucionarà si no canvia la mentalitat de les moltes persones que encara els veuen com a simples eines . Perquè aquest canvi succeeixi cal tenir un bon cos normatiu, que ha de ser degudament aplicat, així com aprofundir en l'educació de la nostra societat. A Galgos 112 centrem part important del nostre esforç en assolir aquest canvi. L'associació ha anat incrementant la seva presència al territori amb el pas del temps. Als seus inicis Galgos 112 comptava amb voluntaris a Girona, Barcelona, València, i Sevilla. A dia d'avui hi ha delegacions a tots aquests llocs més Tarragona, Castelló, Alacant, Màlaga, Saragossa, La Rioja, Navarra, Cantàbria, Astúries, la Corunya, Pontevedra i Suïssa. A més col·labora de forma assídua amb Holanda, Bèlgica i França.`,
     animalFocus: 'dogs',
     associativeInscriptionNumber: '36861',
     shelter: undefined,
@@ -225,7 +225,7 @@ export const organizations: Organization[] = [
     municipalityInscription: 'Olot',
     municipality: 'Olot',
     isMunicipal: false,
-    isActive: true,
+    isActive: false,
     lastUpdate: '2026-11-30T00:00:00.000Z',
     dateOfInscription: '2011-11-24T00:00:00.000Z',
     socials: [
@@ -324,7 +324,6 @@ export const organizations: Organization[] = [
     slug: 'ccae',
     name: "Centre Comarcal de protecció i adopció d'animals de companyia a l’Alt Empordà",
     shortName: 'CCAE',
-    contactEmail: 'mambient.ccae@ddgi.es',
     contactPhone: '972503088',
     logo: 'https://cuidam.mediambient-altemporda.org/App_Themes/Animals/Images/Disseny/logoCabecera.png',
     website: 'https://cuidam.mediambient-altemporda.org',
@@ -430,6 +429,10 @@ export const organizations: Organization[] = [
       {
         type: 'instagram',
         url: 'https://www.instagram.com/anxovapeluda',
+      },
+      {
+        type: 'tiktok',
+        url: 'https://www.tiktok.com/@anxovapeluda',
       },
     ],
     enabledLogoUsage: undefined,
@@ -2654,6 +2657,7 @@ export const organizations: Organization[] = [
     province: 'barcelona',
     municipalityInscription: `Barcelona`,
     municipality: `Barcelona`,
+    contactEmail: 'infogats@barcelonagatigos.org',
     socials: [
       {
         type: 'instagram',
@@ -2672,7 +2676,7 @@ export const organizations: Organization[] = [
     description: `Som una associació dedicada de manera gairebé exclusiva a cura del gat urbà. Comptem amb un refugi felí on hi ha els gats mentre es busquen adoptants, cases d'acollida i ens ocupem de controlar diverses colònies felines a Barcelona.`,
     isActive: true,
     isMunicipal: false,
-    lastUpdate: '2026-12-01T00:00:00.000Z',
+    lastUpdate: '2026-12-02T00:00:00.000Z',
     logo: 'https://barcelonagatigos.org/wp-content/uploads/2021/05/BCN-GG-logo-GRANDE-600x357.png',
     website: 'https://barcelonagatigos.org',
     adoptAnimalsURL: 'https://barcelonagatigos.org/adoptar/?lang=ca',
@@ -11013,6 +11017,7 @@ export const organizations: Organization[] = [
         url: 'https://www.facebook.com/GatsSantandreudelabarca',
       },
     ],
+    enabledLogoUsage: undefined,
   },
   {
     id: '9c8c5606',
@@ -11222,6 +11227,7 @@ export const organizations: Organization[] = [
         url: 'https://www.instagram.com/vnggats/',
       },
     ],
+    enabledLogoUsage: undefined,
   },
   {
     id: '796cbc37',
@@ -11260,6 +11266,7 @@ export const organizations: Organization[] = [
         url: 'https://www.tiktok.com/@soscanicat',
       },
     ],
+    enabledLogoUsage: undefined,
   },
   {
     id: '5b0608c5',
@@ -11323,6 +11330,7 @@ export const organizations: Organization[] = [
         url: 'https://www.facebook.com/elsbonsgats',
       },
     ],
+    enabledLogoUsage: undefined,
   },
   {
     id: '800dedee',
@@ -11359,6 +11367,7 @@ export const organizations: Organization[] = [
         phone: '639382585',
       },
     ],
+    enabledLogoUsage: undefined,
   },
   {
     id: '68a400bb',
@@ -11385,6 +11394,7 @@ export const organizations: Organization[] = [
         phone: '655935560',
       },
     ],
+    enabledLogoUsage: undefined,
   },
   {
     id: 'dc72477a',
@@ -11415,5 +11425,6 @@ També lluitem per una bona recollida i identificació d'animals perduts en el p
         url: 'https://www.facebook.com/groups/922492944607628',
       },
     ],
+    enabledLogoUsage: undefined,
   },
 ];
