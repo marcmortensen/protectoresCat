@@ -597,7 +597,7 @@ export const organizations: Organization[] = [
         url: 'https://www.instagram.com/assoc.pelsanimalsdelpirineu/',
       },
     ],
-    enabledLogoUsage: undefined,
+    enabledLogoUsage: true,
   },
   {
     id: '7b891d3c',
