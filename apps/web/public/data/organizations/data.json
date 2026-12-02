@@ -9313,7 +9313,6 @@
       "slug": "progat-barbera",
       "name": "Progat Barberà, Associació per la Protecció i Esterilització del Gat Urbà de Carrer",
       "shortName": "Progat Barberà",
-      "contactEmail": "progatbarbera@hotmail.es",
       "whatsAppPhone": "615236659",
       "contactPhone": "615236659",
       "website": "https://progatbarbera.org",
@@ -9782,7 +9781,6 @@
       "slug": "adopta-pla-de-lestany",
       "name": "Adopta Pla de l'Estany",
       "shortName": "Adopta Pla de l'Estany",
-      "contactEmail": "recollidaanimals@gmail.com",
       "whatsAppPhone": "639382585",
       "contactPhone": "639382585",
       "website": "https://adoptaplaestany.cat/",
@@ -9817,7 +9815,7 @@
       "slug": "la-devesa",
       "name": "Residència canina La Devesa",
       "shortName": "Residència canina La Devesa",
-      "contactEmail": "serveiszoologicsladevesa@gmaill.com",
+      "contactEmail": "serveiszoologicsladevesa@gmail.com",
       "website": "https://www.residenciacaninaladevesa.com/",
       "region": "girones",
       "province": "girona",
@@ -9866,5 +9864,5 @@
     }
   ],
   "total": 328,
-  "generatedAt": "2026-12-02T14:38:00.415Z"
+  "generatedAt": "2026-12-02T14:49:33.836Z"
 }
