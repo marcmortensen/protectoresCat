@@ -3433,7 +3433,7 @@ export const organizations: Organization[] = [
     adoptAnimalsURL: 'https://www.adana.cat/category/featured/gos-en-adopcio/',
     associativeInscriptionNumber: '24787',
     dateOfInscription: '2001-05-14T00:00:00.000Z',
-    enabledLogoUsage: undefined,
+    enabledLogoUsage: true,
   },
   {
     id: 'e85dc493',
@@ -4527,7 +4527,7 @@ export const organizations: Organization[] = [
     adoptAnimalsURL: 'https://www.instagram.com/progatcatalunya/',
     associativeInscriptionNumber: '20860',
     dateOfInscription: '1998-06-18T00:00:00.000Z',
-    enabledLogoUsage: undefined,
+    enabledLogoUsage: true,
   },
   {
     id: '3fe652ea',
@@ -8369,7 +8369,7 @@ export const organizations: Organization[] = [
         url: 'https://www.facebook.com/ADYLASANTFOST',
       },
     ],
-    enabledLogoUsage: undefined,
+    enabledLogoUsage: true,
   },
   {
     id: 'd2df4316',
@@ -9578,7 +9578,7 @@ export const organizations: Organization[] = [
         url: 'https://www.facebook.com/profile.php?id=61551537513912',
       },
     ],
-    enabledLogoUsage: undefined,
+    enabledLogoUsage: true,
   },
   {
     id: 'b600472f',
@@ -9841,7 +9841,7 @@ export const organizations: Organization[] = [
         url: 'https://x.com/torrecatsocial',
       },
     ],
-    enabledLogoUsage: undefined,
+    enabledLogoUsage: true,
   },
   {
     id: 'a3be23d2',
@@ -10488,7 +10488,7 @@ export const organizations: Organization[] = [
         url: 'https://www.facebook.com/pelutsvilanovadelvalles/',
       },
     ],
-    enabledLogoUsage: undefined,
+    enabledLogoUsage: true,
   },
   {
     id: 'bc096da3',
@@ -10755,8 +10755,6 @@ export const organizations: Organization[] = [
     municipalityInscription: `Gavà`,
     municipality: `Gavà`,
     contactEmail: 'info.gavagats@gmail.com',
-    whatsAppPhone: '624627224',
-    contactPhone: '624627224',
     website: 'https://gavagats.com',
     description: `Gavà Gats (GVG), és una associació sense ànim de lucre en què ens encarreguem de dignificar la vida dels gats comunitaris mitjançant la creació de colònies felines. Per això utilitzem el mètode CER (Captura/Esterilització/Retorn) reconegut internacionalment com el més humanitari i eficaç per al control de colònies de gat i impulsat per l'Ajuntament de Gavà.`,
     isActive: true,
@@ -10780,7 +10778,7 @@ export const organizations: Organization[] = [
         url: 'https://www.tiktok.com/@gavagats2',
       },
     ],
-    enabledLogoUsage: undefined,
+    enabledLogoUsage: true,
   },
   {
     id: '035d3214',

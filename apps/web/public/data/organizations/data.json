@@ -9279,8 +9279,6 @@
       "name": "Associació Gavà Gats",
       "shortName": "GVG",
       "contactEmail": "info.gavagats@gmail.com",
-      "whatsAppPhone": "624627224",
-      "contactPhone": "624627224",
       "website": "https://gavagats.com",
       "region": "baix-llobregat",
       "province": "barcelona",
@@ -9864,5 +9862,5 @@
     }
   ],
   "total": 328,
-  "generatedAt": "2026-12-02T15:22:19.468Z"
+  "generatedAt": "2026-12-03T08:23:36.495Z"
 }

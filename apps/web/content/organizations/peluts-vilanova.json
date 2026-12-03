@@ -17,6 +17,7 @@
   "isMunicipal": false,
   "isActive": true,
   "lastUpdate": "2026-12-01T00:00:00.000Z",
+  "enabledLogoUsage": true,
   "socials": [
     {
       "type": "instagram",
