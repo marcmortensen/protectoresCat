@@ -7745,7 +7745,7 @@ export const organizations: Organization[] = [
     description: `Som una associació local sense ànim de lucre, la nostra fi és tenir cura dels animals abandonats i dels que viuen al carrer al nostre municipi. Alimentem i cuidem vàries colònies de gats ferals i estem aplicant el mètode CER ( Captura, Esterilització i Retorn )`,
     isActive: true,
     isMunicipal: false,
-    lastUpdate: '2026-12-01T00:00:00.000Z',
+    lastUpdate: '2026-12-03T00:00:00.000Z',
     logo: undefined,
     website: undefined,
     adoptAnimalsURL: 'https://www.instagram.com/associacio_vimbodipets/',
