@@ -433,14 +433,14 @@ useSchemaOrg([
 
         <dt class="font-semibold">Descripció:</dt>
         <dd class="ml-2 text-gray-700 dark:text-gray-200 flex flex-col gap-2">
+          <p>
+            {{ org.description }}
+          </p>
           <p v-if="org.associativeInscriptionNumber">
             Entitat legal jurídica registrada al Registre d'entitats de
             Catalunya amb número {{ org.associativeInscriptionNumber }} a
             {{ org.municipalityInscription }} el
             {{ formatFullDate(new Date(org.dateOfInscription!)) }}.
-          </p>
-          <p>
-            {{ org.description }}
           </p>
         </dd>
         <div v-if="org.idZoologicalNucleus && showidZoologicalNucleus">

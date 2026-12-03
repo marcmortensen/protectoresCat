@@ -404,7 +404,7 @@
       "municipality": "l'Escala",
       "municipalityInscription": "l'Escala",
       "isMunicipal": false,
-      "lastUpdate": "2026-11-30T00:00:00.000Z",
+      "lastUpdate": "2026-12-03T00:00:00.000Z",
       "socials": [
         {
           "type": "facebook",
@@ -4762,7 +4762,7 @@
       "website": "https://www.degats.org",
       "region": "barcelones",
       "province": "barcelona",
-      "description": "Som una associació formada per voluntaris que volen aquests petits éssers que un dia es van colar a les nostres vides. Ajudem a alimentar i controlar colònies de gats a Barcelona, rescatant i donant en adopció cadells i gats adults abandonats. Volem conscienciar sobre el respecte i la tinença responsable com a únic camí per solucionar la dramàtica situació dels gats sense llar. Tu pots formar-ne part, anima't.",
+      "description": "Degats som una associació sense ànim de lucre que treballa al districte de Sant Andreu de Barcelona, centrada principalment en la cura ètica de les colònies felines mitjançant el mètode CER (Captura, Esterilització i Retorn), l'alimentació diària i l'atenció veterinària. Fruit d'aquesta tasca, rescatem i acollim gats abandonats, sociables o especialment vulnerables que no poden sobreviure al carrer. Gràcies al nostres equip de voluntariat i les cases d'acollida, oferim atenció veterinària i rehabilitació física i emocional per garantir que cada animal trobi una llar definitiva i segura.",
       "adoptAnimalsURL": "https://www.degats.org/adopta/",
       "animalFocus": "cats",
       "associativeInscriptionNumber": "44576",
@@ -4770,7 +4770,7 @@
       "municipality": "Barcelona",
       "municipalityInscription": "Barcelona",
       "isMunicipal": false,
-      "lastUpdate": "2026-12-01T00:00:00.000Z",
+      "lastUpdate": "2026-12-03T00:00:00.000Z",
       "socials": [
         {
           "type": "instagram",
@@ -5731,34 +5731,6 @@
         {
           "type": "facebook",
           "url": "https://www.facebook.com/ProtectoraSar"
-        }
-      ]
-    },
-    {
-      "id": "82ad390f",
-      "slug": "apao",
-      "name": "Associació Protectora d'Animals de l'Ordal",
-      "shortName": "APAO",
-      "website": "https://apaocat.com",
-      "region": "baix-llobregat",
-      "province": "barcelona",
-      "description": "L'associació APAO es crea el 15 de gener del 2010 arran del rescat urgent de 100 gats i 3 gossos que havien de ser desnonats d'un refugi que no reunia permisos ni condicions. En 48 hores trobem una masia de lloguer, adeqüem diversos espais i els traslladem.El nostre principal objectiu és consolidar el refugi que hem creat que està dedicat especialment per a gats, però també al nostre projecte hi ha dedicada una part per a gossos que per la seva edat o minusvalidesa no poden viure en altres refugis on se'ls dóna una atenció especial.",
-      "adoptAnimalsURL": "https://www.instagram.com/apaocatsanctuary/",
-      "animalFocus": "cats",
-      "associativeInscriptionNumber": "41691",
-      "dateOfInscription": "2010-03-08T00:00:00.000Z",
-      "municipality": "Corbera de Llobregat",
-      "municipalityInscription": "Corbera de Llobregat",
-      "isMunicipal": false,
-      "lastUpdate": "2026-12-01T00:00:00.000Z",
-      "socials": [
-        {
-          "type": "facebook",
-          "url": "https://www.facebook.com/apao.cat"
-        },
-        {
-          "type": "instagram",
-          "url": "https://www.instagram.com/apaocatsanctuary/"
         }
       ]
     },
@@ -9762,7 +9734,7 @@
       "municipality": "Albons",
       "municipalityInscription": "Albons",
       "isMunicipal": false,
-      "lastUpdate": "2026-12-01T00:00:00.000Z",
+      "lastUpdate": "2026-12-03T00:00:00.000Z",
       "socials": [
         {
           "type": "instagram",
@@ -9861,6 +9833,6 @@
       ]
     }
   ],
-  "total": 328,
-  "generatedAt": "2026-12-03T08:23:36.495Z"
+  "total": 327,
+  "generatedAt": "2026-12-03T17:40:44.264Z"
 }

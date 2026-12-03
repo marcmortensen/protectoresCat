@@ -489,7 +489,7 @@ export const organizations: Organization[] = [
     municipality: `l'Escala`,
     isMunicipal: false,
     isActive: true,
-    lastUpdate: '2026-11-30T00:00:00.000Z',
+    lastUpdate: '2026-12-03T00:00:00.000Z',
     dateOfInscription: '2008-06-25T00:00:00.000Z',
     socials: [
       {
@@ -497,7 +497,7 @@ export const organizations: Organization[] = [
         url: 'https://www.facebook.com/solgat.lescalaempuries.3',
       },
     ],
-    enabledLogoUsage: undefined,
+    enabledLogoUsage: true,
   },
   {
     id: '5623f263',
@@ -5555,10 +5555,10 @@ export const organizations: Organization[] = [
     municipalityInscription: `Barcelona`,
     municipality: `Barcelona`,
     shelter: undefined,
-    description: `Som una associació formada per voluntaris que volen aquests petits éssers que un dia es van colar a les nostres vides. Ajudem a alimentar i controlar colònies de gats a Barcelona, rescatant i donant en adopció cadells i gats adults abandonats. Volem conscienciar sobre el respecte i la tinença responsable com a únic camí per solucionar la dramàtica situació dels gats sense llar. Tu pots formar-ne part, anima't.`,
+    description: `Degats som una associació sense ànim de lucre que treballa al districte de Sant Andreu de Barcelona, centrada principalment en la cura ètica de les colònies felines mitjançant el mètode CER (Captura, Esterilització i Retorn), l'alimentació diària i l'atenció veterinària. Fruit d'aquesta tasca, rescatem i acollim gats abandonats, sociables o especialment vulnerables que no poden sobreviure al carrer. Gràcies al nostres equip de voluntariat i les cases d'acollida, oferim atenció veterinària i rehabilitació física i emocional per garantir que cada animal trobi una llar definitiva i segura.`,
     isActive: true,
     isMunicipal: false,
-    lastUpdate: '2026-12-01T00:00:00.000Z',
+    lastUpdate: '2026-12-03T00:00:00.000Z',
     logo: 'https://image.jimcdn.com/app/cms/image/transf/dimension=320x10000:format=png/path/s00098bae46f9d585/image/i52cb853bf139e670/version/1644083771/image.png',
     website: 'https://www.degats.org',
     adoptAnimalsURL: 'https://www.degats.org/adopta/',
@@ -5574,7 +5574,7 @@ export const organizations: Organization[] = [
         url: 'https://www.facebook.com/DeGatsBcn/',
       },
     ],
-    enabledLogoUsage: undefined,
+    enabledLogoUsage: true,
   },
   {
     id: 'cdd3b696',
@@ -6706,7 +6706,7 @@ export const organizations: Organization[] = [
     municipality: `Corbera de Llobregat`,
     shelter: undefined,
     description: `L'associació APAO es crea el 15 de gener del 2010 arran del rescat urgent de 100 gats i 3 gossos que havien de ser desnonats d'un refugi que no reunia permisos ni condicions. En 48 hores trobem una masia de lloguer, adeqüem diversos espais i els traslladem.El nostre principal objectiu és consolidar el refugi que hem creat que està dedicat especialment per a gats, però també al nostre projecte hi ha dedicada una part per a gossos que per la seva edat o minusvalidesa no poden viure en altres refugis on se'ls dóna una atenció especial.`,
-    isActive: true,
+    isActive: false, // Stopped adoption activities cats stay there all their life now and they don't take more cats.
     isMunicipal: false,
     lastUpdate: '2026-12-01T00:00:00.000Z',
     logo: 'https://apaocat.com/wp-content/uploads/2020/06/logo-negre-01.png',
@@ -11312,7 +11312,7 @@ export const organizations: Organization[] = [
     isActive: true,
     isMunicipal: false,
     website: 'https://elsbonsgats.wordpress.com',
-    lastUpdate: '2026-12-01T00:00:00.000Z',
+    lastUpdate: '2026-12-03T00:00:00.000Z',
     associativeInscriptionNumber: '56272',
     dateOfInscription: '2015-06-01T00:00:00.000Z',
     adoptAnimalsURL: 'https://www.instagram.com/elsbonsgats/',
@@ -11327,7 +11327,7 @@ export const organizations: Organization[] = [
         url: 'https://www.facebook.com/elsbonsgats',
       },
     ],
-    enabledLogoUsage: undefined,
+    enabledLogoUsage: true,
   },
   {
     id: '800dedee',
