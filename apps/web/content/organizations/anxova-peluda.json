@@ -1,7 +1,7 @@
 {
   "id": "5d982e33",
   "slug": "anxova-peluda",
-  "name": "Associació Protectora d'Animals l'Anxova Peluda",
+  "name": "Fundació Anxova Peluda",
   "shortName": "Anxova Peluda",
   "logo": "https://d1kvlp4er3agpe.cloudfront.net/resources/images/groups/2/0/8/3/0/kdwsj3ab7l.jpg",
   "contactEmail": "hola@anxovapeluda.cat",
@@ -9,15 +9,16 @@
   "region": "alt-emporda",
   "province": "girona",
   "description": "Associació sense ànim de lucre per les necessitats dels gossos maltractats, abandonats i/o perduts. Creada el febrer de l'any 2014.",
-  "adoptAnimalsURL": "https://www.instagram.com/anxovapeluda",
+  "adoptAnimalsURL": "https://www.anxovapeluda.com/adoptar",
   "animalFocus": "cats&dogs",
-  "associativeInscriptionNumber": "55465",
-  "dateOfInscription": "2015-02-09T00:00:00.000Z",
+  "associativeInscriptionNumber": "3502",
+  "dateOfInscription": "2026-01-06T00:00:00.000Z",
   "municipality": "l'Escala",
   "municipalityInscription": "l'Escala",
   "isMunicipal": false,
   "isActive": true,
-  "lastUpdate": "2026-11-30T00:00:00.000Z",
+  "lastUpdate": "2026-12-04T00:00:00.000Z",
+  "enabledLogoUsage": true,
   "socials": [
     {
       "type": "instagram",
@@ -29,7 +30,7 @@
     }
   ],
   "sitemap": {
-    "lastmod": "2026-11-30T00:00:00.000Z",
+    "lastmod": "2026-12-04T00:00:00.000Z",
     "changefreq": "monthly",
     "priority": 0.5
   }
