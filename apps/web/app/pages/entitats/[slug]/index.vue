@@ -425,7 +425,7 @@ useSchemaOrg([
           <dd>
             <a
               class="text-gray-700 dark:text-gray-200 hover:text-primary"
-              :href="`mailto:${org.contactEmail}&body=${encodeURIComponent(`
+              :href="`mailto:${org.contactEmail}?body=${encodeURIComponent(`
 
               Missatge iniciat des d'Adoptar.cat (https://adoptar.cat${route.fullPath}).
               L'enviament és realitzat directament per la persona interessada.`)}`"
