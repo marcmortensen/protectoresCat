@@ -9006,7 +9006,7 @@ export const organizations: Organization[] = [
     description: `Som l'Associació Gat i Cua, una organització no governamental en defensa dels animals, formada a Cruïlles, Monells i Sant Sant Sadurní de l'Heura per voluntaris dedicada a la protecció i cura dels animals.`,
     isActive: true,
     isMunicipal: false,
-    lastUpdate: '2026-12-01T00:00:00.000Z',
+    lastUpdate: '2026-12-05T00:00:00.000Z',
     associativeInscriptionNumber: '69560',
     dateOfInscription: '2021-07-07T00:00:00.000Z',
     adoptAnimalsURL: 'https://www.instagram.com/gaticuacruilles/',
@@ -9016,7 +9016,7 @@ export const organizations: Organization[] = [
         url: 'https://www.instagram.com/gaticuacruilles/',
       },
     ],
-    enabledLogoUsage: undefined,
+    enabledLogoUsage: true,
   },
   {
     id: '5494c943',
